@@ -853,110 +853,6 @@
             gap: 30px;
         }
 
-        .product-card {
-            background: var(--bg-white);
-            border: 1px solid var(--border-color);
-            position: relative;
-            overflow: hidden;
-            transition: var(--transition-smooth);
-        }
-
-        .product-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
-            border-color: var(--accent-gold);
-        }
-
-        .product-badge {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: var(--accent-gold);
-            color: var(--text-light);
-            font-size: 0.65rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 4px 10px;
-            z-index: 2;
-        }
-
-        .product-card[data-collection="living"] .product-badge { background: #274332; }
-        .product-card[data-collection="dining"] .product-badge { background: #70583b; }
-        .product-card[data-collection="bedroom"] .product-badge { background: #625b55; }
-        .product-card[data-collection="tv"] .product-badge { background: #26312f; }
-        .product-card[data-collection="office"] .product-badge { background: #395341; }
-        .product-card[data-collection="outdoor"] .product-badge { background: #526448; }
-
-
-        .product-image-container {
-            position: relative;
-            overflow: hidden;
-            aspect-ratio: 1;
-            background: #f1f0ec;
-        }
-
-        .product-image {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transition-smooth);
-        }
-
-        .product-card:hover .product-image {
-            transform: scale(1.08);
-        }
-
-        .product-action-overlay {
-            position: absolute;
-            bottom: -50px;
-            left: 0;
-            width: 100%;
-            background: rgba(8, 36, 17, 0.9);
-            display: flex;
-            justify-content: center;
-            padding: 12px 0;
-            gap: 15px;
-            transition: var(--transition-smooth);
-            backdrop-filter: blur(5px);
-        }
-
-        .product-card:hover .product-action-overlay {
-            bottom: 0;
-        }
-
-        .action-overlay-btn {
-            background: none;
-            border: none;
-            color: var(--text-light);
-            font-size: 0.9rem;
-            cursor: pointer;
-            transition: var(--transition-fast);
-        }
-
-        .action-overlay-btn:hover {
-            color: var(--accent-gold);
-        }
-
-        .product-info {
-            padding: 22px;
-            text-align: center;
-        }
-
-        .product-cat {
-            font-size: 0.7rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--text-muted);
-            margin-bottom: 6px;
-        }
-
-        .product-name {
-            font-size: 1rem;
-            color: var(--primary-green);
-            margin-bottom: 8px;
-            font-weight: 500;
-        }
-
 
         /* DESIGNERS CORNER / PORTFOLIO */
         .portfolio-tabs {
@@ -2444,7 +2340,6 @@
 
         /* Touch devices have no hover — keep actions/captions reachable */
         @media (hover: none) {
-            .product-action-overlay { bottom: 0; }
             .gallery-caption { opacity: 1; transform: none; padding: 18px 20px; }
             .gallery-caption h3 { font-size: 1.15rem; }
         }
@@ -2747,10 +2642,6 @@
 
         /* More balanced product grids across current laptop, tablet and mobile sizes. */
         .products-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); align-items: stretch; }
-        .product-card { display: flex; flex-direction: column; min-width: 0; border-radius: 0; }
-        .product-info { flex: 1; }
-        .product-name { overflow-wrap: anywhere; }
-        .product-image { background: #f1f0ec; }
         .shop-utility-panel { width: 100%; }
         .shop-search-input, .shop-sort-select, .form-input, .newsletter-input, .oak-pref-select { min-height: 46px; border-radius: 0; }
         .btn-gold, .btn-outline-dark, .btn-outline-gold, .filter-btn, .menu-btn { min-height: 44px; }
@@ -2788,27 +2679,23 @@
         html.oak-night-mode .newsletter-section,
         html.oak-night-mode .faq-section,
         html.oak-night-mode .portfolio-section { background-color: var(--bg-light); color: var(--text-dark); }
-        html.oak-night-mode .feature-box,
-        html.oak-night-mode .product-card,
+html.oak-night-mode .feature-box,
         html.oak-night-mode .service-card,
         html.oak-night-mode .portfolio-card,
         html.oak-night-mode .contact-card,
         html.oak-night-mode .shop-utility-panel,
         html.oak-night-mode .oak-modal-content,
-        html.oak-night-mode .faq-item { background: #20251f; color: var(--text-dark); border-color: var(--border-color); }
-        html.oak-night-mode .modern-section-title h2,
+        html.oak-night-mode .faq-item{ background: #20251f; color: var(--text-dark); border-color: var(--border-color); }
+html.oak-night-mode .modern-section-title h2,
         html.oak-night-mode .feature-box h3,
-        html.oak-night-mode .product-name,
         html.oak-night-mode .service-content h3,
         html.oak-night-mode .story-text h2,
         html.oak-night-mode .portfolio-card h3,
-        html.oak-night-mode .contact-card h3 { color: #eeeae1; }
-        html.oak-night-mode .feature-box p,
-        html.oak-night-mode .product-info,
-        html.oak-night-mode .product-cat,
+        html.oak-night-mode .contact-card h3{ color: #eeeae1; }
+html.oak-night-mode .feature-box p,
         html.oak-night-mode .service-content p,
         html.oak-night-mode .story-text p,
-        html.oak-night-mode .portfolio-card p { color: #b0ada3; }
+        html.oak-night-mode .portfolio-card p{ color: #b0ada3; }
         html.oak-night-mode .shop-search-input,
         html.oak-night-mode .shop-sort-select,
         html.oak-night-mode .form-input,
@@ -2842,7 +2729,6 @@
         html.oak-night-mode .oak-privacy-box,
         html.oak-night-mode .modal-box { background: #1d211d; }
         html.oak-night-mode .insta-hl-ring > span { background: #1d211d; border-color: #151714; }
-        html.oak-night-mode .product-image { background: #282d27; }
         html.oak-night-mode .shop-sort-select option { background: #20251f; color: #eeeae1; }
 
         /* Personalization lives inside the existing menu and keeps the same restrained palette. */
@@ -2873,9 +2759,6 @@
         .oak-pref-reset:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
         .oak-pref-status { min-height: 2.4em; margin-top: 10px; color: rgba(255,255,255,.55); font-size: .65rem; line-height: 1.5; }
         .oak-compact-grid .products-grid { gap: 15px; }
-        .oak-compact-grid .product-info { padding: 14px; }
-        .oak-compact-grid .product-cat { font-size: .63rem; }
-        .oak-compact-grid .product-name { font-size: .9rem; }
 
         @media (max-width: 1100px) {
             .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -2892,8 +2775,6 @@
         }
         @media (max-width: 420px) {
             .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-            .product-info { padding: 13px 10px; }
-            .product-name { font-size: .88rem; }
             .oak-theme-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .oak-theme-swatch { flex-direction: row; }
         }
@@ -2914,12 +2795,9 @@
         .oak-image-loading.oak-image-ready > img { opacity: 1; }
         .oak-image-ready::after { animation: none; opacity: 0; transition: opacity .3s ease; }
         @keyframes oakSilverShimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
-
-        /* Quiet motion gives controls feedback without distracting from the interiors. */
-        .feature-box, .product-card, .gallery-item, .service-media, .insta-card { backface-visibility: hidden; }
-        .feature-box, .product-card { transition: transform .32s cubic-bezier(.2,.75,.25,1), box-shadow .32s ease, border-color .32s ease; }
+.feature-box, .gallery-item, .service-media, .insta-card{ backface-visibility: hidden; }
+.feature-box{ transition: transform .32s cubic-bezier(.2,.75,.25,1), box-shadow .32s ease, border-color .32s ease; }
         .btn-gold:focus-visible, .btn-outline-dark:focus-visible, .btn-outline-gold:focus-visible, .filter-btn:focus-visible { outline-offset: 4px; }
-        .product-card:focus-within { border-color: var(--accent-gold); box-shadow: 0 12px 28px rgba(0,0,0,.06); }
         @media (hover: hover) and (pointer: fine) {
             .service-media img { transition: transform .65s cubic-bezier(.2,.75,.25,1); }
             .service-media:hover img { transform: scale(1.035); }
@@ -3484,7 +3362,7 @@ html.vm-playing .vm-live-dot::after { animation: none; opacity: 0; }
     /* Keep scroll reveals compositor-friendly and avoid promoting every gallery image to its own GPU layer. */
     .reveal { transition: opacity .38s ease, transform .38s cubic-bezier(.25, 1, .5, 1); }
     .gallery-item img, .insta-card img { will-change: auto; }
-    .feature-box, .product-card, .gallery-item, .service-media, .insta-card { backface-visibility: visible; }
+.feature-box, .gallery-item, .service-media, .insta-card{ backface-visibility: visible; }
 
     /* The silver placeholder remains visible, but only near-screen images animate. */
     .oak-image-loading::after { animation: none; background-position: 50% 0; opacity: .55; }
@@ -3615,8 +3493,7 @@ header:not(.scrolled) .menu-btn {
 .oak-image-loading::after,
 .oak-image-loading.oak-image-near::after { display: none; animation: none; }
 header::before, header::after { animation: none !important; }
-/* Hover/tap feedback: quicker */
-.feature-box, .product-card { transition-duration: .18s; }
+.feature-box{ transition-duration: .18s; }
 .service-media img { transition-duration: .3s !important; }
 /* Don't paint off-screen footer content until it is near */
 footer { content-visibility: auto; contain-intrinsic-size: 1px 600px; }
@@ -5022,10 +4899,6 @@ html body .story-hero .btn-outline-gold{ color:var(--hv-ink) !important; border-
   .hero-wordmark span{ animation:none; }
   .hero-slide .hs-media{ transition:none; }
 }
-
-/* ---------- soft, rounded components on inner pages ---------- */
-html body .product-card{ border-radius:0 !important; overflow:hidden; border:0 !important; box-shadow:none; background:var(--hv-card); }
-html body .product-card img{ border-radius:0; }
 html body .filter-btn{ border-radius:0 !important; }
 html body .shop-search-input, html body .shop-sort-select{ border-radius:0 !important; }
 html body .configurator-options{ border-radius:0 !important; }
@@ -5127,7 +5000,7 @@ html body .oak-sk-all{ background:#fff !important; color:#111 !important; border
    DIALOGS  (collection preview, before/after, privacy, WhatsApp card)
    ========================================================================== */
 html body .modal-overlay, html body .oak-privacy-overlay, html body .oak-wa-overlay{ background:rgba(11,11,11,.62) !important; -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); z-index:6000 !important; }
-html body:has(.modal-overlay.active-modal) #site-header, html body:has(.oak-privacy-overlay.open) #site-header{ opacity:0; pointer-events:none; transition:opacity .3s; }
+html body:is(.st-modal,._n._n) #site-header, html body:is(.st-privo,._n._n) #site-header{ opacity:0; pointer-events:none; transition:opacity .3s; }
 html body .modal-box, html body .oak-privacy-box{
   background:var(--hv-bg) !important; color:var(--hv-ink); border:0 !important; border-radius:0 !important; padding:clamp(18px,3vw,34px) !important;
   box-shadow:0 60px 120px -40px rgba(0,0,0,.6) !important; max-width:min(1000px,94vw);
@@ -5231,14 +5104,6 @@ html body .shop-filter-bar{ display:flex; flex-wrap:wrap; gap:8px; justify-conte
 html body .filter-btn{ border:1px solid var(--hv-ink) !important; background:transparent !important; color:var(--hv-ink) !important; font-size:.74rem; letter-spacing:.02em !important; text-transform:none !important; padding:10px 18px; transition:background .3s, color .3s; }
 html body .filter-btn:hover, html body .filter-btn.active-filter{ background:#111 !important; color:#fff !important; }
 html body .products-grid{ gap:14px !important; }
-html body .product-card{ background:var(--hv-card) !important; transition:transform .6s var(--hv-ease) !important; }
-html body .product-card:hover{ transform:translateY(-6px); }
-html body .product-image-container, html body .product-image{ background:#e7e0d6 !important; }
-html body .product-badge{ background:#fff !important; color:#111 !important; border-radius:0 !important; letter-spacing:.12em; font-size:.55rem; padding:6px 11px; }
-html body .product-info{ background:transparent !important; padding:18px 20px 22px !important; text-align:left !important; }
-html body .product-cat{ color:var(--hv-mute) !important; letter-spacing:.14em !important; font-size:.6rem !important; }
-html body .product-name{ font-family:"Outfit","Poppins",sans-serif !important; font-weight:500 !important; letter-spacing:-.03em; font-size:1.12rem !important; color:var(--hv-ink) !important; }
-html body .product-action-overlay button, html body .product-action-overlay .btn-gold{ border-radius:0 !important; }
 
 /* ==========================================================================
    ABOUT · TIMELINE · INSTAGRAM · MARQUEE
@@ -5582,9 +5447,6 @@ html body #shop-view .shop-utility-panel, html body #shop-view .shop-layout > .c
 html body #shop-view .shop-utility-panel{ display:flex; flex-direction:column; align-items:center; gap:18px; }
 html body #shop-view .shop-filter-bar, html body #shop-view .portfolio-tabs{ justify-content:center !important; }
 html body #shop-view .shop-search-input-wrapper{ margin-inline:auto; }
-html body #shop-view .product-info{ text-align:center !important; display:flex; flex-direction:column; align-items:center; }
-html body #shop-view .product-cat, html body #shop-view .product-name{ text-align:center !important; width:100%; }
-html body #shop-view .product-badge{ left:50% !important; right:auto !important; transform:translateX(-50%); }
 html body #shop-view .page-nav-controls, html body #shop-view [class*="load-more"], html body #shop-view [class*="showing"]{ text-align:center; margin-inline:auto; }
 
 /* ---------- dialogs: the whole picture and text fit, no visible scrollbar ---------- */
@@ -5667,8 +5529,8 @@ html body .modern-section-title h2 { max-width:19ch; text-wrap:balance; }
 html body .modern-section-title > span { line-height:1.4; }
 html body .feature-columns, html body .gallery-grid, html body .products-grid,
 html body .story-columns, html body .configurator-grid { align-items:stretch; }
-html body .feature-box, html body .product-card, html body .gallery-item,
-html body .service-media, html body .service-content { min-width:0; }
+html body .feature-box, html body .gallery-item,
+html body .service-media, html body .service-content{ min-width:0; }
 html body button, html body a { -webkit-tap-highlight-color:transparent; }
 
 /* Hero: image is the centred focal point; all copy sits beneath it. */
@@ -5852,14 +5714,6 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
 </style>
 
 <style id="oak-elegant-product-detail-and-image-shapes">
-/* Refined product cards: image proportions follow the actual photograph. */
-html body #shop-products-container .product-card{border-radius:0 !important;overflow:hidden!important;background:var(--hv-card,#fff)!important;box-shadow:0 10px 30px rgba(25,38,28,.07)!important;transition:transform .38s cubic-bezier(.2,.75,.25,1),box-shadow .38s ease!important}
-html body #shop-products-container .product-card:hover{transform:translateY(-5px)!important;box-shadow:0 18px 38px rgba(25,38,28,.12)!important}
-html body #shop-products-container .product-image-container{position:relative;overflow:hidden;border-radius:0 !important;margin:10px 10px 0;background:#e9e5dc!important;aspect-ratio:4/5;}
-html body #shop-products-container .product-image-container.is-portrait-image{aspect-ratio:3/4!important;}
-html body #shop-products-container .product-image{display:block;width:100%;height:100%;object-fit:cover!important;border-radius:inherit!important;background:transparent!important;}
-html body #shop-products-container .product-info{padding:15px 18px 19px!important}
-html body #shop-products-container .product-name{line-height:1.3!important}
 
 /* Elegant, spacious quick-view presentation. No white image frame or square corners. */
 #generic-system-modal:not(.ba-experience-modal) .modal-box{width:min(940px,94vw)!important;max-width:940px!important;max-height:92svh!important;overflow:auto!important;padding:clamp(18px,3vw,34px)!important;border-radius:0 !important;background:linear-gradient(145deg,#fffefa 0%,#f5f2eb 100%)!important;box-shadow:0 30px 90px rgba(5,20,11,.28)!important}
@@ -5889,7 +5743,8 @@ html body #shop-products-container .product-name{line-height:1.3!important}
  .oak-product-detail-copy h2{font-size:1.8rem;margin:10px 0 13px}
  .oak-product-detail-copy p{font-size:.84rem;margin-bottom:20px}
 }
-@media(prefers-reduced-motion:reduce){.oak-product-detail-image,#shop-products-container .product-card{transition:none!important}}
+@media(prefers-reduced-motion:reduce){
+.oak-product-detail-image{transition:none!important}}
 </style>
 
 <style id="oak-collection-lightfield-styles">
@@ -5978,8 +5833,10 @@ html body #shop-products-container .product-name{line-height:1.3!important}
 html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #home-view > .hero-section .hero-wordmark, html body .hero-wordmark span, html body .hero-section .hero-wordmark span{font-family:"Geoform ExtraBold","Outfit","Poppins",sans-serif !important;font-weight:800 !important}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
 </head>
-<body data-active-view="home" style="background-color:#fff">
+<body class="vw-home vw-any" data-active-view="home" style="background-color:#fff">
     <!-- Glass refraction filter used by the header -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
         <filter id="oak-glass-refract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
@@ -6034,7 +5891,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
     <!-- SECTION I: HOME VIEW -->
     <div id="home-view" class="page-view active-view" tabindex="-1">
         <section class="oh" aria-label="Welcome to OAK Designs">
-            <div class="oh-scene" aria-hidden="true"><div class="oh-bg on" style="background-image:url('https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600')"></div><div class="oh-bg" style="background-image:url('https://i.postimg.cc/Yq9LBJpv/Gemini-Generated-Image-mc9ad5mc9ad5mc9a.jpg')"></div><div class="oh-bg" style="background-image:url('https://i.postimg.cc/CLjXY6JW/Gemini-Generated-Image-sqw3ifsqw3ifsqw3.jpg')"></div><div class="oh-bg" style="background-image:url('https://i.postimg.cc/fWxQTLRx/Gemini-Generated-Image-zz9przz9przz9prz.jpg')"></div><div class="oh-bg" style="background-image:url('https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=65&w=1600')"></div><div class="oh-bg" style="background-image:url('https://i.postimg.cc/vHq2Fv7H/office.jpg=1600')"></div></div>
+            <div class="oh-scene" aria-hidden="true"><div class="oh-bg on" style="background-image:url('https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600')"></div><div class="oh-bg" data-bg="https://i.postimg.cc/Yq9LBJpv/Gemini-Generated-Image-mc9ad5mc9ad5mc9a.jpg"></div><div class="oh-bg" data-bg="https://i.postimg.cc/CLjXY6JW/Gemini-Generated-Image-sqw3ifsqw3ifsqw3.jpg"></div><div class="oh-bg" data-bg="https://i.postimg.cc/fWxQTLRx/Gemini-Generated-Image-zz9przz9przz9prz.jpg"></div><div class="oh-bg" data-bg="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=65&w=1600"></div><div class="oh-bg" data-bg="https://i.postimg.cc/vHq2Fv7H/office.jpg=1600"></div></div>
             <div class="oh-hello">
                 <span class="oh-small">Local time</span>
                 <time class="oh-time"></time>
@@ -6045,8 +5902,8 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     <span class="oh-label">Now showing</span>
                     <div class="oh-nowrow"><strong class="oh-room">Living Room</strong></div><span class="oh-rule" aria-hidden="true"></span><div class="oh-descs"><p class="oh-desc on"><span class="oh-w"><span style="--w:0">Indulge</span></span> <span class="oh-w"><span style="--w:1">in</span></span> <span class="oh-w"><span style="--w:2">structural</span></span> <span class="oh-w"><span style="--w:3">luxury:</span></span> <span class="oh-w"><span style="--w:4">organic</span></span> <span class="oh-w"><span style="--w:5">textures</span></span> <span class="oh-w"><span style="--w:6">shaped</span></span> <span class="oh-w"><span style="--w:7">for</span></span> <span class="oh-w"><span style="--w:8">your</span></span> <span class="oh-w"><span style="--w:9">favourite</span></span> <span class="oh-w"><span style="--w:10">rooms.</span></span></p><p class="oh-desc"><span class="oh-w"><span style="--w:0">Handmoulded</span></span> <span class="oh-w"><span style="--w:1">hardwood</span></span> <span class="oh-w"><span style="--w:2">dining</span></span> <span class="oh-w"><span style="--w:3">sets</span></span> <span class="oh-w"><span style="--w:4">that</span></span> <span class="oh-w"><span style="--w:5">bring</span></span> <span class="oh-w"><span style="--w:6">the</span></span> <span class="oh-w"><span style="--w:7">family</span></span> <span class="oh-w"><span style="--w:8">together.</span></span></p><p class="oh-desc"><span class="oh-w"><span style="--w:0">Layered</span></span> <span class="oh-w"><span style="--w:1">softness,</span></span> <span class="oh-w"><span style="--w:2">sculpted</span></span> <span class="oh-w"><span style="--w:3">headboards</span></span> <span class="oh-w"><span style="--w:4">and</span></span> <span class="oh-w"><span style="--w:5">rich</span></span> <span class="oh-w"><span style="--w:6">walnut</span></span> <span class="oh-w"><span style="--w:7">finishes.</span></span></p><p class="oh-desc"><span class="oh-w"><span style="--w:0">Streamlined</span></span> <span class="oh-w"><span style="--w:1">desks,</span></span> <span class="oh-w"><span style="--w:2">hidden</span></span> <span class="oh-w"><span style="--w:3">storage</span></span> <span class="oh-w"><span style="--w:4">and</span></span> <span class="oh-w"><span style="--w:5">calm</span></span> <span class="oh-w"><span style="--w:6">finishes</span></span> <span class="oh-w"><span style="--w:7">for</span></span> <span class="oh-w"><span style="--w:8">focused</span></span> <span class="oh-w"><span style="--w:9">days.</span></span></p><p class="oh-desc"><span class="oh-w"><span style="--w:0">Sculptural</span></span> <span class="oh-w"><span style="--w:1">cabinetry,</span></span> <span class="oh-w"><span style="--w:2">polished</span></span> <span class="oh-w"><span style="--w:3">stone</span></span> <span class="oh-w"><span style="--w:4">and</span></span> <span class="oh-w"><span style="--w:5">graceful</span></span> <span class="oh-w"><span style="--w:6">lighting.</span></span></p><p class="oh-desc"><span class="oh-w"><span style="--w:0">Every</span></span> <span class="oh-w"><span style="--w:1">detail</span></span> <span class="oh-w"><span style="--w:2">tuned</span></span> <span class="oh-w"><span style="--w:3">to</span></span> <span class="oh-w"><span style="--w:4">feel</span></span> <span class="oh-w"><span style="--w:5">polished,</span></span> <span class="oh-w"><span style="--w:6">warm</span></span> <span class="oh-w"><span style="--w:7">and</span></span> <span class="oh-w"><span style="--w:8">quietly</span></span> <span class="oh-w"><span style="--w:9">luxurious.</span></span></p></div>
                 </div>
-                <a class="oh-contact" href="https://wa.me/255655761313" target="_blank" rel="noopener">
-                    <span><small>Chat with us on WhatsApp</small><b>+255 655 761 313</b></span>
+                <a class="oh-contact" href="https://wa.me/233240246197" target="_blank" rel="noopener">
+                    <span><small>Chat with us on WhatsApp</small><b>+233 24 024 6197</b></span>
                 </a>
             </div>
         </section>
@@ -6267,7 +6124,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
         <div class="eh-caps"><div class="eh-cap is-active" data-i="0"><div class="eh-c eh-c1"><em>01</em><span>Signature Armchair</span><b>Sculpted for Stillness</b></div><p class="eh-c eh-c2">Forest-green bouclé wrapped around a hand-finished walnut frame: a quiet statement for any corner.</p><p class="eh-c eh-c3">Walnut frame · Bouclé upholstery</p></div><div class="eh-cap" data-i="1"><div class="eh-c eh-c1"><em>02</em><span>Statement Sofa</span><b>Warmth, Wrapped in Bouclé</b></div><p class="eh-c eh-c2">Deep, sink-in comfort in rust bouclé that turns any lounge into the room everyone gathers in.</p><p class="eh-c eh-c3">Rust bouclé · Made to order</p></div><div class="eh-cap" data-i="2"><div class="eh-c eh-c1"><em>03</em><span>Quiet Luxury</span><b>Where Oak Meets Premium Craft</b></div><p class="eh-c eh-c2">Warm natural texture meets refined detail, designed to feel at home for generations.</p><p class="eh-c eh-c3">Bespoke sizes · Premium upholstery</p></div><div class="eh-cap" data-i="3"><div class="eh-c eh-c1"><em>04</em><span>Premium Selection</span><b>Made to Stand Apart</b></div><p class="eh-c eh-c2">A signature piece from our premium selection, chosen to bring quiet distinction to the room it lives in.</p><p class="eh-c eh-c3">Premium · Oak Designers</p></div><div class="eh-cap" data-i="4"><div class="eh-c eh-c1"><em>05</em><span>Collector’s Choice</span><b>Refined in Every Detail</b></div><p class="eh-c eh-c2">Considered lines and a confident presence, for homes that prefer elegance without noise.</p><p class="eh-c eh-c3">Premium · Oak Designers</p></div></div>
         <div class="eh-panel" aria-hidden="true"></div>
         <div class="eh-word" aria-hidden="true">Premium</div>
-        <div class="eh-stage"><figure class="eh-fig is-active" data-i="0"><div class="eh-shadow"></div><img src="https://i.postimg.cc/mkY6B9TS/Forest-Green-Boucle-Walnut-Armchair.png" alt="Sculpted for Stillness" decoding="async" fetchpriority=high draggable="false"></figure><figure class="eh-fig" data-i="1"><div class="eh-shadow"></div><img src="https://i.postimg.cc/rs1YM4qf/Rust-Boucle-Sofa-Cutout.png" alt="Warmth, Wrapped in Bouclé" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="2"><div class="eh-shadow"></div><img src="https://i.postimg.cc/RZDJCbpr/remove-photos-removed-background-(34).png" alt="Where Oak Meets Premium Craft" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="3"><div class="eh-shadow"></div><img src="https://i.postimg.cc/XNGzG10K/remove-photos-removed-background-(34).png" alt="Made to Stand Apart" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="4"><div class="eh-shadow"></div><img src="https://i.postimg.cc/HWchcvCQ/remove-photos-background-removed-(35).png" alt="Refined in Every Detail" decoding="async" draggable="false"></figure></div>
+        <div class="eh-stage"><figure class="eh-fig is-active" data-i="0"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/mkY6B9TS/Forest-Green-Boucle-Walnut-Armchair.png" alt="Sculpted for Stillness" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="1"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/rs1YM4qf/Rust-Boucle-Sofa-Cutout.png" alt="Warmth, Wrapped in Bouclé" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="2"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/RZDJCbpr/remove-photos-removed-background-(34).png" alt="Where Oak Meets Premium Craft" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="3"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/XNGzG10K/remove-photos-removed-background-(34).png" alt="Made to Stand Apart" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="4"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/HWchcvCQ/remove-photos-background-removed-(35).png" alt="Refined in Every Detail" decoding="async" draggable="false"></figure></div>
         <div class="eh-ui">
             <button class="eh-arrow" type="button" aria-label="Previous" data-d="-1">&#8592;</button>
             <div class="eh-bars" role="tablist"><button type="button" class="eh-bar is-active" aria-label="Slide 1" data-i="0"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 2" data-i="1"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 3" data-i="2"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 4" data-i="3"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 5" data-i="4"><i></i></button></div>
@@ -6328,7 +6185,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                 </div>
                 <button type="button" class="xa-count" aria-label="Next section"><b>01</b><small>/ 03</small><span>The Welcome</span><em>&gt;</em></button>
             </div>
-            <figure class="xa-photo"><img src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Founder and Executive Director of Oak Furniture and Interiors"><figcaption>Founder &amp; Executive Director</figcaption></figure>
+            <figure class="xa-photo"><img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Founder and Executive Director of Oak Furniture and Interiors"><figcaption>Founder &amp; Executive Director</figcaption></figure>
             <div class="xa-right">
                 <div class="xa-abs">
                     <h3>Abstract</h3>
@@ -6339,13 +6196,13 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     </div>
                 </div>
                 <div class="xa-list" role="group" aria-label="About sections">
-                    <button type="button" class="on" aria-pressed="true"><img src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt=""><span><b>Welcome</b><small>Message from the CEO</small></span></button>
-                    <button type="button" aria-pressed="false"><img data-cat="living" alt=""><span><b>Craft</b><small>Handmade in our workshop</small></span></button>
-                    <button type="button" aria-pressed="false"><img data-cat="bedroom" alt=""><span><b>Journey</b><small>2016 to 2026</small></span></button>
+                    <button type="button" class="on" aria-pressed="true"><img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt=""><span><b>Welcome</b><small>Message from the CEO</small></span></button>
+                    <button type="button" aria-pressed="false"><img decoding="async" loading="lazy" data-cat="living" alt=""><span><b>Craft</b><small>Handmade in our workshop</small></span></button>
+                    <button type="button" aria-pressed="false"><img decoding="async" loading="lazy" data-cat="bedroom" alt=""><span><b>Journey</b><small>2016 to 2026</small></span></button>
                 </div>
                 <div class="xa-social">
                     <a href="https://instagram.com/oakfurnitureandinteriors" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://wa.me/255655761313" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://wa.me/233240246197" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
                 <p class="xa-side" aria-hidden="true">Designed with love and care</p>
             </div>
@@ -6394,7 +6251,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     <p>Behind the scenes in our workshop, fresh installations and daily design inspiration.</p>
                 </div>
                 <div class="insta-profile-card reveal">
-                    <div class="insta-ring"><img class="insta-avatar" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Oak Furniture and Interiors on Instagram"></div>
+                    <div class="insta-ring"><img decoding="async" loading="lazy" class="insta-avatar" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Oak Furniture and Interiors on Instagram"></div>
                     <div class="insta-bio">
                         <h3>@oakfurnitureandinteriors</h3>
                         <p>Hand-finished furniture &amp; interiors &middot; Daily design inspiration</p>
@@ -6447,7 +6304,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     <!-- Service 1 -->
                     <div class="service-row">
                         <div class="service-media">
-                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=65&w=800" alt="Custom Joinery">
+                            <img decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=65&w=800" alt="Custom Joinery">
                         </div>
                         <div class="service-content">
                             <div class="service-num">01</div>
@@ -6460,7 +6317,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     <!-- Service 2 -->
                     <div class="service-row">
                         <div class="service-media">
-                            <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&q=65&w=800" alt="Space Layout Planning">
+                            <img decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&q=65&w=800" alt="Space Layout Planning">
                         </div>
                         <div class="service-content">
                             <div class="service-num">02</div>
@@ -6708,7 +6565,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             </section>
         </div>
         <div class="menu-drawer-foot">
-            <a class="menu-wa" href="https://wa.me/255655761313" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp +255 655 761 313</a>
+            <a class="menu-wa" href="https://wa.me/233240246197" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp +233 24 024 6197</a>
             <div class="menu-social">
                 <a href="https://instagram.com/oakfurnitureandinteriors" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
@@ -6756,41 +6613,36 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
         </button>
     </div>
 
-    <!-- WhatsApp chat panel, styled like WhatsApp -->
-    <div class="oak-wa-overlay" id="oak-wa-overlay" aria-hidden="true">
-        <section class="oak-wa-card wa2" role="dialog" aria-modal="false" aria-labelledby="oak-wa-title">
-            <div class="wa2-head">
-                <svg class="wa2-back" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span class="wa2-avatar"><img src="https://i.postimg.cc/nzmbqwHc/Chat-GPT-Image-Jul-15-2026-05-53-13-PM.png" alt="Oak Furniture &amp; Interiors logo"></span>
-                <div class="wa2-id">
-                    <h2 id="oak-wa-title">Oak Furniture &amp; Interiors<svg class="wa2-tick" viewBox="0 0 24 24" aria-label="Business account"><circle cx="12" cy="12" r="10" fill="#fff"/><path d="M7.5 12.4l3 3 6-6.4" fill="none" stroke="#008069" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></h2>
-                    <p>online</p>
-                </div>
-                <span class="wa2-vid" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M15 8.5V7a1.5 1.5 0 00-1.5-1.5h-9A1.5 1.5 0 003 7v10a1.5 1.5 0 001.5 1.5h9A1.5 1.5 0 0015 17v-1.5l5.2 3.4c.5.3 1.3 0 1.3-.7V5.8c0-.7-.8-1-1.3-.7z"/></svg></span>
-                <a class="wa2-call" href="tel:+255655761313" aria-label="Call Oak Furniture"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
-                <button type="button" class="oak-wa-close" id="oak-wa-close" aria-label="Close WhatsApp chat"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg></button>
-            </div>
-            <div class="wa2-chat">
-                <div class="wa2-date">TODAY</div>
-                <div class="wa2-sys"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 00-5 5v3H6a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2v-8a2 2 0 00-2-2h-1V7a5 5 0 00-5-5zm-3 8V7a3 3 0 016 0v3z"/></svg>This is a business account. Messages are sent through WhatsApp.</div>
-                <div class="wa2-msg wa2-in">Hello! 👋 Welcome to <b>Oak Furniture &amp; Interiors</b>. How can we help you today?<time class="wa2-time"></time></div>
-                <div class="wa2-msg wa2-in">Tap a quick reply or type your message below.<time class="wa2-time"></time></div>
-                <div class="wa2-quick" role="list">
-                    <a role="listitem" href="https://wa.me/255655761313?text=Hello%20Oak%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer">Request a quote</a>
-                    <a role="listitem" href="https://wa.me/255655761313?text=Hello%20Oak%2C%20I%20would%20like%20to%20book%20a%20design%20consultation." target="_blank" rel="noopener noreferrer">Book a design consultation</a>
-                    <a role="listitem" href="https://wa.me/255655761313?text=Hello%20Oak%2C%20I%20have%20a%20question%20about%20an%20existing%20order." target="_blank" rel="noopener noreferrer">Ask about an order</a>
-                </div>
-            </div>
-            <form class="wa2-bar" id="wa2-form" autocomplete="off">
-                <div class="wa2-field">
-                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="#54656f" stroke-width="1.7" stroke-linecap="round" d="M12 21a9 9 0 100-18 9 9 0 000 18zM8.5 14.2c.9 1.2 2 1.8 3.5 1.8s2.6-.6 3.5-1.8M9 9.8v.4M15 9.8v.4"/></svg>
-                    <input id="wa2-input" type="text" maxlength="500" placeholder="Message" aria-label="Type a WhatsApp message" enterkeyhint="send">
-                    <svg class="wa2-ic" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="#54656f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M20 11.5l-8 8a5 5 0 01-7-7l8.5-8.5a3.3 3.3 0 014.7 4.7L9.7 17.2a1.7 1.7 0 01-2.4-2.4l7.4-7.4"/></svg>
-                    <svg class="wa2-ic wa2-cam" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="#54656f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 8h3l1.5-2h7L17 8h3v11H4zM12 17a3.5 3.5 0 100-7 3.5 3.5 0 000 7z"/></svg>
-                </div>
-                <button type="submit" class="wa2-send" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M2.5 20.5L22 12 2.5 3.5l-.01 6.6L16 12 2.49 13.9z"/></svg></button>
-            </form>
-        </section>
+    <!-- WhatsApp chat pop-up -->
+    <div class="oc-overlay" id="oak-wa-overlay" aria-hidden="true">
+      <section class="oc-phone" role="dialog" aria-modal="false" aria-labelledby="oak-wa-title">
+        <header class="oc-head">
+          <span class="oc-ava"><img src="https://i.postimg.cc/nzmbqwHc/Chat-GPT-Image-Jul-15-2026-05-53-13-PM.png" alt="" loading="lazy" decoding="async"></span>
+          <div class="oc-id"><h2 id="oak-wa-title">Oak Furniture</h2><p>Online</p></div>
+          <a class="oc-hbtn" href="https://wa.me/233240246197?text=Hello%20Oak%20Furniture%20%26%20Interiors%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" aria-label="Video call on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" ><path fill="currentColor" d="M4 6h10a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2zm13 4.200L22 7v10l-5-3.200z"/></svg></a><a class="oc-hbtn" href="tel:+233240246197" aria-label="Call Oak Furniture"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" ><path fill="currentColor" d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.700-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.400-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .700-.2 1z"/></svg></a>
+          <button type="button" class="oc-hbtn" id="oc-more" aria-label="More options" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" ><g fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></g></svg></button>
+          <button type="button" class="oc-hbtn" id="oak-wa-close" aria-label="Close chat"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" ><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="oc-menu" id="oc-menu" hidden><a class="" href="https://wa.me/233240246197?text=Hello%20Oak%20Furniture%20%26%20Interiors%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" aria-label="Open in WhatsApp">Open in WhatsApp</a><a href="tel:+233240246197">Call +233 24 024 6197</a></div>
+        </header>
+        <div class="oc-chat" id="oc-chat">
+          <div class="oc-b oc-in oc-photo oc-tail">
+            <img src="https://i.postimg.cc/3wXXNCjX/Modern-Grey-Lounge-at-Night.png" alt="A lounge furnished by Oak Furniture and Interiors" loading="lazy" decoding="async">
+            <span>Welcome to Oak Furniture &amp; Interiors &#128075;</span><time></time>
+          </div>
+          <div class="oc-b oc-in"><span>How can we help?</span><time></time></div>
+          <a class="oc-b oc-out" href="https://wa.me/233240246197?text=Hello%20Oak%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener noreferrer"><span>I would like a quote</span><time></time></a><a class="oc-b oc-out" href="https://wa.me/233240246197?text=Hello%20Oak%2C%20I%20would%20like%20to%20book%20a%20design%20consultation." target="_blank" rel="noopener noreferrer"><span>Book a consultation</span><time></time></a><a class="oc-b oc-out" href="https://wa.me/233240246197?text=Hello%20Oak%2C%20I%20have%20a%20question%20about%20an%20existing%20order." target="_blank" rel="noopener noreferrer"><span>Ask about my order</span><time></time></a>
+          <div class="oc-b oc-in oc-tail oc-last"><span>Tap a green message to send it, or type your own below. We reply on WhatsApp.</span><time></time></div>
+        </div>
+        <div class="oc-emojis" id="oc-emojis" hidden><button type="button">😊</button><button type="button">👋</button><button type="button">👍</button><button type="button">❤️</button><button type="button">🛋️</button><button type="button">🛏️</button><button type="button">🪑</button><button type="button">✨</button></div>
+        <form class="oc-bar" id="oc-form" autocomplete="off">
+          <div class="oc-field">
+            <button type="button" id="oc-emo" aria-label="Add an emoji" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" ><circle cx="12" cy="12" r="10" fill="#3f9b66"/><path d="M7 13.500c1 2.300 2.800 3.500 5 3.500s4-1.200 5-3.500" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><g fill="#fff"><circle cx="8.700" cy="9.200" r="1.3"/><circle cx="15.300" cy="9.200" r="1.3"/></g></svg></button>
+            <input id="oc-input" type="text" maxlength="500" placeholder="Message..." aria-label="Type a WhatsApp message" enterkeyhint="send">
+            <a class="oc-att" href="https://wa.me/233240246197?text=Hello%20Oak%20Furniture%20%26%20Interiors%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" aria-label="Send a file on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" ><path d="M16.500 7v9.500a4.500 4.500 0 01-9 0V6a3 3 0 016 0v10a1.500 1.500 0 01-3 0V7.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="oc-att" href="https://wa.me/233240246197?text=Hello%20Oak%20Furniture%20%26%20Interiors%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" aria-label="Send a photo on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" ><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.500"/><path d="M8.500 6l1.200-2h4.600l1.2 2"/></g></svg></a>
+          </div>
+          <button type="submit" class="oc-send" aria-label="Open WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" ><g class="oc-mic"><rect x="9" y="2.500" width="6" height="12" rx="3" fill="#fff"/><path d="M5.500 11a6.500 6.500 0 0013 0M12 17.500V21" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g><path class="oc-plane" fill="#fff" d="M3 20.500L22 12 3 3.500v6.600L15.500 12 3 13.900z"/></svg></button>
+        </form>
+      </section>
     </div>
 
     <!-- Floating Page Navigation Controls -->
@@ -7694,26 +7546,17 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             applyShopFiltersAndSorting();
         }
 
-        const PRODUCT_THEME_LABELS = {
-            living: "Living Room",
-            dining: "Dining & Kitchen",
-            bedroom: "Bedroom",
-            tv: "TV & Media",
-            office: "Office & Study",
-            outdoor: "Outdoor Living"
-        };
-
         function createProductCard(prod) {
             const card = document.createElement("div");
             card.classList.add("product-card", "reveal", "visible");
             card.dataset.collection = prod.category || "other";
             card.innerHTML = `
-                <div class="product-badge">${PRODUCT_THEME_LABELS[prod.category] || "Curated Piece"}</div>
                 <div class="product-image-container">
+                    <span class="product-badge">${CATEGORY_LABELS[prod.category] || prod.category}</span>
                     <img class="product-image" src="${prod.image}" alt="${prod.imageAlt || prod.name}" loading="lazy" decoding="async">
                     <div class="product-action-overlay">
-                        <button class="action-overlay-btn" onclick="openQuickView('${prod.id}')"><i class="fa-solid fa-eye"></i></button>
-                        <button class="action-overlay-btn" onclick="enquireProduct('${prod.id}')" aria-label="Enquire about ${prod.name}"><i class="fa-brands fa-whatsapp"></i></button>
+                        <button type="button" class="action-overlay-btn" onclick="openQuickView('${prod.id}')" aria-label="View ${prod.name}"><i class="fa-solid fa-eye" aria-hidden="true"></i></button>
+                        <button type="button" class="action-overlay-btn" onclick="enquireProduct('${prod.id}')" aria-label="Enquire about ${prod.name}"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
                     </div>
                 </div>
                 <div class="product-info">
@@ -7721,15 +7564,6 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                     <h3 class="product-name">${prod.name}</h3>
                 </div>
             `;
-            const cardImage = card.querySelector('.product-image');
-            if (cardImage) {
-                const markCardImageShape = () => {
-                    if (!cardImage.naturalWidth || !cardImage.naturalHeight) return;
-                    cardImage.closest('.product-image-container')?.classList.toggle('is-portrait-image', cardImage.naturalHeight > cardImage.naturalWidth * 1.08);
-                };
-                cardImage.addEventListener('load', markCardImageShape, { once: true });
-                if (cardImage.complete) markCardImageShape();
-            }
             return card;
         }
 
@@ -7742,7 +7576,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                 const gal = document.createElement("div");
                 gal.classList.add("gallery-item", "reveal", "visible");
                 gal.innerHTML = `
-                    <img src="${item.img}" alt="${item.title}">
+                    <img decoding="async" loading="lazy" src="${item.img}" alt="${item.title}">
                     <div class="gallery-caption">
                         <span>${item.subtitle}</span>
                         <h3>${item.title}</h3>
@@ -7771,7 +7605,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
                 card.setAttribute("aria-label", "Open post: " + post.caption);
                 card.style.transitionDelay = (idx * 60) + "ms";
                 card.innerHTML = `
-                    <img src="${post.img}" alt="${post.tag} — Oak Furniture and Interiors" loading="lazy">
+                    <img decoding="async" src="${post.img}" alt="${post.tag} — Oak Furniture and Interiors" loading="lazy">
                     <span class="insta-tag">${post.tag}</span>
                     <div class="insta-overlay">
                         <p>${post.caption}</p>
@@ -8204,7 +8038,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             const product = PRODUCTS_DB.find(p => p.id === prodId);
             if (!product) return;
             const msg = encodeURIComponent(`Hello Oak Furniture & Interiors, I would like to enquire about the ${product.name}.`);
-            window.open("https://wa.me/255655761313?text=" + msg, "_blank");
+            window.open("https://wa.me/233240246197?text=" + msg, "_blank");
             triggerToast(`Opening enquiry for ${product.name}.`);
         }
 
@@ -8251,7 +8085,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             const injectElement = document.getElementById("generic-modal-inject");
             injectElement.innerHTML = `
                 <div style="text-align:center;">
-                    <img src="${item.img}" alt="${item.title}" style="width:100%; max-height:450px; object-fit:cover; margin-bottom:20px; border:1px solid var(--border-color);">
+                    <img decoding="async" loading="lazy" src="${item.img}" alt="${item.title}" style="width:100%; max-height:450px; object-fit:cover; margin-bottom:20px; border:1px solid var(--border-color);">
                     <span style="font-size:0.75rem; color:var(--accent-gold); text-transform:uppercase; letter-spacing:2px; display:block;">${item.subtitle}</span>
                     <h2 style="font-size:2rem; color:var(--primary-green); margin: 5px 0 15px;">${item.title}</h2>
                     <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:20px; max-width:500px; margin:0 auto 30px;">This real space represents customized furniture modeling, architectural spatial balance, and structural execution handled by Oak Furniture and Interiors teams.</p>
@@ -8268,12 +8102,12 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             injectElement.innerHTML = `
                 <div class="modal-split">
                     <div>
-                        <img src="${post.img}" alt="${post.tag}" style="width:100%; aspect-ratio:1; object-fit:cover;">
+                        <img decoding="async" loading="lazy" src="${post.img}" alt="${post.tag}" style="width:100%; aspect-ratio:1; object-fit:cover;">
                     </div>
                     <div style="display:flex; flex-direction:column; justify-content:space-between; gap:20px;">
                         <div>
                             <div style="display:flex; align-items:center; gap:10px; margin-bottom:15px; padding-bottom:15px; border-bottom:1px solid var(--border-color);">
-                                <img src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="" style="width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid var(--accent-gold);">
+                                <img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="" style="width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid var(--accent-gold);">
                                 <div>
                                     <strong style="font-size:0.85rem; color:var(--primary-green);">@oakfurnitureandinteriors</strong>
                                     <span style="display:block; font-size:0.7rem; color:var(--text-muted);">Furniture Atelier</span>
@@ -8347,7 +8181,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             const email = input ? input.value.trim() : "";
             if (!email) return;
             const msg = "Hello Oak Furniture & Interiors, please add me to the Studio Despatch newsletter.\nEmail: " + email + "\n(Sent from the website newsletter form)";
-            window.open("https://wa.me/255655761313?text=" + encodeURIComponent(msg), "_blank", "noopener");
+            window.open("https://wa.me/233240246197?text=" + encodeURIComponent(msg), "_blank", "noopener");
             e.target.reset();
             triggerToast("Opening WhatsApp to send your newsletter request to our team.");
         }
@@ -8365,7 +8199,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             ];
             if (val("book-notes")) lines.push("Notes: " + val("book-notes"));
             lines.push("(Sent from the website booking form)");
-            window.open("https://wa.me/255655761313?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+            window.open("https://wa.me/233240246197?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
             document.getElementById("bespoke-booking-form").reset();
             triggerToast(`Thank you ${name}! Opening WhatsApp to send your request to our team.`);
         }
@@ -9721,7 +9555,7 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
             <p>We may update this policy from time to time. The latest version is always available from the "Privacy Policy" link on this website. Last updated: 8 November 2026.</p>
 
             <h3>12. Contact us</h3>
-            <p>For any privacy request or question, message us on WhatsApp at <a href="https://wa.me/255655761313" target="_blank" rel="noopener noreferrer">+255 655 761 313</a>.</p>
+            <p>For any privacy request or question, message us on WhatsApp at <a href="https://wa.me/233240246197" target="_blank" rel="noopener noreferrer">+233 24 024 6197</a>.</p>
         </div>
         <div class="oak-privacy-foot">
             <button type="button" class="btn-outline-dark" id="oak-privacy-close">Close</button>
@@ -10030,27 +9864,11 @@ html body .hero-wordmark, html body .hero-section .hero-wordmark, html body #hom
 (function(){
  'use strict';
  var waOverlay=document.getElementById('oak-wa-overlay');
- var waCard=waOverlay&&waOverlay.querySelector('.oak-wa-card');
+ var waCard=waOverlay&&waOverlay.querySelector('.oc-phone');
  var waLaunch=document.getElementById('oak-whatsapp-launcher');
  var waClose=document.getElementById('oak-wa-close');
  var activeWaAnchor=waLaunch;
- function positionWA(){
-   if(!waOverlay||!activeWaAnchor||!waCard)return;
-   var r=activeWaAnchor.getBoundingClientRect();
-   var vw=document.documentElement.clientWidth||window.innerWidth;
-   var vh=document.documentElement.clientHeight||window.innerHeight;
-   var width=Math.min(352,vw-24);
-   var left=Math.max(12,Math.min(r.left+(r.width/2)-(width/2),vw-width-12));
-   var gap=14;
-   var caret=Math.max(24,Math.min(r.left+(r.width/2)-left,width-24));
-   waOverlay.style.width=width+'px';
-   waOverlay.style.left=left+'px';
-   waOverlay.style.right='auto';
-   waOverlay.style.top='auto';
-   waOverlay.style.bottom=Math.max(10,vh-r.top+gap)+'px';
-   waOverlay.style.setProperty('--wa-caret',caret+'px');
-   waCard.style.maxHeight=Math.max(180,r.top-gap-12)+'px';waCard.style.overflowY='auto';
- }
+ function positionWA(){}
  function closeWA(returnFocus){
    if(!waOverlay)return;
    waOverlay.classList.remove('open');
@@ -10839,26 +10657,6 @@ html body .oak-wa-close:hover{background:rgba(255,255,255,.34)!important}
 @media(prefers-reduced-motion:reduce){.oak-wa-overlay.open .oak-wa-card,.oak-wa-overlay.open .oak-wa-topics a,.oak-wa-pulse{animation:none!important}.oak-wa-topics a{opacity:1;transform:none}}
 </style>
 <style id="oak-polish-v2">
-/* 1 · collection cards: hover actions become a floating pill, inset inside the rounded image */
-html body .product-image-container{ isolation:isolate; }
-html body .product-image-container .product-action-overlay{
-  left:50%; right:auto; width:auto; bottom:-72px; transform:translateX(-50%);
-  padding:7px; gap:6px; border-radius:0; opacity:0; pointer-events:none;
-  background:rgba(8,36,17,.74); border:1px solid rgba(255,255,255,.16);
-  -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4);
-  box-shadow:0 10px 26px -10px rgba(0,0,0,.5);
-  transition:bottom .45s cubic-bezier(.2,.75,.25,1), opacity .3s ease;
-}
-html body .product-card:hover .product-image-container .product-action-overlay,
-html body .product-card:focus-within .product-image-container .product-action-overlay{ bottom:14px; opacity:1; pointer-events:auto; }
-html body .product-image-container .action-overlay-btn{
-  width:40px; height:40px; border-radius:50%; display:grid; place-items:center; padding:0; line-height:1;
-  background:rgba(255,255,255,.1); color:#fff; transition:background .3s ease, color .3s ease, transform .3s ease;
-}
-html body .product-image-container .action-overlay-btn:hover{ background:var(--accent-gold,#c5a059); color:#082411; transform:scale(1.06); }
-@media (hover:none){
-  html body .product-image-container .product-action-overlay{ bottom:12px; opacity:1; pointer-events:auto; }
-}
 
 /* 2 · menu carousel cards: image and caption fill the card exactly, corners clip cleanly */
 html body .oak-sk-card{
@@ -10955,18 +10753,7 @@ html body .wa2 .oak-wa-close:hover{ background:rgba(255,255,255,.16) !important;
 @media(prefers-reduced-motion:reduce){ .oak-wa-overlay.open .oak-wa-card.wa2{ animation:none !important; } }
 </style>
 
-<script id="oak-wa-chat-form">
-(function(){
-  var f=document.getElementById('wa2-form'), i=document.getElementById('wa2-input'); if(!f||!i) return;
-  var d=new Date(), tm=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);
-  document.querySelectorAll('.wa2-time').forEach(function(n){n.textContent=tm;});
-  f.addEventListener('submit',function(e){
-    e.preventDefault(); var v=i.value.trim();
-    window.open('https://wa.me/255655761313?text='+encodeURIComponent(v||'Hello Oak Furniture & Interiors, I would like to enquire.'),'_blank','noopener');
-    i.value='';
-  });
-})();
-</script>
+
 <script>
 /* desktop header glass: switch text to light when the page behind the header is dark */
 (function(){
@@ -11360,9 +11147,9 @@ img, video, iframe, svg { max-width:100%; }
 .products-grid > *, .gallery-grid > *, .feature-columns > *,
 .timeline-grid > *, .story-columns > *, .booking-grid > *,
 .footer-grid > *, .oak-space-grid > * { min-width:0; }
-.product-card, .gallery-item, .feature-box, .service-media,
-.configurator-group, .configurator-preview-card { min-width:0; }
-.product-image, .gallery-item img, .service-media img {
+ .gallery-item, .feature-box, .service-media,
+.configurator-group, .configurator-preview-card{ min-width:0; }
+ .gallery-item img, .service-media img{
   display:block; max-width:100%;
 }
 button, input, select, textarea { max-width:100%; }
@@ -11749,7 +11536,7 @@ html.oak-reduced-motion .osp,html.oak-reduced-motion .osp.open{transition:none}
   badge(unread);
   $('osp-new-count').textContent=newest.length?newest.length+' arrivals':'';
   var notes=$('osp-notes');
-  newest.forEach(function(p){var n=document.createElement('button');n.type='button';n.className='osp-note';n.innerHTML='<img alt="" loading="lazy"><span><b></b><small></small></span>';n.querySelector('img').src=p.image||'';n.querySelector('b').textContent=p.name;n.querySelector('small').textContent=(CATEGORY_LABELS[p.category]||p.category)+' · just added';n.onclick=function(){close();openQuickView(p.id)};notes.appendChild(n)});
+  newest.forEach(function(p){var n=document.createElement('button');n.type='button';n.className='osp-note';n.innerHTML='<img decoding="async" alt="" loading="lazy"><span><b></b><small></small></span>';n.querySelector('img').src=p.image||'';n.querySelector('b').textContent=p.name;n.querySelector('small').textContent=(CATEGORY_LABELS[p.category]||p.category)+' · just added';n.onclick=function(){close();openQuickView(p.id)};notes.appendChild(n)});
   if(!newest.length)notes.textContent='No new arrivals yet.';
   $('osp-disc').onclick=function(){close();navigateTo('shop')};
   /* search */
@@ -11768,7 +11555,7 @@ html.oak-reduced-motion .osp,html.oak-reduced-motion .osp.open{transition:none}
    if(!q){foot.textContent='Tip: press Enter to open the top match.';return}
    var ts=toks(q),out=[],cnt=0;
    function grp(name,items){if(!items.length)return;var g=document.createElement('div');g.className='osp-grp';g.textContent=name;res.appendChild(g);items.slice(0,6).forEach(function(it){cnt++;var b=document.createElement('button');b.type='button';b.className='osp-res';
-    b.innerHTML=(it.img?'<img alt="" loading="lazy" src="'+esc(it.img)+'">':'<span class="osp-ic"><i class="fa-solid '+it.icon+'"></i></span>')+'<span><b>'+hl(it.t,ts)+'</b><small>'+esc(it.s)+'</small></span>';b.onclick=function(){go(it)};if(!top)top=it;res.appendChild(b)})}
+    b.innerHTML=(it.img?'<img decoding="async" alt="" loading="lazy" src="'+esc(it.img)+'">':'<span class="osp-ic"><i class="fa-solid '+it.icon+'"></i></span>')+'<span><b>'+hl(it.t,ts)+'</b><small>'+esc(it.s)+'</small></span>';b.onclick=function(){go(it)};if(!top)top=it;res.appendChild(b)})}
    var prods=[],proj=[],pg=[];
    if(scope==='all'||scope==='product'&&1)prods=(typeof PRODUCTS_DB!=='undefined'?PRODUCTS_DB:[]).filter(function(p){return has([p.name,p.category,CATEGORY_LABELS[p.category]||'',p.theme||'',p.desc||''].join(' '),ts)}).map(function(p){return{type:'product',id:p.id,t:p.name,s:CATEGORY_LABELS[p.category]||p.category,img:p.image}});
    if(scope==='project'||scope==='all')proj=(typeof PORTFOLIO_DB!=='undefined'?PORTFOLIO_DB:[]).filter(function(p){return has([p.title,p.subtitle,p.category].join(' '),ts)}).map(function(p){return{type:'project',id:p.id,t:p.title,s:p.subtitle+' · '+p.category,img:p.img}});
@@ -11900,7 +11687,6 @@ html body .ba-nav-btn {
   html body .ba-nav-dots { gap:6px !important; margin:0 3px !important; min-height:44px !important; }
   html body .ba-nav-dot { flex-basis:9px !important; width:9px !important; min-width:9px !important; height:9px !important; min-height:9px !important; }
   html body .ba-nav-btn { flex-basis:38px !important; width:38px !important; min-width:38px !important; height:38px !important; min-height:38px !important; }
-  html body #shop-view .product-card .product-image-container { overflow:hidden; }
 }
 @media(max-width:360px) {
   html body .ba-nav-dots { gap:5px !important; }
@@ -12282,68 +12068,6 @@ html body .insta-follow-tile,html body .insta-follow-tile *{text-decoration:none
     gap: clamp(13px, 3vw, 19px) !important;
     align-items: stretch !important;
   }
-  html body #shop-products-container .product-card {
-    min-width: 0 !important;
-    border-radius: 0 !important;
-    overflow: hidden !important;
-    transform: none !important;
-    box-shadow: 0 7px 22px rgba(25,38,28,.065) !important;
-  }
-  html body #shop-products-container .product-image-container {
-    width: auto !important;
-    margin: 8px 8px 0 !important;
-    border-radius: 0 !important;
-    aspect-ratio: 4 / 5 !important;
-    overflow: hidden !important;
-    background: #e9e5dc !important;
-  }
-  html body #shop-products-container .product-image-container.is-portrait-image {
-    aspect-ratio: 3 / 4 !important;
-  }
-  html body #shop-products-container .product-image {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: contain !important;
-    object-position: center !important;
-    padding: 4px !important;
-    border-radius: inherit !important;
-    transform: none !important;
-  }
-  html body #shop-products-container .product-info {
-    padding: 13px 13px 16px !important;
-    text-align: left !important;
-  }
-  html body #shop-products-container .product-cat {
-    margin-bottom: 5px !important;
-    font-size: .62rem !important;
-    letter-spacing: .07em !important;
-  }
-  html body #shop-products-container .product-name {
-    margin: 0 !important;
-    font-size: clamp(.86rem, 3.4vw, 1rem) !important;
-    line-height: 1.35 !important;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  html body #shop-products-container .product-action-overlay {
-    bottom: 10px !important;
-    opacity: 1 !important;
-    pointer-events: auto !important;
-    padding: 5px !important;
-    gap: 5px !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    background: rgba(8,36,17,.84) !important;
-    transition: opacity .16s ease, transform .16s ease !important;
-  }
-  html body #shop-products-container .action-overlay-btn {
-    width: 38px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-  }
   html body #shop-view .oak-load-more-wrap { padding: 26px 0 4px !important; }
   html body #shop-view .oak-load-more-wrap button {
     min-height: 48px !important;
@@ -12353,10 +12077,10 @@ html body .insta-follow-tile,html body .insta-follow-tile *{text-decoration:none
 
   /* Faster, lighter feedback on touch; do not animate hover states on a touchscreen. */
   html body .page-view { transition: opacity .26s ease, transform .26s ease !important; }
-  html body .product-card,
+
   html body .gallery-item,
   html body .feature-box,
-  html body .service-media { transition-duration: .2s !important; }
+  html body .service-media{ transition-duration: .2s !important; }
   html body .hero-slide .hero-title,
   html body .hero-slide .hero-desc,
   html body .hero-slide .hero-btn-group,
@@ -12369,14 +12093,6 @@ html body .insta-follow-tile,html body .insta-follow-tile *{text-decoration:none
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 10px !important;
   }
-  html body #shop-products-container .product-image-container,
-  html body #shop-products-container .product-image-container.is-portrait-image {
-    aspect-ratio: 1 / 1 !important;
-    margin: 0 !important;
-    border-radius: 0 !important;
-  }
-  html body #shop-products-container .product-info { padding: 10px 10px 12px !important; }
-  html body #shop-products-container .product-name { font-size: .86rem !important; }
   html body #home-view > .hero-section {
     --hp-h: clamp(326px, 84vw, 378px);
   }
@@ -12403,11 +12119,9 @@ html body .insta-follow-tile,html body .insta-follow-tile *{text-decoration:none
 
 /* Reduced-motion users still get the same layout and immediate state changes. */
 @media (prefers-reduced-motion: reduce) {
-  html body #home-view > .hero-section .hero-slide .hs-media,
-  html body #shop-products-container .product-card,
-  html body #shop-products-container .product-action-overlay,
+html body #home-view > .hero-section .hero-slide .hs-media,
   html body #shop-view .oak-infinite-toggle,
-  html body .page-view { transition: none !important; animation: none !important; }
+  html body .page-view{ transition: none !important; animation: none !important; }
 }
 
 /* Shorter card reveal and collapse cycles; interaction feedback is not held behind long fades. */
@@ -12415,10 +12129,6 @@ html body .insta-follow-tile,html body .insta-follow-tile *{text-decoration:none
 
 html body #shop-view .oak-collection-lightfield { transition-duration: .32s !important; }
 html body #shop-view .oak-infinite-toggle { transition-duration: .22s !important; }
-@media (hover: none) {
-  html body #shop-products-container .product-card:hover { transform: none !important; }
-  html body #shop-products-container .product-card:hover .product-image { transform: none !important; }
-}
 </style>
 
 
@@ -12474,43 +12184,6 @@ html body #shop-view .oak-infinite-toggle { transition-duration: .22s !important
     margin-inline: auto !important;
   }
 }
-
-/* Collection photos fill their rounded image window edge-to-edge without oversized framing. */
-html body #shop-products-container .product-card { overflow: hidden !important; }
-html body #shop-products-container .product-image-container {
-  display: block !important;
-  width: 100% !important;
-  margin: 0 !important;
-  border-radius: 0 !important;
-  overflow: hidden !important;
-  background: #e9e5dc !important;
-  aspect-ratio: 5 / 4 !important;
-}
-html body #shop-products-container .product-image-container.is-portrait-image {
-  aspect-ratio: 4 / 5 !important;
-}
-html body #shop-products-container .product-image {
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  max-width: none !important;
-  max-height: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-radius: inherit !important;
-  object-fit: cover !important;
-  object-position: center !important;
-  background: transparent !important;
-  transform: none !important;
-}
-@media (max-width: 560px) {
-  html body #shop-products-container .product-image-container { aspect-ratio: 5 / 4 !important; }
-  html body #shop-products-container .product-image-container.is-portrait-image { aspect-ratio: 4 / 5 !important; }
-}
-@media (max-width: 380px) {
-  html body #shop-products-container .product-image-container { aspect-ratio: 5 / 4 !important; }
-}
 </style>
 
 
@@ -12535,85 +12208,24 @@ html body #shop-products-container .product-image {
     gap: 22px !important;
   }
 }
-@media (min-width: 769px) {
-  html body #shop-products-container .product-card {
-    display: flex !important; flex-direction: column !important;
-    min-width: 0 !important; height: 100% !important;
-    border-radius: 0 !important; overflow: hidden !important;
-  }
-  html body #shop-products-container .product-image-container,
-  html body #shop-products-container .product-image-container.is-portrait-image {
-    flex: 0 0 auto !important; width: 100% !important;
-    aspect-ratio: 4 / 3 !important; height: auto !important;
-    margin: 0 !important; border-radius: 0 !important;
-  }
-  html body #shop-products-container .product-image {
-    display: block !important;
-    width: 100% !important; height: 100% !important;
-    max-width: none !important; max-height: none !important;
-    object-fit: cover !important; object-position: center !important;
-    padding: 0 !important; margin: 0 !important;
-    border-radius: inherit !important;
-  }
-  html body #shop-products-container .product-info {
-    display: flex !important; flex: 1 1 auto !important;
-    flex-direction: column !important; align-items: center !important;
-    justify-content: flex-start !important; min-width: 0 !important;
-    padding: 17px 16px 19px !important;
-  }
-  html body #shop-products-container .product-name {
-    min-height: 2.8em !important; line-height: 1.4 !important;
-    display: -webkit-box !important; -webkit-line-clamp: 2 !important;
-    -webkit-box-orient: vertical !important; overflow: hidden !important;
-  }
-}
 </style>
 
 
 <style id="oak-square-and-fill">
-/* Square corners everywhere except true circles and switches; media always fills its frame. */
-html body #shop-products-container .product-card,
+
 html body .gallery-item, html body .feature-box, html body .service-media,
-html body .project-card, html body .portfolio-item { overflow: hidden; }
-html body .product-image-container, html body .gallery-item, html body .service-media,
-html body .project-card .project-image, html body .portfolio-item { overflow: hidden; }
-html body .product-image-container > img, html body .product-image,
+html body .project-card, html body .portfolio-item{ overflow: hidden; }
+ html body .gallery-item, html body .service-media,
+html body .project-card .project-image, html body .portfolio-item{ overflow: hidden; }
+
 html body .gallery-item > img, html body .service-media > img,
-html body .project-card img, html body .portfolio-item img {
+html body .project-card img, html body .portfolio-item img{
   width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center !important;
   display: block; border-radius: 0 !important;
 }
 </style>
 
 <style id="oak-overlay-cards-and-ba-fit">
-/* Collections: image fills the whole card; caption sits on a dark gradient with white text (carousel style). */
-html body #shop-products-container .product-card{
-  position:relative !important; display:block !important; padding:0 !important; height:auto !important;
-  aspect-ratio:4 / 5; overflow:hidden !important; background:#0b2a16 !important; border:0 !important;
-}
-html body #shop-products-container .product-image-container,
-html body #shop-products-container .product-image-container.is-portrait-image{
-  position:absolute !important; inset:0 !important; width:100% !important; height:100% !important;
-  aspect-ratio:auto !important; margin:0 !important; border-radius:0 !important; flex:none !important;
-}
-html body #shop-products-container .product-image{
-  width:100% !important; height:100% !important; object-fit:cover !important; object-position:center !important;
-  padding:0 !important; margin:0 !important; max-width:none !important; max-height:none !important; display:block !important;
-}
-html body #shop-products-container .product-badge{ display:none !important; }
-html body #shop-products-container .product-info{
-  position:absolute !important; left:0; right:0; bottom:0; z-index:3; display:block !important; flex:none !important;
-  text-align:left !important; padding:34px clamp(10px,1.6vw,18px) clamp(10px,1.4vw,16px) !important; min-height:0 !important;
-  background:linear-gradient(180deg,rgba(6,22,12,0) 0%,rgba(6,22,12,.55) 45%,rgba(6,22,12,.9) 100%) !important;
-  pointer-events:none;
-}
-html body #shop-products-container .product-cat{
-  margin:0 0 3px !important; color:#d9b56a !important; font-size:clamp(.54rem,.8vw,.66rem) !important; letter-spacing:.14em !important; text-transform:uppercase !important;
-}
-html body #shop-products-container .product-name{
-  margin:0 !important; min-height:0 !important; color:#fff !important; font-size:clamp(.8rem,1.15vw,1.02rem) !important; line-height:1.25 !important; text-align:left !important;
-}
-html body #shop-products-container .product-action-overlay{ z-index:4 !important; }
 
 /* Before/After launch card: balanced stage, tag + inset on top, copy underneath, nothing overlapping. */
 @media (max-width:860px){
@@ -12632,19 +12244,6 @@ html body #shop-products-container .product-action-overlay{ z-index:4 !important
 </style>
 
 <style id="oak-action-menu-rounded-raised">
-/* Hover/quick-action menu: rounded rectangle, lifted clear of the caption. */
-html body #shop-products-container .product-card .product-image-container .product-action-overlay,
-html body #shop-products-container .product-card:hover .product-image-container .product-action-overlay,
-html body #shop-products-container .product-card:focus-within .product-image-container .product-action-overlay{
-  bottom:clamp(84px,25%,104px) !important; border-radius:16px !important; padding:6px !important; gap:6px !important;
-}
-html body #shop-products-container .product-card:not(:hover):not(:focus-within) .product-image-container .product-action-overlay{ bottom:clamp(60px,18%,80px) !important; }
-@media (hover:none){
-  html body #shop-products-container .product-card .product-image-container .product-action-overlay{ bottom:clamp(84px,25%,104px) !important; }
-}
-html body #shop-products-container .product-card .product-image-container .action-overlay-btn{
-  border-radius:11px !important; width:38px !important; height:38px !important; min-height:38px !important;
-}
 </style>
 
 <style id="oak-hero-taller">
@@ -13256,7 +12855,7 @@ html body #home-view > .hero-section .slider-arrow{ border-radius:12px !importan
     -webkit-backdrop-filter:blur(18px) saturate(1.4); backdrop-filter:blur(18px) saturate(1.4); transition:background .5s ease, border-color .5s ease;
   }
   html body header#site-header.scrolled::before{ background:rgba(6,18,11,.96); }
-  html body:has(#home-view.active-view) header#site-header:not(.scrolled)::before{ background:transparent !important; border-color:transparent !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+  html body:is(.vw-home,#_._n) header#site-header:not(.scrolled)::before{ background:transparent !important; border-color:transparent !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
 
   html body header#site-header:not(.scrolled) .logo-area{ background:transparent !important; border:0 !important; box-shadow:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; padding:0 22px 0 14px !important; }
   html body header#site-header:not(.scrolled) .logo-area .logo-symbol{ box-shadow:inset 0 0 0 1px rgba(255,255,255,.25); }
@@ -13315,7 +12914,7 @@ html body #home-view > .hero-section .slider-arrow{ border-radius:12px !importan
 }
 
 @media (min-width:769px){
-  html body header#site-header::before,html body header#site-header.scrolled::before,html body:has(#home-view.active-view) header#site-header:not(.scrolled)::before{ background:#fff !important; border:1px solid rgba(11,42,23,.08) !important; border-radius:12px !important; box-shadow:0 18px 40px -26px rgba(0,0,0,.55); -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+  html body header#site-header::before,html body header#site-header.scrolled::before,html body:is(.vw-home,#_._n) header#site-header:not(.scrolled)::before{ background:#fff !important; border:1px solid rgba(11,42,23,.08) !important; border-radius:12px !important; box-shadow:0 18px 40px -26px rgba(0,0,0,.55); -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
 
   html body header#site-header:not(.scrolled) .logo-text-group h1{ color:#0b2a17 !important; }
   html body header#site-header:not(.scrolled) .logo-text-group span{ color:#9a7a36 !important; }
@@ -13520,12 +13119,8 @@ html body .page-view{ transition:opacity .5s ease,transform .6s var(--ease-out);
 html body button,html body .btn-gold,html body .btn-white-outline,html body [class*="btn-"]{ transition:transform .45s var(--ease-out),background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .45s ease; }
 @media (hover:hover){
   html body .btn-gold:hover,html body .btn-white-outline:hover,html body .btn-outline-gold:hover,html body .btn-outline-dark:hover{ transform:translateY(-2px); box-shadow:0 16px 28px -16px rgba(11,42,23,.55); }
-  html body .product-card{ transition:transform .6s var(--ease-out),box-shadow .6s ease; }
-  html body .product-card:hover{ transform:translateY(-6px); box-shadow:0 30px 50px -28px rgba(11,42,23,.5); }
-  html body .product-card img{ transition:transform 1.1s var(--ease-out); }
-  html body .product-card:hover img{ transform:scale(1.045); }
 }
-html body button:active,html body .btn-gold:active,html body .btn-white-outline:active,html body .product-card:active{ transform:scale(.97); transition-duration:.12s; }
+html body button:active,html body .btn-gold:active,html body .btn-white-outline:active{ transform:scale(.97); transition-duration:.12s; }
 @media (prefers-reduced-motion:reduce){
   html body .reveal{ transform:none; transition:opacity .2s ease; }
   html body header#site-header,html body header#site-header::before{ transition-duration:.01s !important; }
@@ -13560,7 +13155,7 @@ html body button:active,html body .btn-gold:active,html body .btn-white-outline:
 /* ============ TOP STATE · flat black bar, gold links, lemon-green hover ============ */
 @media (min-width:769px){
   html body header#site-header:not(.scrolled){ --hy:0px; --hh:68px; }
-  html body header#site-header:not(.scrolled)::before,html body:has(#home-view.active-view) header#site-header:not(.scrolled)::before{ left:0 !important; right:0 !important; border-radius:0 !important; border:0 !important; border-bottom:1px solid rgba(197,160,89,.45) !important; background:#0a0a0a !important; box-shadow:0 18px 40px -28px rgba(0,0,0,.7) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+  html body header#site-header:not(.scrolled)::before,html body:is(.vw-home,#_._n) header#site-header:not(.scrolled)::before{ left:0 !important; right:0 !important; border-radius:0 !important; border:0 !important; border-bottom:1px solid rgba(197,160,89,.45) !important; background:#0a0a0a !important; box-shadow:0 18px 40px -28px rgba(0,0,0,.7) !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
   html body header#site-header:not(.scrolled) .logo-text-group h1{ color:#fff !important; }
   html body header#site-header:not(.scrolled) .logo-text-group span{ color:#c5a059 !important; }
   html body header#site-header:not(.scrolled) nav ul#nav-links-list li a{ color:#c5a059 !important; }
@@ -13617,7 +13212,7 @@ html body #home-view > .ht .ht-card{ border-radius:0 !important; }
 }
 </style>
 <style id="oak-elegant-header">
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap');
+
 @media (min-width:769px){
  html body header#site-header,html body header#site-header.scrolled,html body header#site-header.scrolled.on-dark,html body header#site-header.scrolled.glass-dark,html body header#site-header:not(.scrolled){ --hy:0px; --hh:84px; background:transparent !important; }
  html body header#site-header::before,html body header#site-header.scrolled::before,html body header#site-header.scrolled.on-dark::before,html body header#site-header.scrolled.glass-dark::before,html body header#site-header:not(.scrolled)::before{ top:0 !important; left:0 !important; right:0 !important; height:84px !important; border:0 !important; border-radius:0 !important; background:linear-gradient(180deg,#0d0d0c 0%,#060606 100%) !important; box-shadow:0 22px 44px -30px rgba(0,0,0,.85) !important; opacity:1 !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
@@ -13828,7 +13423,7 @@ html body header#site-header .logo-area .logo-symbol,html body header#site-heade
 }
 </style>
 <style id="oak-white-header-win">
-@media (min-width:769px){ html:root:root:root:root body header#site-header::before,html:root:root:root:root body header#site-header.scrolled::before,html:root:root:root:root body header#site-header.scrolled.on-dark::before,html:root:root:root:root body header#site-header.scrolled.glass-dark::before,html:root:root:root:root body header#site-header:not(.scrolled)::before,html:root:root:root:root body header#site-header.on-dark::before,html:root:root:root:root body header#site-header.glass-dark::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header.scrolled::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header.scrolled.on-dark::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header.scrolled.glass-dark::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header:not(.scrolled)::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header.on-dark::before,html:root:root:root:root body:has(#home-view.active-view) header#site-header.glass-dark::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header.scrolled::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header.scrolled.on-dark::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header.scrolled.glass-dark::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header:not(.scrolled)::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header.on-dark::before,html:root:root:root:root body:has(.page-view.active-view) header#site-header.glass-dark::before{ background:linear-gradient(180deg,#ffffff 0%,#fbf9f5 100%) !important; box-shadow:0 18px 40px -32px rgba(60,45,15,.35) !important; border-bottom:0 !important; } }
+@media (min-width:769px){ html:root:root:root:root body header#site-header::before,html:root:root:root:root body header#site-header.scrolled::before,html:root:root:root:root body header#site-header.scrolled.on-dark::before,html:root:root:root:root body header#site-header.scrolled.glass-dark::before,html:root:root:root:root body header#site-header:not(.scrolled)::before,html:root:root:root:root body header#site-header.on-dark::before,html:root:root:root:root body header#site-header.glass-dark::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header.scrolled::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header.scrolled.on-dark::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header.scrolled.glass-dark::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header:not(.scrolled)::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header.on-dark::before,html:root:root:root:root body:is(.vw-home,#_._n) header#site-header.glass-dark::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header.scrolled::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header.scrolled.on-dark::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header.scrolled.glass-dark::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header:not(.scrolled)::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header.on-dark::before,html:root:root:root:root body:is(.vw-any,._n._n) header#site-header.glass-dark::before{ background:linear-gradient(180deg,#ffffff 0%,#fbf9f5 100%) !important; box-shadow:0 18px 40px -32px rgba(60,45,15,.35) !important; border-bottom:0 !important; } }
 </style>
 <style id="oak-ref-hero">
 /* ===== Hero: title top-left, spotlight card bottom-right (flush, rectangular) ===== */
@@ -13969,32 +13564,7 @@ html:root body #shop-view .shop-search-input:focus{border-bottom-color:var(--oc-
 html:root body #shop-view .shop-search-input::placeholder{color:#a9a59a !important;font-weight:300 !important}
 html:root body #shop-view .shop-sort-select{appearance:none !important;-webkit-appearance:none !important;margin-left:auto !important;padding:12px 24px 12px 0 !important;border:0 !important;border-bottom:1px solid #d9d4c9 !important;border-radius:0 !important;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%237a776f' stroke-width='1.2'/%3E%3C/svg%3E") right 2px center no-repeat !important;font:500 .7rem "Outfit","Poppins",sans-serif !important;letter-spacing:.12em !important;text-transform:uppercase !important;color:var(--oc-ink) !important;cursor:pointer !important;outline:none !important;box-shadow:none !important}
 .osf-count{flex:none !important;font:500 .62rem "Outfit","Poppins",sans-serif !important;letter-spacing:.12em !important;text-transform:uppercase !important;color:var(--oc-mute) !important;white-space:nowrap !important}
-
-/* ---------- grid + cards ---------- */
-html:root body #shop-view .products-grid .product-card::before,html:root body #shop-view .products-grid .product-card::after{display:none !important;content:none !important}
 html:root body #shop-view .products-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:clamp(10px,1.1vw,16px) !important;counter-reset:ocp !important;margin:0 !important;padding:0 !important}
-html:root body #shop-view .products-grid .product-card{position:relative !important;counter-increment:ocp !important;aspect-ratio:4/5 !important;overflow:hidden !important;margin:0 !important;padding:0 !important;border:0 !important;border-radius:0 !important;background:linear-gradient(100deg,#e9e4da 30%,#f2eee6 50%,#e9e4da 70%) 0 0/200% 100% !important;animation:ocShimmer 2.2s linear infinite !important;box-shadow:none !important;transform:none !important;cursor:default !important}
-html:root body #shop-view .products-grid .product-card.oak-card-in{animation:ocRise 1s var(--oc-ease) both,ocShimmer 2.2s linear infinite !important}
-html:root body #shop-view .products-grid .product-card:hover{transform:none !important;box-shadow:none !important}
-html:root body #shop-view .product-card .product-image-container{position:absolute !important;inset:0 !important;height:auto !important;width:100% !important;aspect-ratio:auto !important;border-radius:0 !important;background:none !important;overflow:hidden !important;animation:ocCurtain 1.25s cubic-bezier(.77,0,.18,1) calc(var(--oak-d,0ms) + 60ms) both !important}
-html:root body #shop-view .product-card .product-image-container::before{content:"" !important;position:absolute !important;inset:0 !important;z-index:1 !important;pointer-events:none !important;background:linear-gradient(180deg,rgba(32,24,17,.34) 0%,rgba(32,24,17,0) 30%) !important}
-html:root body #shop-view .product-card .product-image-container::after{content:counter(ocp,decimal-leading-zero) !important;position:absolute !important;z-index:3 !important;top:0 !important;right:0 !important;width:50px !important;height:42px !important;display:grid !important;place-items:center !important;background:#fff !important;color:var(--oc-ink) !important;font:500 .76rem "Outfit","Poppins",sans-serif !important;letter-spacing:.04em !important;transition:width .6s var(--oc-ease),background .45s,color .45s !important}
-html:root body #shop-view .product-card:hover .product-image-container::after{width:66px !important;background:var(--oc-brown) !important;color:#fff !important}
-html:root body #shop-view .product-card .product-image,html:root body #shop-view .product-card .product-image-container.is-portrait-image .product-image{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;max-width:none !important;object-fit:cover !important;object-position:center !important;border-radius:0 !important;transform:none !important;transition:transform 1.6s var(--oc-ease),filter .8s !important;animation:ocZoom 1.8s var(--oc-ease) calc(var(--oak-d,0ms) + 60ms) both !important}
-html:root body #shop-view .product-card:hover .product-image{transform:scale(1.07) !important}
-html:root body #shop-view .product-card .product-badge{position:absolute !important;z-index:3 !important;top:18px !important;left:18px !important;margin:0 !important;padding:0 !important;border:0 !important;background:none !important;box-shadow:none !important;border-radius:0 !important;max-width:calc(100% - 90px) !important;font:500 .58rem "Outfit","Poppins",sans-serif !important;letter-spacing:.14em !important;text-transform:uppercase !important;line-height:1.5 !important;color:rgba(255,255,255,.9) !important;text-shadow:0 1px 10px rgba(0,0,0,.35) !important}
-html:root body #shop-view .product-card .product-info{position:absolute !important;z-index:2 !important;left:0 !important;right:0 !important;bottom:0 !important;margin:0 !important;padding:64px 20px 18px !important;background:linear-gradient(0deg,rgba(32,24,17,.82) 0%,rgba(32,24,17,.45) 55%,rgba(32,24,17,0) 100%) !important;text-align:left !important;transition:transform .8s var(--oc-ease) !important}
-html:root body #shop-view .product-card:hover .product-info{transform:translateY(-3px) !important}
-html:root body #shop-view .product-card .product-cat{margin:0 0 7px !important;font:500 .58rem "Outfit","Poppins",sans-serif !important;letter-spacing:.14em !important;text-transform:uppercase !important;color:rgba(255,255,255,.72) !important}
-html:root body #shop-view .product-card .product-name{margin:0 !important;font:400 1.05rem/1.3 "Outfit","Poppins",sans-serif !important;letter-spacing:-.01em !important;color:#fff !important;display:-webkit-box !important;-webkit-line-clamp:2 !important;-webkit-box-orient:vertical !important;overflow:hidden !important}
-/* hover actions: a small rounded rectangle, lifted clear of the name */
-html:root body #shop-view .product-card .product-action-overlay{position:absolute !important;z-index:4 !important;left:50% !important;right:auto !important;top:auto !important;bottom:104px !important;width:auto !important;height:auto !important;inset:auto auto 104px 50% !important;display:flex !important;gap:1px !important;padding:0 !important;background:#fff !important;border-radius:10px !important;overflow:hidden !important;opacity:0 !important;visibility:hidden !important;transform:translate(-50%,16px) !important;box-shadow:0 18px 36px -14px rgba(32,24,17,.5) !important;transition:opacity .55s var(--oc-ease),transform .7s var(--oc-ease),visibility 0s linear .55s !important}
-html:root body #shop-view .product-card:hover .product-action-overlay,html:root body #shop-view .product-card:focus-within .product-action-overlay{opacity:1 !important;visibility:visible !important;transform:translate(-50%,0) !important;transition-delay:0s !important}
-html:root body #shop-view .product-card .action-overlay-btn{width:46px !important;height:42px !important;margin:0 !important;border:0 !important;border-radius:0 !important;background:#fff !important;color:var(--oc-ink) !important;display:grid !important;place-items:center !important;font-size:.9rem !important;box-shadow:none !important;transform:none !important;transition:background .4s,color .4s !important}
-html:root body #shop-view .product-card .action-overlay-btn+.action-overlay-btn{border-left:1px solid #eee9df !important}
-html:root body #shop-view .product-card .action-overlay-btn:hover{background:var(--oc-brown) !important;color:#fff !important;transform:none !important}
-@media (hover:none){html:root body #shop-view .product-card .product-action-overlay{opacity:1 !important;visibility:visible !important;transform:translate(-50%,0) !important}}
-html:root body #shop-view .product-card.oak-card-collapse{transition:opacity .35s ease,transform .35s ease !important}
 
 /* ---------- load more ---------- */
 html:root body #shop-view .oak-load-more-wrap{display:flex !important;flex-direction:column !important;align-items:center !important;gap:16px !important;margin:clamp(40px,5vw,72px) 0 0 !important}
@@ -14016,11 +13586,6 @@ html:root body #shop-view .oak-load-more-count{margin:0 !important;font:500 .62r
  html:root body #shop-view .shop-search-input-wrapper{flex:1 1 100% !important;max-width:none !important}
  html:root body #shop-view .shop-sort-select{margin-left:0 !important}
  html:root body #shop-view .products-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important}
- html:root body #shop-view .product-card .product-info{padding:48px 12px 12px !important}
- html:root body #shop-view .product-card .product-name{font-size:.84rem !important}
- html:root body #shop-view .product-card .product-badge{top:12px !important;left:12px !important;font-size:.5rem !important}
- html:root body #shop-view .product-card .product-image-container::after{width:40px !important;height:34px !important;font-size:.66rem !important}
- html:root body #shop-view .product-card .product-action-overlay{bottom:76px !important;inset:auto auto 76px 50% !important}
 }
 @media (prefers-reduced-motion:reduce){html:root body #shop-view *{animation-duration:.01s !important;animation-delay:0s !important;transition-duration:.01s !important}}
 </style>
@@ -14046,19 +13611,14 @@ html:root body #shop-view .oak-load-more-count{margin:0 !important;font:500 .62r
 })();
 </script>
 <style id="oak-col-redesign-fix">
-html:root body #shop-view .product-card .product-image-container::after,html:root body #shop-view .product-card .product-image-container::before{opacity:1 !important;visibility:visible !important;transform:none !important;filter:none !important}
-html:root body #shop-view .product-card .product-badge{display:block !important;opacity:1 !important;visibility:visible !important;width:auto !important;height:auto !important}
 html:root body #shop-view .shop-utility-panel{flex-direction:row !important;flex-wrap:nowrap !important;align-items:center !important;justify-content:flex-start !important}
 html:root body #shop-view .shop-utility-panel .shop-sort-select{width:auto !important;flex:0 0 auto !important;min-width:190px !important;margin-left:auto !important}
 html:root body #shop-view .shop-utility-panel .osf-count{margin-left:0 !important}
 @media (max-width:768px){html:root body #shop-view .shop-utility-panel{flex-wrap:wrap !important}html:root body #shop-view .shop-utility-panel .shop-sort-select{margin-left:0 !important;min-width:0 !important;flex:1 1 auto !important}}
 </style>
 <style id="oak-col-redesign-fix2">
-html:root body #shop-view .product-card .product-badge{transform:none !important;right:auto !important;text-align:left !important;text-indent:0 !important;overflow:visible !important;white-space:nowrap !important;left:18px !important;top:16px !important;writing-mode:horizontal-tb !important;letter-spacing:.14em !important}
-@media (max-width:768px){html:root body #shop-view .product-card .product-badge{left:12px !important;top:12px !important;white-space:normal !important}}
 </style>
 <style id="oak-col-redesign-fix3">
-html:root body #shop-view .product-card .product-badge{display:none !important}
 html:root body #shop-view .shop-filter-bar .osf-ind{bottom:0 !important;top:auto !important;height:2px !important;background:#0d3a1e !important}
 html:root body #shop-view .shop-filter-bar{padding-bottom:0 !important}
 </style>
@@ -14278,7 +13838,6 @@ html:root body .ab-copy p:first-child{color:#1b1a17 !important}
 html:root body #home-view > .ht .ht-p{color:rgba(255,255,255,.94) !important}
 /* small uppercase labels */
 html:root body .och-eye,html:root body .ab-eye,html:root body .oak-cats-head .eb,html:root body .insta-eyebrow,html:root body .menu-eyebrow,html:root body .osf-count,html:root body .oak-load-more-count,html:root body .oak-pref-label,html:root body .ab-sign span,html:root body .oak-sk-eyebrow{font-weight:500 !important;color:#5f5b53 !important}
-html:root body .product-card .product-name{font-weight:400 !important}
 html:root body .shop-filter-bar .filter-btn{font-weight:500 !important;color:#6d6a62 !important}
 html:root body .shop-filter-bar .filter-btn.active-filter{color:#1b1a17 !important}
 html:root body nav ul#nav-links-list li a{font-weight:500 !important}
@@ -14588,39 +14147,8 @@ html:root:root body #home-view > .ht .hv-ar{ width:34px !important; height:34px 
 <style id="oak-cards-refined">
 /* Collections cards, modelled on the menu's featured-piece cards: photo on top, solid dark caption panel below. */
 html:root:root body #shop-view .products-grid{ gap:clamp(12px,1.4vw,22px) !important; --cap:96px; }
-html:root:root body #shop-view .products-grid .product-card{ aspect-ratio:3/4 !important; background:#151512 !important; animation:none !important; box-shadow:0 22px 40px -26px rgba(0,0,0,.55) !important; }
-html:root:root body #shop-view .products-grid .product-card.oak-card-in{ animation:ocRise 1s var(--oc-ease) both !important; }
-/* photo area stops where the caption panel begins */
-html:root:root body #shop-view .product-card .product-image-container{ inset:0 0 var(--cap) 0 !important; height:auto !important; background:#e9e4da !important; }
-html:root:root body #shop-view .product-card .product-image-container::before{ background:linear-gradient(180deg,rgba(18,14,10,.32),rgba(18,14,10,0) 28%) !important; }
-/* index numeral */
-html:root:root body #shop-view .product-card .product-image-container::after{ top:clamp(14px,1.4vw,18px) !important; left:clamp(14px,1.4vw,18px) !important; right:auto !important; width:auto !important; height:auto !important; display:block !important; background:none !important; color:rgba(255,255,255,.95) !important; font:italic 500 clamp(1rem,1.2vw,1.2rem)/1 "Cormorant Garamond",Georgia,serif !important; letter-spacing:.06em !important; text-shadow:0 1px 12px rgba(0,0,0,.5) !important; }
-html:root:root body #shop-view .product-card:hover .product-image-container::after{ width:auto !important; background:none !important; color:#e2c585 !important; }
-/* hairline frame around the photo only */
-html:root:root body #shop-view .products-grid .product-card::after{ display:block !important; content:"" !important; position:absolute !important; left:clamp(8px,.9vw,12px) !important; right:clamp(8px,.9vw,12px) !important; top:clamp(8px,.9vw,12px) !important; bottom:calc(var(--cap) + clamp(8px,.9vw,12px)) !important; z-index:3 !important; border:1px solid rgba(226,197,133,0) !important; pointer-events:none !important; transition:border-color .7s var(--oc-ease) !important; }
-html:root:root body #shop-view .products-grid .product-card:hover::after,html:root:root body #shop-view .products-grid .product-card:focus-within::after{ border-color:rgba(226,197,133,.7) !important; }
-/* caption panel */
-html:root:root body #shop-view .product-card .product-info{ position:absolute !important; left:0 !important; right:0 !important; bottom:0 !important; height:var(--cap) !important; box-sizing:border-box !important; padding:0 clamp(16px,1.6vw,22px) !important; display:flex !important; flex-direction:column !important; justify-content:center !important; background:#151512 !important; border-top:2px solid #c9a24b !important; transform:none !important; }
-html:root:root body #shop-view .product-card .product-info::before{ content:none !important; display:none !important; }
-html:root:root body #shop-view .product-card .product-cat{ text-align:left !important; margin:0 0 6px !important; font:500 .56rem "Outfit","Poppins",sans-serif !important; letter-spacing:.2em !important; color:#e2c585 !important; }
-html:root:root body #shop-view .product-card .product-name{ font:500 clamp(1.1rem,1.4vw,1.42rem)/1.15 "Cormorant Garamond",Georgia,serif !important; letter-spacing:.005em !important; color:#fff !important; }
-html:root:root body #shop-view .product-card:hover .product-info{ transform:none !important; }
-html:root:root body #shop-view .product-card:hover .product-image{ transform:scale(1.045) !important; }
-/* view / WhatsApp: tucked into the photo's bottom-right corner, equal square buttons */
-html:root:root body #shop-view .product-card .product-action-overlay{ position:absolute !important; inset:auto clamp(12px,1.2vw,16px) clamp(12px,1.2vw,16px) auto !important; top:auto !important; left:auto !important; bottom:clamp(12px,1.2vw,16px) !important; right:clamp(12px,1.2vw,16px) !important; width:auto !important; display:flex !important; gap:6px !important; background:transparent !important; box-shadow:none !important; border-radius:0 !important; overflow:visible !important; padding:0 !important; opacity:0 !important; visibility:hidden !important; transform:translateY(8px) !important; transition:opacity .45s var(--oc-ease),transform .6s var(--oc-ease),visibility 0s linear .45s !important; }
-html:root:root body #shop-view .product-card:hover .product-action-overlay,html:root:root body #shop-view .product-card:focus-within .product-action-overlay{ opacity:1 !important; visibility:visible !important; transform:none !important; transition-delay:0s !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn{ width:38px !important; height:38px !important; border-radius:10px !important; border:0 !important; background:#fff !important; color:#151512 !important; display:grid !important; place-items:center !important; font-size:.92rem !important; box-shadow:0 10px 22px -10px rgba(0,0,0,.55) !important; border-left:0 !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn:hover{ background:#c9a24b !important; color:#151512 !important; }
-@media (hover:none){ html:root:root body #shop-view .product-card .product-action-overlay{ opacity:1 !important; visibility:visible !important; transform:none !important; } }
 @media (max-width:768px){
   html:root:root body #shop-view .products-grid{ gap:10px !important; --cap:78px; }
-  html:root:root body #shop-view .product-card .product-info{ padding:0 11px !important; }
-  html:root:root body #shop-view .product-card .product-cat{ font-size:.46rem !important; letter-spacing:.14em !important; margin-bottom:4px !important; }
-  html:root:root body #shop-view .product-card .product-name{ font-size:.98rem !important; font-weight:600 !important; line-height:1.1 !important; }
-  html:root:root body #shop-view .product-card .product-image-container::after{ top:10px !important; left:11px !important; font-size:.88rem !important; }
-  html:root:root body #shop-view .products-grid .product-card::after{ left:6px !important; right:6px !important; top:6px !important; bottom:calc(var(--cap) + 6px) !important; }
-  html:root:root body #shop-view .product-card .product-action-overlay{ inset:auto 8px 8px auto !important; bottom:8px !important; right:8px !important; gap:5px !important; }
-  html:root:root body #shop-view .product-card .action-overlay-btn{ width:32px !important; height:32px !important; font-size:.8rem !important; }
 }
 </style>
 <style id="oak-infinite-v2-css">
@@ -14642,9 +14170,6 @@ html body #shop-view .oak-inf-endcap.is-done{ display:flex !important; animation
 @keyframes oakInfEnd{ from{ opacity:0; transform:translateY(24px) } to{ opacity:1; transform:none } }
 #shop-view .oak-inf-endcap .oak-inf-top{ margin-top:6px; min-height:44px; padding:0 22px; border:1px solid #151512; background:transparent; color:#151512; font:500 .68rem "Outfit","Poppins",sans-serif; letter-spacing:.2em; text-transform:uppercase; cursor:pointer; transition:background .4s,color .4s; }
 #shop-view .oak-inf-endcap .oak-inf-top:hover{ background:#151512; color:#fff; }
-/* cards glide in as they reach the screen (infinite mode only) */
-html:root:root body #shop-view .products-grid .product-card.oak-pre{ animation:none !important; opacity:0 !important; transform:translateY(54px) scale(.97) !important; }
-html:root:root body #shop-view .products-grid .product-card.oak-pre.oak-seen{ opacity:1 !important; transform:none !important; transition:opacity .9s cubic-bezier(.22,1,.36,1) var(--seen-d,0ms),transform 1.1s cubic-bezier(.22,1,.36,1) var(--seen-d,0ms) !important; }
 /* progress capsule */
 #oak-inf-pill{ position:fixed; left:50%; bottom:22px; z-index:85; transform:translate(-50%,24px); display:flex; align-items:center; gap:12px; min-height:44px; padding:0 18px 0 12px; border:1px solid rgba(226,197,133,.6); background:rgba(6,28,14,.86); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); color:#fff; font:500 .78rem "Outfit","Poppins",sans-serif; letter-spacing:.08em; cursor:pointer; opacity:0; pointer-events:none; transition:opacity .45s,transform .6s cubic-bezier(.22,1,.36,1),background .3s; box-shadow:0 16px 34px -14px rgba(0,0,0,.6),0 0 24px -6px rgba(80,255,150,.35); }
 #oak-inf-pill.is-on{ opacity:1; transform:translate(-50%,0); pointer-events:auto; }
@@ -14657,7 +14182,7 @@ html:root:root body #shop-view .products-grid .product-card.oak-pre.oak-seen{ op
 #oak-inf-pill span{ color:rgba(255,255,255,.62); font-variant-numeric:tabular-nums; }
 #oak-inf-pill i{ font-style:normal; color:#e2c585; }
 @media (max-width:600px){ #oak-inf-pill{ bottom:18px; } }
-@media (prefers-reduced-motion:reduce){ html:root:root body #shop-view .products-grid .product-card.oak-pre{ opacity:1 !important; transform:none !important; } #shop-view .oak-inf-sentinel path{ animation:none; } }
+@media (prefers-reduced-motion:reduce){ #shop-view .oak-inf-sentinel path{ animation:none; } }
 </style>
 <script id="oak-infinite-v2">
 (function(){
@@ -15103,7 +14628,7 @@ html body #generic-system-modal.ba-experience-modal .baX-stage .ba-nav-dot.activ
     sync();
     inject.querySelector("#baX-cta").addEventListener("click", function(){
       var msg = "Hello Oak Furniture & Interiors, I just explored your before & after transformations and I'd like to plan a space of my own.";
-      window.open("https://wa.me/255655761313?text=" + encodeURIComponent(msg), "_blank", "noopener");
+      window.open("https://wa.me/233240246197?text=" + encodeURIComponent(msg), "_blank", "noopener");
     });
     keyFn = function(e){
       if (!modal.classList.contains("ba-experience-modal") || !modal.classList.contains("active-modal")) return;
@@ -15120,42 +14645,9 @@ html body #generic-system-modal.ba-experience-modal .baX-stage .ba-nav-dot.activ
 })();
 </script>
 <style id="oak-card-actions-circles">
-/* Collections hover actions: two glass circles that bloom from the centre of the photo. */
-html:root:root body #shop-view .product-card .product-action-overlay{ position:absolute !important; inset:0 !important; top:0 !important; left:0 !important; right:0 !important; bottom:0 !important; width:auto !important; height:auto !important; display:flex !important; align-items:center !important; justify-content:center !important; gap:clamp(12px,1.3vw,18px) !important; padding:0 !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; overflow:visible !important; transform:none !important;
-  background:radial-gradient(circle at 50% 50%,rgba(10,16,11,.5) 0%,rgba(10,16,11,.22) 42%,rgba(10,16,11,0) 70%) !important; opacity:0 !important; visibility:hidden !important; pointer-events:none !important; transition:opacity .5s cubic-bezier(.22,1,.36,1),visibility 0s linear .5s !important; }
-html:root:root body #shop-view .product-card:hover .product-action-overlay,html:root:root body #shop-view .product-card:focus-within .product-action-overlay{ opacity:1 !important; visibility:visible !important; pointer-events:auto !important; transition:opacity .45s cubic-bezier(.22,1,.36,1),visibility 0s !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn{ position:relative; width:clamp(48px,4.2vw,60px) !important; height:clamp(48px,4.2vw,60px) !important; border-radius:50% !important; border:1px solid rgba(255,255,255,.6) !important; background:rgba(255,255,255,.14) !important; -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); color:#fff !important; display:grid !important; place-items:center !important; font-size:clamp(1rem,1.4vw,1.2rem) !important; box-shadow:0 14px 30px -10px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.45) !important; cursor:pointer;
-  transform:scale(.2); opacity:0; transition:transform .45s cubic-bezier(.4,0,.6,1),opacity .3s ease,background .35s,color .35s,border-color .35s,box-shadow .45s !important; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn,html:root:root body #shop-view .product-card:focus-within .action-overlay-btn{ transform:scale(1); opacity:1; transition:transform .7s cubic-bezier(.34,1.56,.64,1),opacity .4s ease,background .35s,color .35s,border-color .35s,box-shadow .45s !important; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn:nth-child(1){ transition-delay:.04s,.04s,0s,0s,0s,0s !important; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn:nth-child(2){ transition-delay:.12s,.12s,0s,0s,0s,0s !important; }
-/* ring that ripples out once as each button lands */
-html:root:root body #shop-view .product-card .action-overlay-btn::after{ content:""; position:absolute; inset:-1px; border-radius:50%; border:1px solid rgba(226,197,133,.9); opacity:0; pointer-events:none; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn::after{ animation:ocRing 1.1s cubic-bezier(.22,1,.36,1) .3s both; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn:nth-child(2)::after{ animation-delay:.38s; }
 @keyframes ocRing{ 0%{ opacity:.9; transform:scale(1) } 100%{ opacity:0; transform:scale(1.7) } }
-html:root:root body #shop-view .product-card .action-overlay-btn:hover{ background:#f3e3bb !important; border-color:#f3e3bb !important; color:#0b1d12 !important; transform:scale(1.1) !important; box-shadow:0 18px 36px -10px rgba(226,197,133,.65),inset 0 1px 0 rgba(255,255,255,.7) !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn:active{ transform:scale(.96) !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn:focus-visible{ outline:2px solid #e2c585; outline-offset:3px; }
-/* touch screens: no hover, so keep two small circles tucked in the photo's corner */
-@media (hover:none){
-  html:root:root body #shop-view .product-card .product-action-overlay{ inset:auto 10px 10px auto !important; top:auto !important; left:auto !important; background:none !important; opacity:1 !important; visibility:visible !important; pointer-events:auto !important; gap:8px !important; }
-  html:root:root body #shop-view .product-card .action-overlay-btn{ transform:none !important; opacity:1 !important; width:38px !important; height:38px !important; font-size:.85rem !important; background:rgba(10,16,11,.45) !important; }
-  html:root:root body #shop-view .product-card .action-overlay-btn::after{ display:none; }
-}
-@media (max-width:768px) and (hover:hover){ html:root:root body #shop-view .product-card .action-overlay-btn{ width:42px !important; height:42px !important; } }
-@media (prefers-reduced-motion:reduce){ html:root:root body #shop-view .product-card .action-overlay-btn,html:root:root body #shop-view .product-card:hover .action-overlay-btn{ transition-duration:.01s !important; } html:root:root body #shop-view .product-card:hover .action-overlay-btn::after{ animation:none !important; } }
 </style>
 <style id="oak-card-actions-clear">
-/* Photo stays perfectly sharp on hover: no blur, no dimming. Circles simply rise up from below. */
-html:root:root body #shop-view .product-card .product-action-overlay{ background:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; filter:none !important; }
-html:root:root body #shop-view .product-card .product-image-container::before{ background:none !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn{ -webkit-backdrop-filter:none !important; backdrop-filter:none !important; background:#fff !important; border:0 !important; color:#151512 !important; box-shadow:0 12px 26px -8px rgba(0,0,0,.5) !important;
-  transform:translate3d(0,64px,0) scale(.7); opacity:0; transition:transform .45s cubic-bezier(.4,0,.6,1),opacity .3s ease,background .35s,color .35s,box-shadow .45s !important; }
-html:root:root body #shop-view .product-card:hover .action-overlay-btn,html:root:root body #shop-view .product-card:focus-within .action-overlay-btn{ transform:none; opacity:1; transition:transform .75s cubic-bezier(.34,1.45,.64,1),opacity .35s ease,background .35s,color .35s,box-shadow .45s !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn:hover{ background:#e2c585 !important; color:#151512 !important; transform:translate3d(0,-3px,0) scale(1.06) !important; box-shadow:0 16px 30px -8px rgba(226,197,133,.7) !important; }
-html:root:root body #shop-view .product-card .action-overlay-btn::after{ border-color:rgba(255,255,255,.85) !important; }
-@media (hover:none){ html:root:root body #shop-view .product-card .action-overlay-btn{ background:#fff !important; transform:none !important; } }
 </style>
 <style id="oak-ba-white">
 /* Before & After: a compact white pop-up card (not glass, not full screen). */
@@ -15227,49 +14719,49 @@ html body #generic-system-modal.ba-experience-modal .baX-text{ font-size:.8rem !
 </style>
 <style id="oak-header-designers-match">
 /* Designers Corner: the header takes the page's own colour (the hero opens on pure black), so header and page read as one surface. */
-html body:has(#portfolio-view.active-view) header#site-header,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark{ background:transparent !important; border-bottom:0 !important; box-shadow:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; transition:background-color .45s ease !important; }
-html body:has(#portfolio-view.active-view) header#site-header::before,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled::before,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark::before{ background:transparent !important; border:0 !important; box-shadow:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
-html body:has(#portfolio-view.active-view) header#site-header::after{ display:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark{ background:transparent !important; border-bottom:0 !important; box-shadow:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; transition:background-color .45s ease !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header::before,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled::before,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark::before{ background:transparent !important; border:0 !important; box-shadow:none !important; -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header::after{ display:none !important; }
 /* once the hero scrolls away, the bar fills with the same black so nothing shows through */
-html body:has(#portfolio-view.active-view) header#site-header.scrolled,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark{ background:#000 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark{ background:#000 !important; }
 @media (min-width:769px){
-  html body:has(#portfolio-view.active-view) header#site-header.scrolled::before,
-  html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark::before{ background:#000 !important; }
-  html body:has(#portfolio-view.active-view) header#site-header.scrolled,
-  html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark{ background:transparent !important; }
+  html body:is(.vw-portfolio,#_._n) header#site-header.scrolled::before,
+  html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark::before{ background:#000 !important; }
+  html body:is(.vw-portfolio,#_._n) header#site-header.scrolled,
+  html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark{ background:transparent !important; }
 }
 /* light-on-dark text and controls */
-html body:has(#portfolio-view.active-view) header#site-header .logo-text-group h1{ color:#fff !important; text-shadow:none !important; }
-html body:has(#portfolio-view.active-view) header#site-header .logo-text-group span{ color:#c5a059 !important; }
-html body:has(#portfolio-view.active-view) header#site-header nav ul li a{ color:rgba(255,255,255,.88) !important; text-shadow:none !important; }
-html body:has(#portfolio-view.active-view) header#site-header nav ul li a:hover,
-html body:has(#portfolio-view.active-view) header#site-header nav ul li a.active-link{ color:#e2c585 !important; }
-html body:has(#portfolio-view.active-view) header#site-header button.menu-btn,
-html body:has(#portfolio-view.active-view) header#site-header .osp-btn--bar{ background:transparent !important; border:1px solid rgba(197,160,89,.6) !important; box-shadow:none !important; }
-html body:has(#portfolio-view.active-view) header#site-header button.menu-btn .menu-btn-label{ color:#e2c585 !important; }
-html body:has(#portfolio-view.active-view) header#site-header button.menu-btn .menu-btn-bars i{ background:#e2c585 !important; }
-html body:has(#portfolio-view.active-view) header#site-header .osp-btn--bar,
-html body:has(#portfolio-view.active-view) header#site-header .osp-btn--bar svg{ color:#e2c585 !important; stroke:#e2c585; }
-html body:has(#portfolio-view.active-view) header#site-header .logo-area{ border-color:rgba(197,160,89,.45) !important; }
-html body:has(#portfolio-view.active-view) header#site-header nav ul#nav-links-list li a,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled nav ul#nav-links-list li a,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark nav ul#nav-links-list li a{ color:rgba(255,255,255,.88) !important; opacity:1 !important; text-shadow:none !important; }
-html body:has(#portfolio-view.active-view) header#site-header nav ul#nav-links-list li a:hover,
-html body:has(#portfolio-view.active-view) header#site-header nav ul#nav-links-list li a.active-link,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled nav ul#nav-links-list li a.active-link,
-html body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark nav ul#nav-links-list li a.active-link{ color:#e2c585 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header .logo-text-group h1{ color:#fff !important; text-shadow:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header .logo-text-group span{ color:#c5a059 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul li a{ color:rgba(255,255,255,.88) !important; text-shadow:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul li a:hover,
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul li a.active-link{ color:#e2c585 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header button.menu-btn,
+html body:is(.vw-portfolio,#_._n) header#site-header .osp-btn--bar{ background:transparent !important; border:1px solid rgba(197,160,89,.6) !important; box-shadow:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header button.menu-btn .menu-btn-label{ color:#e2c585 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header button.menu-btn .menu-btn-bars i{ background:#e2c585 !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header .osp-btn--bar,
+html body:is(.vw-portfolio,#_._n) header#site-header .osp-btn--bar svg{ color:#e2c585 !important; stroke:#e2c585; }
+html body:is(.vw-portfolio,#_._n) header#site-header .logo-area{ border-color:rgba(197,160,89,.45) !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul#nav-links-list li a,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled nav ul#nav-links-list li a,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark nav ul#nav-links-list li a{ color:rgba(255,255,255,.88) !important; opacity:1 !important; text-shadow:none !important; }
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul#nav-links-list li a:hover,
+html body:is(.vw-portfolio,#_._n) header#site-header nav ul#nav-links-list li a.active-link,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled nav ul#nav-links-list li a.active-link,
+html body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark nav ul#nav-links-list li a.active-link{ color:#e2c585 !important; }
 </style>
 <style id="oak-header-liquid-glass">/* Header: liquid glass only while scrolled; static position keeps its original colour */
 html:root:root body header#site-header.scrolled,
 html:root:root body header#site-header.scrolled.glass-dark,
 html:root:root body header#site-header.scrolled.on-dark,
-html:root:root body:has(#portfolio-view.active-view) header#site-header.scrolled,
-html:root:root body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark{background:transparent !important;border-bottom:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
+html:root:root body:is(.vw-portfolio,#_._n) header#site-header.scrolled,
+html:root:root body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark{background:transparent !important;border-bottom:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
 html:root:root body header#site-header.scrolled::before,
 html:root:root body header#site-header.scrolled.glass-dark::before,
 html:root:root body header#site-header.scrolled.on-dark::before{
@@ -15278,8 +14770,8 @@ html:root:root body header#site-header.scrolled.on-dark::before{
   border-bottom:1px solid rgba(255,255,255,.6) !important;
   box-shadow:0 10px 34px -14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7) !important;
   transition:background .45s ease,box-shadow .45s ease !important;}
-html:root:root body:has(#portfolio-view.active-view) header#site-header.scrolled::before,
-html:root:root body:has(#portfolio-view.active-view) header#site-header.scrolled.on-dark::before{
+html:root:root body:is(.vw-portfolio,#_._n) header#site-header.scrolled::before,
+html:root:root body:is(.vw-portfolio,#_._n) header#site-header.scrolled.on-dark::before{
   background:linear-gradient(180deg,rgba(14,14,12,.66),rgba(0,0,0,.5)) !important;
   -webkit-backdrop-filter:blur(3px) saturate(1.4) !important;backdrop-filter:blur(3px) saturate(1.4) !important;
   border-bottom:1px solid rgba(255,255,255,.14) !important;
@@ -15287,18 +14779,6 @@ html:root:root body:has(#portfolio-view.active-view) header#site-header.scrolled
 </style>
 <style id="oak-book-css">/* ===== Collections, in the spirit of the "Most Popular Picks" book-app video ===== */
 html:root:root body #shop-view .products-grid{ --cap:auto; gap:clamp(14px,1.6vw,26px) !important; }
-html:root:root body #shop-view .products-grid .product-card{ aspect-ratio:auto !important; display:flex !important; flex-direction:column !important; background:#f4ecdf !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; overflow:visible !important; padding:clamp(12px,1.2vw,18px) !important; cursor:pointer; transition:background .4s ease,transform .5s cubic-bezier(.22,1,.36,1) !important; }
-html:root:root body #shop-view .products-grid .product-card:hover{ background:#efe4d1 !important; transform:translateY(-6px) !important; }
-html:root:root body #shop-view .products-grid .product-card::after,
-html:root:root body #shop-view .product-card .product-image-container::after{ display:none !important; content:none !important; }
-html:root:root body #shop-view .product-card .product-image-container{ position:relative !important; inset:auto !important; width:100% !important; height:auto !important; aspect-ratio:4/5 !important; background:#e7dccb !important; overflow:hidden !important; box-shadow:0 18px 30px -14px rgba(52,36,18,.55) !important; }
-html:root:root body #shop-view .product-card .product-image-container .product-image{ width:100% !important; height:100% !important; object-fit:cover !important; }
-html:root:root body #shop-view .product-card .product-info{ position:static !important; height:auto !important; background:transparent !important; padding:16px 2px 4px !important; text-align:left !important; transform:none !important; display:block !important; }
-html:root:root body #shop-view .product-card .product-cat{ text-align:left !important; margin:0 0 6px !important; font:600 .6rem "Outfit","Poppins",sans-serif !important; letter-spacing:.2em !important; text-transform:uppercase !important; color:#a07f3c !important; }
-html:root:root body #shop-view .product-card .product-name{ text-align:left !important; font:500 clamp(1.15rem,1.5vw,1.5rem)/1.15 "Cormorant Garamond",Georgia,serif !important; color:#1d1a14 !important; margin:0 !important; }
-html:root:root body #shop-view .product-card .product-info::after{ content:"View piece  \2192" !important; display:block !important; margin-top:10px; font:500 .62rem "Outfit",sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#6b5a3a; opacity:.75; transition:letter-spacing .35s,opacity .35s; }
-html:root:root body #shop-view .product-card:hover .product-info::after{ letter-spacing:.24em; opacity:1; }
-@media (max-width:768px){ html:root:root body #shop-view .product-card .product-name{ font-size:1rem !important; } html:root:root body #shop-view .product-card .product-info::after{ font-size:.5rem; } }
 
 /* ===== detail stage ===== */
 #oak-stage{ position:fixed; inset:0; z-index:5000; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); align-items:center; padding:clamp(18px,4vw,64px); background:linear-gradient(135deg,#dfe8ec,#efe6d8 60%,#e7d7bf); opacity:0; visibility:hidden; transition:opacity .45s ease,visibility 0s .45s; overflow:hidden; }
@@ -15378,7 +14858,7 @@ html:root:root body #shop-view{ padding-bottom:clamp(40px,6vw,90px); }
   html:root:root body #oak-stage .os-cover{ margin:0 0 -64px 8% !important; }
   html:root:root body #oak-stage .os-panel{ padding-top:150px !important; }
 }
-html:root:root body:has(#oak-stage.is-open) #oak-whatsapp-launcher,html:root:root body:has(#oak-stage.is-open) .right-floating-container{ opacity:0 !important; pointer-events:none !important; transition:opacity .3s; }
+html:root:root body:is(.st-stage,#_._n) #oak-whatsapp-launcher,html:root:root body:is(.st-stage,#_._n) .right-floating-container{ opacity:0 !important; pointer-events:none !important; transition:opacity .3s; }
 /* ===== liquid-glass popup + carousel ===== */
 html:root:root body #oak-stage{ background:linear-gradient(135deg,rgba(214,228,234,.42),rgba(244,232,214,.34) 55%,rgba(226,205,172,.38)) !important; -webkit-backdrop-filter:blur(30px) saturate(1.7) brightness(1.04); backdrop-filter:blur(30px) saturate(1.7) brightness(1.04); }
 html:root:root body #oak-stage::before{ content:""; position:fixed; inset:0; pointer-events:none; background:radial-gradient(60% 50% at 18% 12%,rgba(255,255,255,.55),transparent 70%),radial-gradient(50% 40% at 90% 95%,rgba(255,255,255,.32),transparent 70%); }
@@ -15443,7 +14923,6 @@ html:root:root body #oak-stage.is-preview .os-stagecol .os-cover{ transform:pers
 #oak-listing .ol-ask b{display:block}#oak-listing .ol-ask span{color:var(--mute)}
 #oak-listing .ol-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 #oak-listing .ol-cta button{min-height:46px;padding:0 22px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:#fff;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-#oak-listing .ol-cta .ol-save{background:#fff;color:var(--ink);border-color:#d8d3c8}
 #oak-listing .ol-rail{display:flex;min-width:0;min-height:0;background:#fff;border-left:1px solid var(--line);box-shadow:-10px 0 24px -22px rgba(0,0,0,.35)}
 #oak-listing .ol-expand{order:-1;flex:none;width:36px;border:0;background:none;writing-mode:vertical-rl;transform:rotate(180deg);font-size:.56rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 #oak-listing .ol-list{width:148px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;scrollbar-width:none}
@@ -15508,7 +14987,7 @@ html:root:root body #oak-stage.is-preview .os-stagecol .os-cover{ transform:pers
 </style>
 <script id="oak-listing-js">(function(){
 var st=document.createElement('div');st.id='oak-listing';st.setAttribute('role','dialog');st.setAttribute('aria-modal','true');st.tabIndex=-1;st.setAttribute('aria-label','Product details');document.body.appendChild(st);
-var list=[],idx=0,back=null,saved={};try{saved=JSON.parse(localStorage.getItem('oakSaved')||'{}')}catch(e){}
+var list=[],idx=0,back=null;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function prod(id){return PRODUCTS_DB.find(function(x){return x.id===id})}
 function idOf(el){var m=/openQuickView\('([^']+)'\)/.exec(el.getAttribute('onclick')||'');return m&&m[1]}
@@ -15518,8 +14997,8 @@ function shell(){
  st.innerHTML='<div class="ol-top"><span class="ol-brand">Oak Designers</span><span class="ol-title">Product Listing</span><button type="button" class="ol-close">Close &#10005;</button></div>'+
  '<div class="ol-body"><div class="ol-main"><div class="ol-media"></div><div class="ol-info"></div></div>'+
  '<div class="ol-rail"><button type="button" class="ol-expand" aria-expanded="false">Expand collection</button><div class="ol-list">'+
- list.map(function(i,k){var p=prod(i);return '<button type="button" class="ol-item" data-k="'+k+'" aria-label="'+esc(p.name)+'"><img src="'+esc(p.image)+'" alt="" loading="lazy"><span>'+esc(p.name)+'</span></button>'}).join('')+
- '</div></div></div><button type="button" class="ol-zoom" aria-label="Close preview"><img alt=""></button>';
+ list.map(function(i,k){var p=prod(i);return '<button type="button" class="ol-item" data-k="'+k+'" aria-label="'+esc(p.name)+'"><img decoding="async" src="'+esc(p.image)+'" alt="" loading="lazy"><span>'+esc(p.name)+'</span></button>'}).join('')+
+ '</div></div></div><button type="button" class="ol-zoom" aria-label="Close preview"><img decoding="async" loading="lazy" alt=""></button>';
  q('.ol-close').onclick=close;
  q('.ol-zoom').onclick=function(){st.classList.remove('is-zoom')};
  q('.ol-expand').onclick=function(){wide(!st.classList.contains('is-wide'))};
@@ -15531,16 +15010,14 @@ function show(k){
  idx=(k+list.length)%list.length;var p=prod(list[idx]);
  var cat=(typeof CATEGORY_LABELS!=='undefined'&&CATEGORY_LABELS[p.category])||'Oak Collection';
  var d=p.desc||'',m=d.match(/^.*?[.!?](\s|$)/),lead=m?m[0].trim():d,rest=m?d.slice(m[0].length):'';
- q('.ol-media').innerHTML='<div class="ol-stage"><button type="button" class="ol-photo" aria-label="Preview '+esc(p.name)+'"><img src="'+esc(p.image)+'" alt="'+esc(p.imageAlt||p.name)+'"></button></div><button type="button" class="ol-hint">Click for preview</button>';
+ q('.ol-media').innerHTML='<div class="ol-stage"><button type="button" class="ol-photo" aria-label="Preview '+esc(p.name)+'"><img decoding="async" loading="lazy" src="'+esc(p.image)+'" alt="'+esc(p.imageAlt||p.name)+'"></button></div><button type="button" class="ol-hint">Click for preview</button>';
  var rows=[['Collection',cat],['Theme',p.theme||'Curated design'],['Maker','Oak Designers'],['Finish','Hand-finished'],['Reference','OAK-'+p.id.toUpperCase()],['Orders','On enquiry']];
  q('.ol-info').innerHTML='<div><h2>'+esc(p.name)+'</h2><p class="ol-by">by <b>Oak Designers</b></p><p class="ol-lead">'+esc(lead)+'</p><p class="ol-desc">'+esc(rest)+'</p><dl>'+
  rows.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd></div>'}).join('')+
- '</dl><div class="ol-ask"><i class="fa-brands fa-whatsapp"></i><div><b>Ask our studio</b><span>Sizes, wood, finish and delivery, on WhatsApp.</span></div></div><div class="ol-cta"><button type="button" class="ol-enq">Enquire about this piece</button><button type="button" class="ol-save"></button></div></div>';
+ '</dl><div class="ol-ask"><i class="fa-brands fa-whatsapp"></i><div><b>Ask our studio</b><span>Sizes, wood, finish and delivery, on WhatsApp.</span></div></div><div class="ol-cta"><button type="button" class="ol-enq">Enquire about this piece</button></div></div>';
  var zoom=function(){q('.ol-zoom img').src=p.image;q('.ol-zoom img').alt=p.imageAlt||p.name;st.classList.add('is-zoom')};
  q('.ol-photo').onclick=zoom;q('.ol-hint').onclick=zoom;
  q('.ol-enq').onclick=function(){enquireProduct(p.id)};
- var s=q('.ol-save'),paint=function(){s.textContent=saved[p.id]?'Saved \u2713':'Save';s.setAttribute('aria-pressed',!!saved[p.id])};paint();
- s.onclick=function(){saved[p.id]=!saved[p.id];paint();try{localStorage.setItem('oakSaved',JSON.stringify(saved))}catch(e){}};
  st.querySelectorAll('.ol-item').forEach(function(b,n){b.classList.toggle('on',n===idx);b.setAttribute('aria-current',n===idx)});
  q('.ol-main').scrollTop=0;q('.ol-info').scrollTop=0;reveal();
 }
@@ -15559,33 +15036,33 @@ st.addEventListener('pointercancel',function(){x=null});
 st.addEventListener('click',function(e){if(swiped){swiped=false;e.stopPropagation();e.preventDefault()}},true);
 ['touchstart','touchend'].forEach(function(n){st.addEventListener(n,function(e){e.stopPropagation()},{passive:true})});
 window.openQuickView=open;
-document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#shop-products-container .product-card');if(!c||e.target.closest('button,.action-overlay-btn,.oak-heart'))return;var b=c.querySelector('[onclick*="openQuickView("]');var i=b&&idOf(b);if(i)open(i)});
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#shop-products-container .product-card');if(!c||e.target.closest('button'))return;var b=c.querySelector('[onclick*="openQuickView("]');var i=b&&idOf(b);if(i)open(i)});
 })();</script>
 
 <style id="oak-header-water">/* Header: liquid glass only while scrolled; static position keeps its original colour */
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.glass-dark,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.on-dark,
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled,
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled.on-dark{background:transparent !important;border-bottom:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.glass-dark::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.on-dark::before{
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.glass-dark,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.on-dark,
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled,
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled.on-dark{background:transparent !important;border-bottom:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.glass-dark::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.on-dark::before{
   background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.3)) !important;
   -webkit-backdrop-filter:blur(3px) saturate(1.5) !important;backdrop-filter:blur(3px) saturate(1.5) !important;
   border-bottom:1px solid rgba(255,255,255,.6) !important;
   box-shadow:0 10px 34px -14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7) !important;
   transition:background .45s ease,box-shadow .45s ease !important;}
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled.on-dark::before{
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled.on-dark::before{
   background:linear-gradient(180deg,rgba(14,14,12,.66),rgba(0,0,0,.5)) !important;
   -webkit-backdrop-filter:blur(3px) saturate(1.4) !important;backdrop-filter:blur(3px) saturate(1.4) !important;
   border-bottom:1px solid rgba(255,255,255,.14) !important;
   box-shadow:0 10px 34px -14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.18) !important;}
 /* Header: very watery liquid glass while scrolled (refraction + ripple + sheen); original colour at rest */
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.glass-dark::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled.on-dark::before{
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.glass-dark::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled.on-dark::before{
   background:
     linear-gradient(180deg,rgba(255,255,255,.2) 0%,rgba(255,255,255,.06) 55%,rgba(255,255,255,.14) 100%),
     radial-gradient(120% 220% at 12% -60%,rgba(255,255,255,.55),transparent 55%) !important;
@@ -15594,20 +15071,18 @@ html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) head
   border:1px solid rgba(255,255,255,.7) !important; border-top-color:rgba(255,255,255,.95) !important;
   box-shadow:0 14px 40px -14px rgba(20,40,60,.45),inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.35),inset 0 0 22px rgba(255,255,255,.28) !important;
   animation:oakWaterSheen 7s ease-in-out infinite;}
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled::before,
-html:root:root:root:root:root:root:root:root:root:root body:has(#portfolio-view.active-view):has(#home-view) header#site-header.scrolled.on-dark::before{
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled::before,
+html:root:root:root:root:root:root:root:root:root:root body:is(.vw-portfolio,#_._n):has(#home-view) header#site-header.scrolled.on-dark::before{
   background:
     linear-gradient(180deg,rgba(10,10,8,.38) 0%,rgba(0,0,0,.18) 55%,rgba(8,8,6,.3) 100%),
     radial-gradient(120% 220% at 12% -60%,rgba(255,255,255,.4),transparent 55%) !important;
   border:1px solid rgba(255,255,255,.3) !important; border-top-color:rgba(255,255,255,.55) !important;
   box-shadow:0 14px 40px -14px rgba(0,0,0,.6),inset 0 1.5px 0 rgba(255,255,255,.5),inset 0 0 22px rgba(255,255,255,.1) !important;}
 @keyframes oakWaterSheen{ 0%,100%{ background-position:0 0,0 0 } 50%{ background-position:0 0,40px 0 } }
-@media (prefers-reduced-motion:reduce){ html:root:root:root:root:root:root:root:root:root:root body:has(#home-view) header#site-header.scrolled::before{ animation:none } }
+@media (prefers-reduced-motion:reduce){ html:root:root:root:root:root:root:root:root:root:root body:is(*,#_) header#site-header.scrolled::before{ animation:none } }
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="oak-water" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence id="oak-water-t" type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="1.2" result="nb"/><feDisplacementMap in="SourceGraphic" in2="nb" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
-<script id="oak-water-js">(function(){var t=document.getElementById('oak-water-t'),h=document.getElementById('site-header');if(!t||!h||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var f=0,raf=0,last=0,y0=scrollY;
-function tick(ts){if(!h.classList.contains('scrolled')){raf=0;return}if(ts-last>60){last=ts;f+=.0009;var s=.008+Math.sin(f*7)*.0025,s2=.03+Math.cos(f*5)*.008;t.setAttribute('baseFrequency',s.toFixed(4)+' '+s2.toFixed(4));}raf=requestAnimationFrame(tick)}
-addEventListener('scroll',function(){if(!raf&&h.classList.contains('scrolled'))raf=requestAnimationFrame(tick)},{passive:true});})();</script>
+
 <style id="oak-responsive">/* ===== Responsive hardening: fluid flex/grid on every device ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 html,body{max-width:100%;overflow-x:clip}
@@ -15636,8 +15111,7 @@ html:root:root body .products-grid{display:grid !important;grid-template-columns
   header#site-header .logo-symbol{width:26px !important;height:26px !important}
 }
 @media (pointer:coarse){
-  .filter-btn,.btn-gold,.btn-white-outline,.btn-outline-dark,.btn-outline-gold,.action-overlay-btn,.menu-btn,.nav-actions button{min-height:44px}
-  .action-overlay-btn{min-width:44px}
+.filter-btn,.btn-gold,.btn-white-outline,.btn-outline-dark,.btn-outline-gold,.menu-btn,.nav-actions button{min-height:44px}
 }
 @supports (height:100dvh){ #site-menu-drawer,.menu-drawer{height:100dvh} #oak-stage{height:100dvh} }
 @media (min-width:1700px){ .container{max-width:1560px !important} }
@@ -15653,59 +15127,12 @@ html:root:root:root body #shop-view #shop-products-container.products-grid{displ
 <style id="oak-premium-css">/* ===== PREMIUM CARDS: stable-card design (photo, hover action strip, gold border, heart, tag) with a black caption ===== */
 :root{--pm-gold:#c5a059;--pm-gold2:#e2c585;--pm-ink:#0a0a09;--pm-green:#082411}
 html:root:root:root:root:root:root body #shop-view .products-grid{gap:clamp(14px,1.8vw,30px) !important}
-html:root:root:root:root:root:root body #shop-view #shop-products-container .product-card{margin-top:0 !important;position:relative !important;display:flex !important;flex-direction:column !important;aspect-ratio:auto !important;padding:0 !important;background:var(--pm-ink) !important;border:1px solid rgba(197,160,89,.18) !important;border-radius:0 !important;overflow:hidden !important;box-shadow:0 18px 34px -24px rgba(0,0,0,.65) !important;cursor:pointer;transition:transform .5s cubic-bezier(.22,1,.36,1),border-color .4s,box-shadow .5s !important}
-html:root:root:root:root:root:root body #shop-view #shop-products-container .product-card:hover,html:root:root:root:root:root:root body #shop-view #shop-products-container .product-card:focus-within{transform:translateY(-6px) !important;border-color:var(--pm-gold) !important;background:var(--pm-ink) !important;box-shadow:0 28px 46px -22px rgba(0,0,0,.75),0 0 0 1px rgba(197,160,89,.25) !important}
-html:root:root:root:root:root:root body #shop-view .product-card::before,html:root:root:root:root:root:root body #shop-view .product-card::after,html:root:root:root:root:root:root body #shop-view .product-card .product-image-container::before,html:root:root:root:root:root:root body #shop-view .product-card .product-image-container::after{content:none !important;display:none !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-image-container{position:relative !important;inset:auto !important;width:100% !important;height:auto !important;aspect-ratio:1/1.08 !important;overflow:hidden !important;background:#16150f !important;box-shadow:none !important;border-radius:0 !important;transform:none !important;margin:0 !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-image-container .product-image{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;object-fit:cover !important;translate:none !important;transform:scale(1) !important;transition:transform .9s cubic-bezier(.22,1,.36,1) !important}
-html:root:root:root:root:root:root body #shop-view .product-card:hover .product-image-container .product-image{transform:scale(1.08) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-action-overlay{position:absolute !important;left:0 !important;right:0 !important;bottom:0 !important;top:auto !important;inset:auto 0 0 0 !important;width:auto !important;height:46px !important;margin:0 !important;padding:0 !important;display:flex !important;justify-content:center !important;align-items:center !important;gap:26px !important;background:rgba(8,36,17,.94) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border-top:1px solid rgba(197,160,89,.45) !important;opacity:1 !important;visibility:visible !important;transform:translateY(101%) !important;transition:transform .5s cubic-bezier(.22,1,.36,1) !important;z-index:3 !important}
-html:root:root:root:root:root:root body #shop-view .product-card:hover .product-action-overlay,html:root:root:root:root:root:root body #shop-view .product-card:focus-within .product-action-overlay{transform:translateY(0) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .action-overlay-btn{width:36px !important;height:36px !important;border:0 !important;border-radius:0 !important;background:transparent !important;box-shadow:none !important;color:#fff !important;font-size:1rem !important;opacity:1 !important;transform:none !important;transition:color .25s,transform .3s !important}
-html:root:root:root:root:root:root body #shop-view .product-card .action-overlay-btn:hover{color:var(--pm-gold2) !important;background:transparent !important;transform:translateY(-2px) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-badge{position:absolute !important;top:14px !important;left:0 !important;z-index:4 !important;display:block !important;background:var(--pm-gold) !important;color:#0a0a09 !important;padding:7px 14px !important;font:700 .6rem "Outfit","Poppins",sans-serif !important;letter-spacing:.14em !important;text-transform:uppercase !important;border-radius:0 !important;white-space:nowrap !important}
-html:root:root:root:root:root:root body #shop-view .product-card .wishlist-heart-btn{position:absolute !important;top:12px !important;right:12px !important;z-index:5 !important;width:36px !important;height:36px !important;border:0 !important;border-radius:50% !important;background:#fff !important;color:#b9b6ae !important;display:grid !important;place-items:center !important;cursor:pointer;box-shadow:0 6px 14px -4px rgba(0,0,0,.4) !important;transition:transform .3s,color .3s !important}
-html:root:root:root:root:root:root body #shop-view .product-card .wishlist-heart-btn.active-wish{color:#e0453a !important}
-html:root:root:root:root:root:root body #shop-view .product-card .wishlist-heart-btn:hover{transform:scale(1.12) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-info{position:relative !important;inset:auto !important;height:auto !important;background:var(--pm-ink) !important;padding:20px 14px 24px !important;text-align:center !important;display:block !important;transform:none !important;border-top:1px solid rgba(197,160,89,.28) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-info::after{content:none !important;display:none !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-cat{text-align:center !important;margin:0 0 8px !important;font:600 .62rem "Outfit","Poppins",sans-serif !important;letter-spacing:.24em !important;text-transform:uppercase !important;color:var(--pm-gold) !important}
-html:root:root:root:root:root:root body #shop-view .product-card .product-name{text-align:center !important;font:500 clamp(1.1rem,1.35vw,1.4rem)/1.2 "Cormorant Garamond",Georgia,serif !important;letter-spacing:.01em !important;color:#fff !important;margin:0 !important}
-/* touch devices have no hover: keep the action strip visible and compact */
-@media (hover:none),(max-width:768px){
-  html:root:root:root:root:root:root body #shop-view .product-card .product-action-overlay{transform:translateY(0) !important;height:38px !important;gap:20px !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .action-overlay-btn{width:34px !important;height:34px !important;font-size:.9rem !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .product-info{padding:12px 8px 16px !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .product-cat{font-size:.5rem !important;letter-spacing:.16em !important;margin-bottom:5px !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .product-name{font-size:.98rem !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .product-badge{top:8px !important;padding:5px 9px !important;font-size:.46rem !important}
-  html:root:root:root:root:root:root body #shop-view .product-card .wishlist-heart-btn{top:8px !important;right:8px !important;width:30px !important;height:30px !important;font-size:.78rem !important}
-}
 /* ===== PREMIUM TONE: weightier type + gold hairlines on key headings ===== */
 html:root:root:root body .och-title,html:root:root:root body .ab-title,html:root:root:root body .ab-h3,html:root:root:root body .insta-head h2{font-weight:600 !important;letter-spacing:-.035em !important}
 html:root:root:root body .och-eye,html:root:root:root body .ab-eye,html:root:root:root body .insta-eyebrow{font-weight:700 !important;letter-spacing:.28em !important}
 html:root:root:root body .btn-gold{font-weight:700 !important;letter-spacing:.16em !important;box-shadow:0 14px 26px -16px rgba(197,160,89,.9) !important}
 </style>
-<script id="oak-premium-cards">(function(){
-window.wishlistState=window.wishlistState||[];
-var base=window.createProductCard;
-window.createProductCard=function(prod){
- var card=base?base(prod):document.createElement('div');
- try{
-  if(!card.querySelector('.wishlist-heart-btn')){
-   var on=window.wishlistState.indexOf(prod.id)>-1;
-   var b=document.createElement('button');b.type='button';b.className='wishlist-heart-btn'+(on?' active-wish':'');b.setAttribute('aria-label','Toggle wishlist');b.setAttribute('onclick',"toggleWishlist('"+prod.id+"', this)");b.innerHTML='<i class="fa-solid fa-heart"></i>';
-   var img=card.querySelector('.product-image-container');card.insertBefore(b,img);
-  }
- }catch(e){}
- return card;};
-window.toggleWishlist=function(id,el){
- var w=window.wishlistState,i=w.indexOf(id),p=(typeof PRODUCTS_DB!=='undefined')&&PRODUCTS_DB.find(function(x){return x.id===id}),n=p?p.name:'item';
- if(i>-1){w.splice(i,1);if(el)el.classList.remove('active-wish');if(typeof triggerToast==='function')triggerToast('Removed '+n+' from wishlist.')}
- else{w.push(id);if(el)el.classList.add('active-wish');if(typeof triggerToast==='function')triggerToast('Saved '+n+' to wishlist.')}};
-/* re-render any cards already on screen so they pick up the heart */
-try{if(typeof applyShopFiltersAndSorting==='function'&&document.querySelector('#shop-products-container .product-card'))applyShopFiltersAndSorting()}catch(e){}
-})();</script>
+
 <style id="oak-header-white-always">
 /* Header is solid white on every page, at every scroll position and screen size */
 html body header#site-header:not(#w1):not(#w2):not(#w3),html body header#site-header:not(#w1):not(#w2):not(#w3).scrolled,html body header#site-header:not(#w1):not(#w2):not(#w3).on-dark,html body header#site-header:not(#w1):not(#w2):not(#w3).glass-dark{background:#fff !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
@@ -15726,15 +15153,11 @@ html body header#site-header:not(#w1):not(#w2):not(#w3) button.menu-btn .menu-bt
   /* Services heading was hidden under the header */
   html body #services-view .story-hero{padding-top:108px !important;}
   html body .insta-bio h3{font-size:clamp(.82rem,4.2vw,1.05rem) !important;overflow-wrap:anywhere;white-space:normal !important;}
-  /* Collection cards */
-  html:root:root:root body .product-card button.wishlist-heart-btn{width:40px !important;height:40px !important;min-width:40px !important;min-height:40px !important;padding:0 !important;border-radius:50% !important;}
-  html body .product-card .product-name{overflow-wrap:anywhere;}
   /* Room quick-view dock: labels no longer collide; swipe if it does not fit */
   html:root:root:root body .oakq-dock{max-width:100% !important;overflow-x:auto !important;justify-content:safe center !important;flex-wrap:nowrap !important;scrollbar-width:none;}
   html:root:root:root body .oakq-item{flex:0 0 auto !important;min-width:58px !important;}
   html:root:root:root body .oakq-item .oakq-label{font-size:.625rem !important;white-space:nowrap !important;letter-spacing:.02em !important;}
-  /* Small labels made readable */
-  html:root:root:root body:not(#w1):not(#w2):not(#w3) :is(.product-badge,.product-cat,.insta-tag,.insta-view,.insta-tags>span,.insta-card>span,.insta-card>strong,.vm-live-dot,.ab-photo figcaption,.ba-launch-kicker,.form-label,.oak-switch-state,.filter-btn em,.footer-col h4,.footer-newsletter h4,.oak-load-more-count,.osf-count,.oak-mq-eyebrow,.oak-space-caption small,.oak-space-cta,.oakq-title h2){font-size:.66rem !important;}
+html:root:root:root body:not(#w1):not(#w2):not(#w3) :is(.insta-tag,.insta-view,.insta-tags>span,.insta-card>span,.insta-card>strong,.vm-live-dot,.ab-photo figcaption,.ba-launch-kicker,.form-label,.oak-switch-state,.filter-btn em,.footer-col h4,.footer-newsletter h4,.oak-load-more-count,.osf-count,.oak-mq-eyebrow,.oak-space-caption small,.oak-space-cta,.oakq-title h2){font-size:.66rem !important;}
   /* Touch targets */
   html body footer .footer-col a{display:inline-flex !important;align-items:center;min-height:36px;}
   html body .oak-consent input[type="checkbox"]{width:22px !important;height:22px !important;flex:0 0 22px;}
@@ -15757,7 +15180,7 @@ html body header#site-header:not(#w1):not(#w2):not(#w3) button.menu-btn .menu-bt
   html:root:root:root:root body header#site-header .logo-area{gap:7px !important;margin-right:6px !important;}
 }
 /* Floating buttons step aside while a popup, viewer, search or chat panel is open */
-html body:is(:has(#generic-system-modal.active-modal),:has(#oak-privacy-overlay.open),:has(#oak-privacy-overlay.is-open),.oak-privacy-open,:has(#oak-stage.is-open),:has(.osp-panel.open),:has([class*="osp"].open)) :is(.right-floating-container,.page-nav-controls),
+html body:is(:is(.st-gmodal,#_._n),:is(.st-priv1,#_._n),:is(.st-priv2,#_._n),.oak-privacy-open,:is(.st-stage,#_._n),:is(.st-osp1,._n._n),:is(.st-osp2,._n._n)) :is(.right-floating-container,.page-nav-controls),
 html.oak-privacy-open body :is(.right-floating-container,.page-nav-controls){visibility:hidden !important;pointer-events:none !important;}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
@@ -15770,14 +15193,10 @@ html.oak-privacy-open body :is(.right-floating-container,.page-nav-controls){vis
   html body .oak-privacy-foot button{flex:1 1 0;min-height:44px;padding:8px !important;font-size:.66rem !important;letter-spacing:.04em !important;}
   html body .oak-privacy-head{padding-top:14px !important;padding-bottom:6px !important;}
 }
-@media (max-width:768px){
-  html:root:root:root body:not(#w1):not(#w2):not(#w3) #shop-view .product-badge{font-size:.53rem !important;letter-spacing:.02em !important;max-width:calc(100% - 52px);white-space:normal;line-height:1.35;}
-}
 @media (max-height:640px) and (max-width:820px){
   html body .oak-privacy-foot button:last-child{flex:1.9 1 0;}
 }
 @media (max-width:768px){
-  html:root:root:root:root:root:root body:not(#w1):not(#w2) #shop-view .product-card .product-badge{white-space:normal !important;width:auto !important;max-width:calc(100% - 50px) !important;padding:4px 6px !important;line-height:1.35 !important;letter-spacing:0 !important;}
   html:root:root:root body #home-view .hv-count{margin-left:64px !important;}
 }
 @media (max-width:360px){
@@ -15932,7 +15351,7 @@ html body #home-view .oh .oh-room.go{animation:ohRoom .9s cubic-bezier(.22,1,.36
 html:root:root:root:root body #home-view .oh p.oh-desc,html:root:root:root:root body #home-view .oh p.oh-desc span{font-family:"Cormorant Garamond",Georgia,serif !important;font-style:italic !important;letter-spacing:0 !important;text-transform:none !important}
 </style>
 <style id="oak-about-editorial">
-@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap');
+
 @keyframes xaUp{from{transform:translateY(112%)}to{transform:none}}
 @keyframes xaFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes xaPhoto{from{opacity:0;transform:scale(1.09)}to{opacity:1;transform:none}}
@@ -16025,7 +15444,7 @@ btns.forEach(function(b,k){b.addEventListener('click',function(){show(k)})});
 count.addEventListener('click',function(){show(cur+1)});
 x.querySelector('.xa-more').addEventListener('click',function(e){e.preventDefault();var t=document.querySelector('#story-view .ab-timeline');scrollTo({top:t.getBoundingClientRect().top+pageYOffset-80,behavior:'smooth'})});
 x.querySelectorAll('img[data-cat]').forEach(function(img){var p=PRODUCTS_DB.filter(function(p){return p.category===img.dataset.cat})[0];if(p)img.src=p.image});
-function hh(){var h=document.querySelector('header');if(h){var b=h.getBoundingClientRect().bottom;var v=Math.round(b)+'px';if(b>40&&b<130&&x.style.getPropertyValue('--hh')!==v)x.style.setProperty('--hh',v)}}
+var hhQ=0,hhV=x.closest('.page-view');function hh(){if(!hhQ)hhQ=requestAnimationFrame(hhRun)}function hhRun(){hhQ=0;if(hhV&&!hhV.classList.contains('active-view'))return;var h=document.querySelector('header');if(h){var b=h.getBoundingClientRect().bottom;var v=Math.round(b)+'px';if(b>40&&b<130&&x.style.getPropertyValue('--hh')!==v)x.style.setProperty('--hh',v)}}
 addEventListener('resize',hh);addEventListener('scroll',hh,{passive:true});setTimeout(hh,500);
 })();</script>
 <style id="oak-eh-coverflow">
@@ -16156,7 +15575,7 @@ function render(){
  info.classList.remove('in');
  info.innerHTML='<p class="ba2-num">'+two(cur+1)+' / '+two(PAIRS.length)+'</p><h2>'+p.title+'</h2><p class="ba2-text">'+p.text+'</p><dl><div><dt>Space</dt><dd>'+p.room+'</dd></div><div><dt>Studio</dt><dd>OAK Interiors</dd></div></dl><div class="ba2-tags">'+p.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><button type="button" class="ba2-cta">Plan my transformation</button>';
  void info.offsetWidth;info.classList.add('in');
- info.querySelector('.ba2-cta').addEventListener('click',function(){window.open('https://wa.me/255655761313?text='+encodeURIComponent('Hello Oak Furniture & Interiors, I just explored your before & after transformations and I would like to plan a space of my own.'),'_blank','noopener')});
+ info.querySelector('.ba2-cta').addEventListener('click',function(){window.open('https://wa.me/233240246197?text='+encodeURIComponent('Hello Oak Furniture & Interiors, I just explored your before & after transformations and I would like to plan a space of my own.'),'_blank','noopener')});
  panels.forEach(function(pn){var k=pn.dataset.k,slot=pn.querySelector('.ba2-slot');slot.innerHTML='';slot.appendChild(media(p[k],(k==='before'?'Before: ':'After: ')+p.room))});
  root.querySelector('.ba2-line i').style.setProperty('--p',(cur+1)/PAIRS.length);
 }
@@ -16208,27 +15627,24 @@ html body #story-view#story-view#story-view .xa .xv-err{position:absolute!import
 @media (max-width:640px){html body #story-view#story-view#story-view .xa .xv-num{left:14px!important}html body #story-view#story-view#story-view .xa .xv-ui{padding-bottom:58px!important}}
 @media (max-height:500px) and (orientation:landscape){html body #story-view#story-view#story-view .xa .xv-ui{bottom:auto!important;top:150px!important;padding:8px 10px!important;background:none!important}}
 @media (prefers-reduced-motion:reduce){html body #story-view#story-view#story-view .xa .xv,html body #story-view#story-view#story-view .xa .xv video,html body #story-view#story-view#story-view .xa .xa-photo>img,html body #story-view#story-view#story-view .xa .xa-photo>figcaption{transition:none!important}}
-html body #story-view#story-view#story-view .xa.craft .xa-left::after{animation:none!important;transform:scaleX(0)!important;transition:transform .5s ease!important}
 html body #story-view#story-view#story-view .xa .xv-wait{position:absolute!important;left:50%!important;top:50%!important;width:34px!important;height:34px!important;margin:-17px 0 0 -17px!important;border-radius:50%!important;border:2px solid rgba(255,255,255,.3)!important;border-top-color:#fff!important;z-index:2!important;pointer-events:none;opacity:0;visibility:hidden}
 html body #story-view#story-view#story-view .xa .xv.wait .xv-wait{opacity:1;visibility:visible;animation:xvSpin .9s linear infinite;transition:opacity .2s .35s,visibility 0s .35s}
 @keyframes xvSpin{to{transform:rotate(360deg)}}
-@media (max-width:640px){html body #story-view#story-view#story-view .xa.craft .xa-left{margin-top:0!important}}
 </style>
 <script id="oak-craft-video-js">(function(){
 var x=document.getElementById('xa'); if(!x) return;
 var B='https://res.cloudinary.com/fycnrpfm/video/upload/';
 var V=['v1798190540/video_2026-12-25_09-20-28','v1798190510/video_2026-12-25_09-19-21','v1798190505/video_2026-12-25_09-20-18'];
-var fig=x.querySelector('.xa-photo'),box=document.createElement('div'),cur=0,on=false,seen=true,muted=true,made=false;
+var fig=x.querySelector('.xa-photo'),box=document.createElement('div'),cur=0,on=false,seen=true,made=false;
 box.className='xv';box.setAttribute('role','group');box.setAttribute('aria-label','Our craft in video');
 var arrow=function(d){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+d+'"/></svg>'};
-var SOUND_OFF=arrow('M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6'),SOUND_ON=arrow('M4 9h4l5-4v14l-5-4H4zM16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11');
-box.innerHTML='<span class="xv-num" aria-live="polite"></span><button type="button" class="xv-top xv-sound" aria-label="Turn sound on" aria-pressed="false">'+SOUND_OFF+'</button><div class="xv-ui"><button type="button" class="xv-prev" aria-label="Previous video">'+arrow('M19 12H5M11 6l-6 6 6 6')+'</button><span class="xv-bars" aria-hidden="true">'+V.map(function(){return '<i><b></b></i>'}).join('')+'</span><button type="button" class="xv-next" aria-label="Next video">'+arrow('M5 12h14M13 6l6 6-6 6')+'</button></div>';
+box.innerHTML='<span class="xv-num" aria-live="polite"></span><div class="xv-ui"><button type="button" class="xv-prev" aria-label="Previous video">'+arrow('M19 12H5M11 6l-6 6 6 6')+'</button><span class="xv-bars" aria-hidden="true">'+V.map(function(){return '<i><b></b></i>'}).join('')+'</span><button type="button" class="xv-next" aria-label="Next video">'+arrow('M5 12h14M13 6l6 6-6 6')+'</button></div>';
 box.insertAdjacentHTML('beforeend','<span class="xv-wait" aria-hidden="true"></span>');
 fig.appendChild(box);
-var vids=[],bars=box.querySelectorAll('.xv-bars b'),num=box.querySelector('.xv-num'),snd=box.querySelector('.xv-sound');
+var vids=[],bars=box.querySelectorAll('.xv-bars b'),num=box.querySelector('.xv-num');
 /* videos are only fetched once someone opens Craft */
 function make(){ if(made)return; made=true;
-  V.forEach(function(p,i){var v=document.createElement('video');v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload=i?'none':'metadata';v.poster=B+'so_0/'+p+'.jpg';v.src=B+p+'.mp4';v.setAttribute('aria-label','Workshop video '+(i+1)+' of '+V.length+'. Tap to pause or play');
+  V.forEach(function(p,i){var v=document.createElement('video');v.muted=true;v.defaultMuted=true;v.volume=0;v.addEventListener('volumechange',function(){if(!v.muted)v.muted=true});v.playsInline=true;v.setAttribute('playsinline','');v.preload=i?'none':'metadata';v.poster=B+'so_0/'+p+'.jpg';v.src=B+p+'.mp4';v.setAttribute('aria-label','Workshop video '+(i+1)+' of '+V.length+'. Tap to pause or play');
     v.disablePictureInPicture=true;
     v.addEventListener('playing',function(){if(i!==cur)return;box.classList.remove('wait');reveal(v);var nx=vids[(i+1)%V.length];if(nx&&nx.preload==='none')nx.preload='metadata'});
     v.addEventListener('waiting',function(){if(i===cur)box.classList.add('wait')});
@@ -16240,7 +15656,7 @@ function make(){ if(made)return; made=true;
     box.appendChild(v);vids.push(v);});
 }
 function fail(y){var e=box.querySelector('.xv-err');if(y&&!e){e=document.createElement('p');e.className='xv-err';e.textContent='This video could not load. Try the next one.';box.appendChild(e)}else if(!y&&e)e.remove()}
-function play(){var v=vids[cur];if(!v||!on||!seen||document.hidden)return;v.muted=muted;var q=v.play();if(q&&q.catch)q.catch(function(){})}
+function play(){var v=vids[cur];if(!v||!on||!seen||document.hidden)return;v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){})}
 function stop(){vids.forEach(function(v){v.pause()})}
 var shown=null,drop=null;
 function reveal(v){
@@ -16267,7 +15683,6 @@ x.addEventListener('xa:show',function(e){
 });
 box.querySelector('.xv-prev').addEventListener('click',function(){go(cur-1,-1)});
 box.querySelector('.xv-next').addEventListener('click',function(){go(cur+1,1)});
-snd.addEventListener('click',function(){muted=!muted;vids.forEach(function(v){v.muted=muted});snd.innerHTML=muted?SOUND_OFF:SOUND_ON;snd.setAttribute('aria-pressed',!muted);snd.setAttribute('aria-label',muted?'Turn sound on':'Turn sound off');play()});
 var x0=null;
 box.addEventListener('touchstart',function(e){e.stopPropagation();x0=[e.touches[0].clientX,e.touches[0].clientY]},{passive:true});
 box.addEventListener('touchend',function(e){e.stopPropagation();if(!x0)return;var dx=e.changedTouches[0].clientX-x0[0],dy=e.changedTouches[0].clientY-x0[1];x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)go(cur+(dx<0?1:-1),dx<0?1:-1)});
@@ -16365,5 +15780,217 @@ box.addEventListener('touchend',function(e){e.stopPropagation();if(!x0)return;va
 if('IntersectionObserver' in window)new IntersectionObserver(function(es){var v=es[0].intersectionRatio>.2;if(v!==seen){seen=v;refresh()}},{threshold:[0,.2,.5]}).observe(fig);
 document.addEventListener('visibilitychange',refresh);
 })();</script>
+
+<style id="oak-perf-css">
+/* landscape phones: the home video stays within the screen height */
+@media (orientation:landscape) and (max-height:500px) and (max-width:960px){
+  html body .vm-video-wrap{width:min(100%,calc(82vh * var(--vm-r,.8)))!important;margin-left:auto!important;margin-right:auto!important;justify-self:center}
+}
+/* videos always fill their frame */
+html body video.vm-video,html body video.ba-video,html body .ba2-media video,html body .xv video{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center}
+</style>
+<script id="oak-perf">
+(function(){
+  var b=document.body,$=function(q){return !!document.querySelector(q)};
+  var T={'vw-home':'#home-view.active-view','vw-portfolio':'#portfolio-view.active-view','vw-any':'.page-view.active-view',
+    'st-stage':'#oak-stage.is-open','st-modal':'.modal-overlay.active-modal','st-privo':'.oak-privacy-overlay.open',
+    'st-gmodal':'#generic-system-modal.active-modal','st-priv1':'#oak-privacy-overlay.open','st-priv2':'#oak-privacy-overlay.is-open',
+    'st-osp1':'.osp-panel.open','st-osp2':'[class*="osp"].open'};
+  var W='.page-view,.modal-overlay,.oak-privacy-overlay,#oak-stage,#oak-privacy-overlay,#generic-system-modal,[class*="osp"]';
+  function sync(){for(var c in T){var v=$(T[c]);if(b.classList.contains(c)!==v)b.classList.toggle(c,v)}}
+  function hit(n){return n.nodeType===1&&(n.matches(W))}
+  new MutationObserver(function(l){
+    for(var i=0;i<l.length;i++){var r=l[i];
+      if(r.type==='attributes'){if(r.target!==b&&hit(r.target))return sync()}
+      else if([].some.call(r.addedNodes,hit)||[].some.call(r.removedNodes,hit))return sync()}
+  }).observe(b,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+  sync();
+
+  /* hero background slides: fetch once the page has loaded, or the moment one is shown */
+  function bg(el){if(el.dataset.bg){el.style.backgroundImage="url('"+el.dataset.bg+"')";el.removeAttribute('data-bg')}}
+  var slides=[].slice.call(document.querySelectorAll('.oh-bg[data-bg]'));
+  slides.forEach(function(el){new MutationObserver(function(){if(el.classList.contains('on'))bg(el)}).observe(el,{attributes:true,attributeFilter:['class']})});
+  function later(){setTimeout(function(){bg(slides[0]||document.body);var i=0;(function next(){if(i<slides.length){bg(slides[i++]);setTimeout(next,700)}})()},1500)}
+  if(document.readyState==='complete')later();else addEventListener('load',later);
+
+  /* endless decorative animations rest while they are off screen */
+  if(window.IntersectionObserver&&document.getAnimations){
+    var seen=new WeakSet(),mine=new WeakSet(),vis=new WeakMap();
+    function inf(el){return el.getAnimations({subtree:true}).filter(function(a){return a.effect&&a.effect.target===el&&a.effect.getTiming().iterations===Infinity})}
+    function apply(el){var on=vis.get(el);inf(el).forEach(function(a){
+      if(!on&&a.playState==='running'){a.pause();mine.add(a)}else if(on&&mine.has(a)){a.play();mine.delete(a)}})}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){vis.set(e.target,e.isIntersecting);apply(e.target)})},{rootMargin:'120px'});
+    function scan(){if(document.hidden)return;document.getAnimations().forEach(function(a){
+      var el=a.effect&&a.effect.target;if(!el||a.effect.getTiming().iterations!==Infinity)return;
+      if(!seen.has(el)){seen.add(el);io.observe(el)}else if(vis.has(el))apply(el)})}
+    setTimeout(scan,1500);setInterval(scan,2000);
+  }
+
+  /* videos that leave the screen or a hidden tab stop decoding */
+  if(window.IntersectionObserver){
+    var held=new WeakSet(),vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+      if(!e.isIntersecting&&!v.paused){v.pause();held.add(v)}else if(e.isIntersecting&&held.has(v)){held.delete(v);v.play().catch(function(){})}})});
+    document.addEventListener('play',function(e){if(e.target.tagName==='VIDEO')vo.observe(e.target)},true);
+  }
+})();
+</script>
+<style id="oak-chat-popup">
+html body #oak-wa-overlay{position:fixed;inset:0;z-index:100000;display:block;pointer-events:none;visibility:hidden;margin:0;padding:0;transition:visibility 0s .25s}
+html body #oak-wa-overlay.open{visibility:visible;transition:none}
+html body #oak-wa-overlay .oc-phone{position:absolute;left:max(20px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom));width:360px;height:min(730px,calc(100vh - 40px));height:min(730px,calc(var(--oc-vh,100dvh) - 40px));
+ display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;background:#f6eee3;border:6px solid #0a8a45;border-radius:32px;box-shadow:inset 0 0 0 1px #14301f,0 30px 70px -20px rgba(4,30,16,.55);
+ font-family:"Poppins","Outfit",system-ui,sans-serif;color:#111;text-align:left;pointer-events:auto;opacity:0;transform:translateY(18px) scale(.97);transform-origin:bottom left;transition:opacity .22s ease,transform .3s cubic-bezier(.2,.9,.25,1)}
+html body #oak-wa-overlay.open .oc-phone{opacity:1;transform:none}
+html body #oak-wa-overlay *{box-sizing:border-box}
+html body #oak-wa-overlay .oc-head{position:relative;flex:none;display:flex;align-items:center;gap:2px;padding:12px 8px 10px 16px;background:#f5f1ea;margin:0;height:auto;width:auto;inset:auto;box-shadow:none;border:0}
+html body #oak-wa-overlay .oc-ava{flex:none;width:40px;height:40px;border-radius:50%;overflow:hidden;background:#3f9b66;display:grid;place-items:center}
+html body #oak-wa-overlay .oc-ava img{width:100%;height:100%;object-fit:cover;margin:0;border-radius:50%}
+html body #oak-wa-overlay .oc-id{flex:1;min-width:0;padding-left:9px}
+html body #oak-wa-overlay .oc-id h2{margin:0!important;padding:0!important;font:600 15px/1.25 "Poppins",system-ui,sans-serif!important;color:#111!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left!important}
+html body #oak-wa-overlay .oc-id h2::before,html body #oak-wa-overlay .oc-id h2::after{display:none!important}
+html body #oak-wa-overlay .oc-id p{margin:0!important;font:400 11.5px/1.3 "Poppins",system-ui,sans-serif!important;color:#555!important}
+html body #oak-wa-overlay .oc-hbtn{flex:none;width:36px;height:40px;min-width:0;min-height:0;display:grid;place-items:center;margin:0;padding:0;border:0;border-radius:50%;background:none;color:#7d8183;cursor:pointer;box-shadow:none}
+html body #oak-wa-overlay .oc-hbtn:hover{background:#e9e3d9;color:#333}
+html body #oak-wa-overlay .oc-menu{position:absolute;right:12px;top:54px;z-index:3;min-width:200px;background:#fff;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18);padding:6px 0}
+html body #oak-wa-overlay .oc-menu[hidden],html body #oak-wa-overlay .oc-emojis[hidden]{display:none}
+html body #oak-wa-overlay .oc-menu a{display:block;padding:11px 16px;font-size:13.5px;color:#111;text-decoration:none}
+html body #oak-wa-overlay .oc-menu a:hover{background:#f2ede4}
+html body #oak-wa-overlay .oc-chat{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px 14px 10px;margin:0;background:#f6eee3}
+html body #oak-wa-overlay .oc-b{position:relative;flex:none;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:flex-end;column-gap:12px;max-width:80%;margin:0;padding:7px 10px 5px;border:0;border-radius:13px;text-decoration:none;font:400 13px/1.4 "Poppins",system-ui,sans-serif;text-transform:none;letter-spacing:0;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+html body #oak-wa-overlay .oc-b span{flex:1 1 auto;margin:0;color:inherit;font:inherit;overflow-wrap:anywhere}
+html body #oak-wa-overlay .oc-b time{flex:none;font-size:10px;line-height:1.3;color:#8d8d8d}
+html body #oak-wa-overlay .oc-in{background:#fff;color:#111}
+html body #oak-wa-overlay .oc-out{align-self:flex-end;background:#00904a;color:#fff;cursor:pointer;transition:transform .15s ease,background .15s ease}
+html body #oak-wa-overlay .oc-out time{color:#cdeeda}
+html body #oak-wa-overlay .oc-out:hover{background:#007a3e;color:#fff;transform:translateX(-3px)}
+html body #oak-wa-overlay .oc-tail.oc-in{border-top-left-radius:0}
+html body #oak-wa-overlay .oc-tail.oc-in::before{content:"";position:absolute;top:0;left:-10px;border-top:11px solid #fff;border-left:11px solid transparent}
+html body #oak-wa-overlay .oc-chat>.oc-out:first-of-type{margin-top:12px;border-top-right-radius:0}
+html body #oak-wa-overlay .oc-chat>.oc-out:first-of-type::after{content:"";position:absolute;top:0;right:-10px;border-top:11px solid #00904a;border-right:11px solid transparent}
+html body #oak-wa-overlay .oc-last{margin-top:12px}
+html body #oak-wa-overlay .oc-photo{width:72%;max-width:250px;padding:4px 4px 6px}
+html body #oak-wa-overlay .oc-photo img{display:block;flex:0 0 100%;width:100%;height:auto;aspect-ratio:4/5;max-height:25vh;object-fit:cover;border-radius:10px;margin:0 0 5px}
+html body #oak-wa-overlay .oc-photo span{padding-left:5px}
+html body #oak-wa-overlay .oc-photo time{padding-right:5px}
+html body #oak-wa-overlay .oc-emojis{flex:none;display:flex;justify-content:space-between;padding:4px 10px;background:#f6eee3}
+html body #oak-wa-overlay .oc-emojis button{flex:1;min-width:0;height:36px;border:0;background:none;padding:0;font-size:20px;cursor:pointer}
+html body #oak-wa-overlay .oc-bar{flex:none;display:flex;align-items:center;gap:8px;margin:0;padding:8px 10px max(12px,env(safe-area-inset-bottom));background:#f6eee3;border:0}
+html body #oak-wa-overlay .oc-field{flex:1;min-width:0;display:flex;align-items:center;height:44px;padding:0 6px;background:#fff;border-radius:24px}
+html body #oak-wa-overlay .oc-field button,html body #oak-wa-overlay .oc-field a{flex:none;width:32px;height:40px;min-width:0;min-height:0;display:grid;place-items:center;margin:0;padding:0;border:0;background:none;color:#6f7375;box-shadow:none;cursor:pointer}
+html body #oak-wa-overlay .oc-field input{flex:1;min-width:0;width:auto;height:40px;margin:0!important;padding:0 6px!important;border:0!important;outline:0;background:transparent!important;box-shadow:none!important;border-radius:0!important;font:400 16px "Poppins",system-ui,sans-serif!important;color:#111!important}
+html body #oak-wa-overlay .oc-field:focus-within{box-shadow:0 0 0 2px #00a650}
+html body #oak-wa-overlay .oc-send{flex:none;width:46px;height:46px;min-width:0;min-height:0;display:grid;place-items:center;margin:0;padding:0;border:0;border-radius:50%;background:#00a04f;cursor:pointer;box-shadow:0 4px 10px rgba(0,120,60,.3)}
+html body #oak-wa-overlay .oc-send svg{width:23px;height:23px}
+html body #oak-wa-overlay .oc-send .oc-plane,html body #oak-wa-overlay .oc-send.typing .oc-mic{display:none}
+html body #oak-wa-overlay .oc-send.typing .oc-plane{display:block}
+html body #oak-wa-overlay a:focus-visible,html body #oak-wa-overlay button:focus-visible{outline:2px solid #00a650;outline-offset:1px}
+@media (max-width:600px),(max-height:500px){
+ html body #oak-wa-overlay{background:rgba(5,28,15,.55);opacity:0;transition:opacity .22s ease,visibility 0s .25s}
+ html body #oak-wa-overlay.open{opacity:1;pointer-events:auto;transition:opacity .22s ease}
+ html body #oak-wa-overlay .oc-phone{left:0;right:0;margin:0 auto;bottom:auto;top:max(8px,env(safe-area-inset-top));width:min(420px,calc(100% - 16px));height:calc(100vh - 16px);height:calc(var(--oc-vh,100dvh) - 16px);transform-origin:bottom center;border-radius:28px}
+}
+@media (max-height:500px){
+ html body #oak-wa-overlay .oc-phone{width:min(520px,calc(100% - 16px));border-width:4px;border-radius:22px}
+ html body #oak-wa-overlay .oc-head{padding-top:6px;padding-bottom:5px}
+ html body #oak-wa-overlay .oc-photo{width:180px}
+ html body #oak-wa-overlay .oc-photo img{aspect-ratio:16/10;max-height:100px}
+ html body #oak-wa-overlay .oc-bar{padding-top:5px;padding-bottom:6px}
+}
+@media (max-width:359px){html body #oak-wa-overlay .oc-head{padding-left:10px;gap:0}html body #oak-wa-overlay .oc-hbtn{width:30px}html body #oak-wa-overlay .oc-head a.oc-hbtn[href^="https"]{display:none}html body #oak-wa-overlay .oc-id h2{font-size:14px!important}}
+@media (prefers-reduced-motion:reduce){html body #oak-wa-overlay .oc-phone,html body #oak-wa-overlay .oc-out{transition:none}}
+</style>
+<script id="oak-chat-popup-js">
+(function(){
+ var o=document.getElementById('oak-wa-overlay');if(!o)return;
+ var $=function(i){return document.getElementById(i)},f=$('oc-form'),i=$('oc-input'),chat=$('oc-chat'),send=f.querySelector('.oc-send'),em=$('oc-emojis'),emo=$('oc-emo'),menu=$('oc-menu'),more=$('oc-more');
+ function now(){var d=new Date();return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+ function stamp(){o.querySelectorAll('time').forEach(function(t){if(!t.textContent)t.textContent=now()})}
+ function typing(){var v=!!i.value.trim();send.classList.toggle('typing',v);send.setAttribute('aria-label',v?'Send on WhatsApp':'Open WhatsApp')}
+ function show(el,btn,v){el.hidden=!v;btn.setAttribute('aria-expanded',v)}
+ i.addEventListener('input',typing);
+ emo.addEventListener('click',function(){show(em,emo,em.hidden)});
+ em.addEventListener('click',function(e){var b=e.target.closest('button');if(b){i.value+=b.textContent;typing()}});
+ more.addEventListener('click',function(){show(menu,more,menu.hidden)});
+ o.addEventListener('click',function(e){
+   if(e.target===o){$('oak-wa-close').click();return}
+   if(!more.contains(e.target))show(menu,more,false)});
+ f.addEventListener('submit',function(e){e.preventDefault();var v=i.value.trim();
+   window.open('https://wa.me/233240246197?text='+encodeURIComponent(v||'Hello Oak Furniture & Interiors, I would like to enquire.'),'_blank','noopener');
+   if(v){var b=document.createElement('div'),s=document.createElement('span'),t=document.createElement('time');b.className='oc-b oc-out';s.textContent=v;t.textContent=now();b.appendChild(s);b.appendChild(t);chat.appendChild(b);chat.scrollTop=chat.scrollHeight}
+   i.value='';show(em,emo,false);typing()});
+ new MutationObserver(function(){var open=o.classList.contains('open');if(open){stamp();fit()}else{show(em,emo,false);show(menu,more,false);i.blur()}}).observe(o,{attributes:true,attributeFilter:['class']});
+ function fit(){if(window.visualViewport&&o.classList.contains('open'))o.style.setProperty('--oc-vh',visualViewport.height+'px')}
+ if(window.visualViewport)visualViewport.addEventListener('resize',fit);
+})();
+</script>
+<style id="oak-catalogue-cards">
+/* ===== Collection cards: white catalogue system (single source of truth) ===== */
+html body:not(#_a):not(#_b) #shop-products-container{column-gap:clamp(12px,2.2vw,30px)!important;row-gap:clamp(30px,3.6vw,52px)!important;align-items:start!important}
+.oak-compact-grid body:not(#_a):not(#_b) #shop-products-container{column-gap:14px!important;row-gap:26px!important}
+html body:not(#_a):not(#_b) .product-card{--gold:#b8934a;--gold-ink:#86662a;position:relative;display:flex;flex-direction:column;min-width:0;margin:0;padding:0;background:#fff;border:0;border-radius:0;box-shadow:none;overflow:visible;cursor:pointer;text-align:center}
+html body:not(#_a):not(#_b) .product-card .product-image-container{position:relative;width:100%;aspect-ratio:4/5;margin:0;padding:0;overflow:hidden;border-radius:6px;background:#f4f2ee;isolation:isolate;transform:translateZ(0)}
+html body:not(#_a):not(#_b) .product-card .product-image{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;margin:0;object-fit:cover;object-position:center;border-radius:0;transform:scale(1);transition:transform .9s cubic-bezier(.22,.61,.36,1)}
+html body:not(#_a):not(#_b) .product-card .product-info{display:block;margin:0;padding:16px 6px 2px;background:transparent;border:0;text-align:center}
+html body:not(#_a):not(#_b) .product-card .product-cat{margin:0 0 7px!important;padding:0;font:600 10.5px/1.4 "Poppins",system-ui,sans-serif!important;letter-spacing:.2em!important;text-transform:uppercase!important;color:var(--gold-ink)!important}
+html body:not(#_a):not(#_b) .product-card .product-name{margin:0!important;padding:0;font:600 clamp(1.05rem,1.45vw,1.38rem)/1.22 "Cormorant Garamond",Georgia,serif!important;letter-spacing:.005em!important;text-transform:none!important;color:#0d0d0d!important;text-wrap:balance}
+html body:not(#_a):not(#_b) .product-card .product-name::before,html body:not(#_a):not(#_b) .product-card .product-cat::before,html body:not(#_a):not(#_b) .product-card .product-cat::after{content:none!important}
+html body:not(#_a):not(#_b) .product-card .product-name::after{content:""!important;display:block;position:static;width:26px;height:1px;margin:11px auto 10px;background:var(--gold);opacity:1;transform:none;transition:width .5s cubic-bezier(.22,.61,.36,1)}
+html body:not(#_a):not(#_b) .product-card .product-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 auto!important;max-width:34ch;font:400 12.5px/1.65 "Poppins",system-ui,sans-serif!important;color:#3a3a3a!important}
+html body:not(#_a):not(#_b) .product-card .product-action-overlay{position:absolute;z-index:3;left:50%;right:auto;top:auto;bottom:14px;width:auto;height:auto;display:flex;align-items:center;justify-content:center;gap:0;margin:0;padding:4px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(12px) saturate(1.3);backdrop-filter:blur(12px) saturate(1.3);border:1px solid rgba(184,147,74,.45);border-radius:40px;box-shadow:0 8px 22px -12px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translate(-50%,12px);transition:opacity .35s ease,transform .45s cubic-bezier(.22,.61,.36,1),visibility 0s .45s}
+html body:not(#_a):not(#_b) .product-card .action-overlay-btn{position:relative;flex:none;width:42px;height:42px;min-width:0;min-height:0;display:grid;place-items:center;margin:0;padding:0;background:transparent;color:#0d0d0d;border:0;border-radius:50%;box-shadow:none;font-size:15px;line-height:1;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .3s ease,transform .4s cubic-bezier(.22,.61,.36,1),background-color .25s ease,color .25s ease}
+html body:not(#_a):not(#_b) .product-card .action-overlay-btn+.action-overlay-btn::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:1px;background:rgba(184,147,74,.4)}
+html body:not(#_a):not(#_b) .product-card .action-overlay-btn i{color:inherit;font-size:inherit;transition:transform .3s cubic-bezier(.22,.61,.36,1)}
+html body:not(#_a):not(#_b) .product-card .action-overlay-btn:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+@media (hover:hover){
+  html body:not(#_a):not(#_b) .product-card:focus-within .product-action-overlay{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+  html body:not(#_a):not(#_b) .product-card:focus-within .action-overlay-btn{opacity:1;transform:none}
+  html body:not(#_a):not(#_b) .product-card:hover .product-image-container .product-image{transform:scale(1.06)}
+  html body:not(#_a):not(#_b) .product-card:hover .product-name::after{width:46px}
+  html body:not(#_a):not(#_b) .product-card:hover .product-action-overlay{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+  html body:not(#_a):not(#_b) .product-card:hover .action-overlay-btn{opacity:1;transform:none}
+  html body:not(#_a):not(#_b) .product-card:hover .action-overlay-btn:nth-child(1){transition-delay:.06s,.06s,0s,0s}
+  html body:not(#_a):not(#_b) .product-card:hover .action-overlay-btn:nth-child(2){transition-delay:.12s,.12s,0s,0s}
+  html body:not(#_a):not(#_b) .product-card .action-overlay-btn:hover{background:#fff;color:var(--gold-ink);transition-delay:0s!important}
+  html body:not(#_a):not(#_b) .product-card .action-overlay-btn:hover i{transform:translateY(-2px) scale(1.08)}
+}
+/* touch screens: actions stay within reach, no hover needed */
+@media (hover:none){
+  html body:not(#_a):not(#_b) .product-card .product-action-overlay{left:auto;right:8px;bottom:8px;padding:2px;opacity:1;visibility:visible;transform:none;transition:none}
+  html body:not(#_a):not(#_b) .product-card .action-overlay-btn{width:40px;height:40px;opacity:1;transform:none;transition:background-color .2s ease,color .2s ease}
+  html body:not(#_a):not(#_b) .product-card .action-overlay-btn:active{background:#fff;color:var(--gold-ink)}
+}
+@media (max-width:600px){
+  html body:not(#_a):not(#_b) .product-card .product-info{padding:12px 2px 0}
+  html body:not(#_a):not(#_b) .product-card .product-cat{font-size:10px!important;letter-spacing:.14em!important;margin-bottom:5px!important}
+  html body:not(#_a):not(#_b) .product-card .product-name::after{margin:8px auto 7px}
+  html body:not(#_a):not(#_b) .product-card .product-desc{font-size:11.5px!important;line-height:1.55!important}
+}
+@media (max-width:359px){html body:not(#_a):not(#_b) .product-card .action-overlay-btn{width:34px;height:36px}}
+.oak-compact-grid body:not(#_a):not(#_b) .product-card .product-info{padding-top:11px}
+.oak-compact-grid body:not(#_a):not(#_b) .product-card .product-name{font-size:1rem!important}
+/* filtering and progressive loading */
+html body:not(#_a):not(#_b) .product-card.oak-card-in{animation:ocardIn .6s cubic-bezier(.22,.61,.36,1) both}
+html body:not(#_a):not(#_b) .product-card.oak-card-collapse{opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .35s ease,transform .35s ease}
+@keyframes ocardIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  html body:not(#_a):not(#_b) .product-card,html body:not(#_a):not(#_b) .product-card .product-image,html body:not(#_a):not(#_b) .product-card .product-action-overlay,html body:not(#_a):not(#_b) .product-card .action-overlay-btn,html body:not(#_a):not(#_b) .product-card .action-overlay-btn i,html body:not(#_a):not(#_b) .product-card .product-name::after{animation:none!important;transition:none!important}
+}
+
+/* dark green caption with the room tag on the photo */
+html body:not(#_a):not(#_b) #shop-products-container{align-items:stretch!important}
+html body:not(#_a):not(#_b) .product-card{background:#082411;border-radius:6px;overflow:hidden}
+html body:not(#_a):not(#_b) .product-card .product-image-container{border-radius:0;flex:none}
+html body:not(#_a):not(#_b) .product-card .product-info{flex:1;padding:15px 8px 18px;background:#082411}
+html body:not(#_a):not(#_b) .product-card .product-cat{color:#d2ad62!important}
+html body:not(#_a):not(#_b) .product-card .product-name{color:#fff!important}
+html body:not(#_a):not(#_b) .product-card .product-name::after{margin-bottom:0}
+html body:not(#_a):not(#_b) .product-card .product-badge{position:absolute;z-index:2;top:10px;left:10px;max-width:calc(100% - 20px);margin:0;padding:6px 11px;background:#c29e59;color:#0d0d0d;border:0;border-radius:2px;font:600 10px/1.3 "Poppins",system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+@media (max-width:600px){
+  html body:not(#_a):not(#_b) .product-card .product-info{padding:12px 6px 14px}
+  html body:not(#_a):not(#_b) .product-card .product-name::after{margin-bottom:0}
+  html body:not(#_a):not(#_b) .product-card .product-badge{top:7px;left:7px;max-width:calc(100% - 14px);padding:4px 7px;font-size:9px;letter-spacing:.06em}
+}
+.oak-compact-grid body:not(#_a):not(#_b) .product-card .product-info{padding-bottom:13px}
+</style>
 </body>
 </html>
