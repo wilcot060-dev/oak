@@ -5832,6 +5832,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="preload" as="image" href="https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600" fetchpriority="high">
 </head>
 <body class="vw-home vw-any" data-active-view="home" style="background-color:#fff">
     <div class="oak-page-loader" id="oak-page-loader" role="status" aria-live="polite" aria-label="Loading Oak Furniture and Interiors">
@@ -5844,6 +5845,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
             </div>
         </div>
         <span class="of-caption">Oak Furniture &amp; Interiors</span>
+        <span class="of-wait" id="of-wait" role="status" aria-live="polite"></span>
     </div>
     <style id="oak-flip-loader">
     html:root:root body #oak-page-loader{background:#ececec!important;gap:clamp(26px,6vh,44px)!important;padding:16px;box-sizing:border-box}
@@ -5955,7 +5957,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
     })();
     </script>
     <noscript><style>#oak-page-loader{display:none!important}html.oak-loading,html.oak-loading body{overflow:auto!important;touch-action:auto!important}</style></noscript>
-    <style id="oak-loader-failsafe">#oak-page-loader{animation:ofBail 0s 70s forwards}@keyframes ofBail{to{opacity:0;visibility:hidden;pointer-events:none}}</style>
+    <style id="oak-loader-failsafe">#oak-page-loader .of-wait{position:absolute;left:0;right:0;bottom:max(9vh,env(safe-area-inset-bottom));text-align:center;font:400 12px/1.5 "Poppins",system-ui,sans-serif;letter-spacing:.14em;color:#4a4a4a;opacity:0;transition:opacity .5s}#oak-page-loader.is-slow .of-wait{opacity:1}#oak-page-loader{animation:ofBail 0s 16s forwards}@keyframes ofBail{to{opacity:0;visibility:hidden;pointer-events:none}}</style>
     <script id="oak-loader-gate">
     (function(){
       var loader=document.getElementById('oak-page-loader'),root=document.documentElement;if(!loader)return;
@@ -5963,7 +5965,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
       var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false;
       try{seen=!!sessionStorage.getItem('oakSeen')}catch(e){}
       /* first visit keeps its full sequence; a refresh in the same tab is shorter */
-      var MIN=calm?800:seen?1500:3000, LOGO=calm?500:seen?1100:1800, MAX=60000;
+      var MIN=calm?600:seen?1000:1500, LOGO=calm?300:seen?700:1000, SOON=5000, MAX=12000;
       var held=[];
       function hold(){if(done)return;[].forEach.call(document.body.children,function(el){if(el!==loader&&!el.inert&&!/^(SCRIPT|STYLE|NOSCRIPT)$/.test(el.tagName)){el.inert=true;held.push(el)}})}
       function release(){held.forEach(function(el){el.inert=false});held=[]}
@@ -5977,29 +5979,22 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
           loader.remove();
         },560);
       }
-      /* everything: the window's own resources, then every picture on every page of the site */
-      function loaded(){return new Promise(function(ok){if(document.readyState==='complete')ok();else addEventListener('load',ok,{once:true})})}
-      function picture(src,tries){return new Promise(function(ok){var im=new Image();im.onload=function(){ok()};im.onerror=function(){if(tries>0)setTimeout(function(){picture(src,tries-1).then(ok)},1500);else ok()};im.src=src})}
-      function everything(){
-        var urls={};
-        function add(u){if(u&&/^https?:/.test(u)&&u.indexOf('${')<0)urls[u]=1}
-        [].forEach.call(document.images,function(i){add(i.getAttribute('src'))});
-        [].forEach.call(document.querySelectorAll('[style*="url("],[data-bg]'),function(el){
-          add(el.getAttribute('data-bg'));var re=/url\(["']?(.*?)["']?\)/g,m,t=el.style.backgroundImage;while((m=re.exec(t)))add(m[1]);
-        });
-        /* pictures that the scripts and styles bring in later: products, portfolio, slideshows */
-        var find=/(["'])(https:\/\/(?:i\.postimg\.cc|images\.unsplash\.com|www\.image2url\.com|res\.cloudinary\.com\/[^"'\s]*\/image)\/(?:(?!\1)[^\s\\<>])+)\1/g;
-        [].forEach.call(document.querySelectorAll('script,style'),function(n){var m,t=n.textContent;while((m=find.exec(t)))if(!/\.(mp4|webm|mov|mp3)(\?|$)/i.test(m[2])&&!/\/$/.test(m[2]))add(m[2])});
-        return Promise.all(Object.keys(urls).map(function(u){return picture(u,2)}));
+      /* only the first screen: the opening hero picture and header images (the logo has its own signal) */
+      function picture(src){return new Promise(function(ok){var im=new Image();im.onload=function(){(im.decode?im.decode():Promise.resolve()).then(ok,ok)};im.onerror=function(){ok()};im.src=src})}
+      function critical(){
+        var el=document.querySelector('#home-view.active-view .oh-bg'),m=el&&/url\(["']?(.*?)["']?\)/.exec(el.style.backgroundImage);
+        return m?picture(m[1]):Promise.resolve();
       }
       function fonts(){return new Promise(function(ok){setTimeout(ok,2500);if(document.fonts)document.fonts.ready.then(ok,ok)})}
-      function start(){parsed=true;hold();loaded().then(everything).then(fonts).then(function(){ready=true})}
+      function start(){parsed=true;hold();Promise.all([critical(),fonts()]).then(function(){ready=true})}
       if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
       var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
       if(seen&&nav&&nav.type==='back_forward'){loader.style.display='none';MIN=LOGO=0;ready=true;window.oakMarkAt=window.oakMarkAt||0;MAX=0}
       timer=setInterval(function(){
         var t=now(),mark=window.oakMarkAt;
-        if(ready&&mark!==undefined&&t>=Math.max(t0+MIN,mark+LOGO))finish();
+        var ok=ready&&mark!==undefined;
+        if(ok&&(t>=Math.max(t0+MIN,mark+LOGO)||t>=t0+SOON))finish();
+        else if(t-t0>SOON&&!loader.classList.contains('is-slow')){loader.classList.add('is-slow');var w=document.getElementById('of-wait');if(w)w.textContent='Still loading\u2026'}
         else if(t-t0>MAX)finish();
       },100);
       /* returning with the Back button must never bring the screen back */
@@ -9705,7 +9700,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
         window.removeEventListener("keydown", blockKeys, true);
     };
     /* Safety net: never leave the page locked */
-    window.setTimeout(window.oakUnlockScroll, 72000);
+    window.setTimeout(window.oakUnlockScroll, 16000);
 })();
 </script>
 
@@ -11079,7 +11074,7 @@ html body .hero-section.oak-wm-full .hero-wordmark{ scale:1 !important; translat
   else{
     var mo=new MutationObserver(function(){ if(loader.classList.contains("is-done")||!document.body.contains(loader)){ mo.disconnect(); setTimeout(go,250); } });
     mo.observe(loader,{attributes:true,attributeFilter:["class"]});
-    setTimeout(go,72000);
+    setTimeout(go,16000);
   }
   var wm=document.querySelector(".hero-wordmark"); if(!wm) return;
   if(!window.matchMedia("(hover:hover) and (min-width:901px)").matches) return;
@@ -12771,7 +12766,9 @@ html.oak-night-mode .eh::after{background:linear-gradient(180deg,rgba(197,160,89
   window.addEventListener("resize",layoutAll);
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(layoutAll);
   if(window.ResizeObserver) new ResizeObserver(layoutAll).observe(root);
-  figs.forEach(function(f,k){var im=f.querySelector("img"); im.addEventListener("error",function(){f.style.display="none"}); im.addEventListener("load",layoutAll); measure(f,k);});
+  figs.forEach(function(f,k){var im=f.querySelector("img"); im.addEventListener("error",function(){f.style.display="none"}); im.addEventListener("load",layoutAll); });
+  var measured=false;function measureAll(){if(measured)return;measured=true;figs.forEach(measure)}
+  if(window.IntersectionObserver){var mo=new IntersectionObserver(function(en){if(en.some(function(x){return x.isIntersecting})){mo.disconnect();measureAll()}},{rootMargin:"400px"});mo.observe(root)}else measureAll();
 
   function place(){ figs.forEach(function(f,k){ var d=(k-cur+n)%n;
     f.classList.remove("is-out"); f.classList.toggle("is-active",d===0); f.classList.toggle("is-next",d===1); f.classList.toggle("is-prev",d===n-1);
