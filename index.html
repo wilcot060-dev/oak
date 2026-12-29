@@ -4,6 +4,26 @@
 <link rel="preconnect" href="https://i.postimg.cc" crossorigin>
 <script>(function(){try{if(localStorage.getItem('oakMark:fRT57v6B'))return}catch(e){}var l=document.createElement('link');l.rel='preload';l.as='image';l.href="https://i.postimg.cc/fRT57v6B/Gemini-Generated-Image-3391738180241b44.png";l.crossOrigin='anonymous';l.setAttribute('fetchpriority','high');document.head.appendChild(l)})()</script>
     <meta charset="UTF-8">
+<link rel="preconnect" href="https://wsrv.nl">
+<script id="oak-light-images">
+/* if the resizing service ever fails, quietly use the original picture instead */
+(function(){
+  function original(u){var m=/^https:\/\/wsrv\.nl\/\?url=([^&]+)/.exec(u||'');return m?'https://'+decodeURIComponent(m[1]):null}
+  window.oakOriginal=original;
+  document.addEventListener('error',function(e){
+    var el=e.target;if(!el||el.tagName!=='IMG')return;var o=original(el.getAttribute('src'));
+    if(o){e.stopImmediatePropagation();el.removeAttribute('crossorigin');el.src=o}
+  },true);
+  /* background pictures raise no error of their own, so check them */
+  document.addEventListener('DOMContentLoaded',function(){
+    [].forEach.call(document.querySelectorAll('[style*="wsrv.nl"],[data-bg*="wsrv.nl"]'),function(el){
+      var d=el.getAttribute('data-bg'),m=/url\(["']?(https:\/\/wsrv\.nl[^"')]*)/.exec(el.style.backgroundImage),u=d||(m&&m[1]);if(!u||!original(u))return;
+      var im=new Image();im.onerror=function(){if(el.hasAttribute('data-bg'))el.setAttribute('data-bg',original(u));if(m)el.style.backgroundImage=el.style.backgroundImage.replace(u,original(u))};im.src=u;
+    });
+  });
+})();
+</script>
+
     <style id="oak-critical-loader">
         :root:not(.oak-night-mode){--bg-light:#fff;--hv-bg:#fff;--hv-bg2:#fff;--hv-card:#fff}
         html:not(.oak-night-mode),html:not(.oak-night-mode) body{background:#fff !important;background-color:#fff !important}
@@ -34,7 +54,7 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preconnect" href="https://i.postimg.cc" crossorigin>
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-    <link rel="preload" as="image" href="https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600" fetchpriority="high">
+    <link rel="preload" as="image" href="https://wsrv.nl/?url=i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg%3D1600&w=1600&we&q=80&output=webp" fetchpriority="high">
     <!-- Fonts and icons load without blocking the first paint -->
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
@@ -3984,7 +4004,7 @@ html.oak-night-mode .oak-mq-row-main .oak-mq-word { background-image: linear-gra
     border: 1px solid rgba(197,160,89,.62);
     background:
         linear-gradient(180deg, rgba(4,16,9,.12) 0%, rgba(4,16,9,.32) 42%, rgba(4,16,9,.94) 100%),
-        url("https://i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg") center / cover no-repeat;
+        url("https://wsrv.nl/?url=i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg&w=1200&we&q=80&output=webp") center / cover no-repeat;
     box-shadow: 0 24px 50px rgba(0,0,0,.22);
     cursor: pointer;
     isolation: isolate;
@@ -5359,13 +5379,13 @@ html body .hv-manifesto .ba-launch-card{
   position:relative; isolation:isolate; overflow:hidden; color:#fff !important;
   background:
     linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 32%,rgba(0,0,0,.78) 100%),
-    url("https://i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg") center/cover no-repeat,
+    url("https://wsrv.nl/?url=i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg&w=1200&we&q=80&output=webp") center/cover no-repeat,
     linear-gradient(145deg,#d9cfbf,#b9ad99) !important;
 }
 html body .hv-manifesto .ba-launch-card::before{
   display:block !important; content:"Before"; position:absolute; inset:auto; z-index:1; top:clamp(16px,2.4vw,28px); right:clamp(16px,2.4vw,28px);
   width:clamp(96px,11vw,150px); aspect-ratio:3/4; border-radius:0; border:3px solid #fff; box-shadow:0 18px 40px -16px rgba(0,0,0,.6);
-  background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55)), url("https://i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg") center/cover no-repeat, #c9bfae;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55)), url("https://wsrv.nl/?url=i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg&w=1200&we&q=80&output=webp") center/cover no-repeat, #c9bfae;
   color:#fff; font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; display:flex !important; align-items:flex-end; justify-content:flex-start; padding:0 0 10px 12px; box-sizing:border-box;
 }
 html body .hv-manifesto .ba-launch-card::after{
@@ -5832,7 +5852,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
-<link rel="preload" as="image" href="https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600" fetchpriority="high">
+<link rel="preload" as="image" href="https://wsrv.nl/?url=i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg%3D1600&w=1600&we&q=80&output=webp" fetchpriority="high">
 </head>
 <body class="vw-home vw-any" data-active-view="home" style="background-color:#fff">
     <div class="oak-page-loader" id="oak-page-loader" role="status" aria-live="polite" aria-label="Loading Oak Furniture and Interiors">
@@ -5845,7 +5865,6 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
             </div>
         </div>
         <span class="of-caption">Oak Furniture &amp; Interiors</span>
-        <span class="of-wait" id="of-wait" role="status" aria-live="polite"></span>
     </div>
     <style id="oak-flip-loader">
     html:root:root body #oak-page-loader{background:#ececec!important;gap:clamp(26px,6vh,44px)!important;padding:16px;box-sizing:border-box}
@@ -5965,7 +5984,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
       var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false;
       try{seen=!!sessionStorage.getItem('oakSeen')}catch(e){}
       /* first visit keeps its full sequence; a refresh in the same tab is shorter */
-      var MIN=calm?600:seen?1000:1500, LOGO=calm?300:seen?700:1000, SOON=5000, MAX=12000;
+      var MIN=calm?800:seen?1500:3000, LOGO=calm?500:seen?1100:1800, MAX=6000;
       var held=[];
       function hold(){if(done)return;[].forEach.call(document.body.children,function(el){if(el!==loader&&!el.inert&&!/^(SCRIPT|STYLE|NOSCRIPT)$/.test(el.tagName)){el.inert=true;held.push(el)}})}
       function release(){held.forEach(function(el){el.inert=false});held=[]}
@@ -5992,9 +6011,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
       if(seen&&nav&&nav.type==='back_forward'){loader.style.display='none';MIN=LOGO=0;ready=true;window.oakMarkAt=window.oakMarkAt||0;MAX=0}
       timer=setInterval(function(){
         var t=now(),mark=window.oakMarkAt;
-        var ok=ready&&mark!==undefined;
-        if(ok&&(t>=Math.max(t0+MIN,mark+LOGO)||t>=t0+SOON))finish();
-        else if(t-t0>SOON&&!loader.classList.contains('is-slow')){loader.classList.add('is-slow');var w=document.getElementById('of-wait');if(w)w.textContent='Still loading\u2026'}
+        if(ready&&mark!==undefined&&t>=Math.max(t0+MIN,mark+LOGO))finish();
         else if(t-t0>MAX)finish();
       },100);
       /* returning with the Back button must never bring the screen back */
@@ -6047,7 +6064,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
     <!-- SECTION I: HOME VIEW -->
     <div id="home-view" class="page-view active-view" tabindex="-1">
         <section class="oh" aria-label="Welcome to OAK Designs">
-            <div class="oh-scene" aria-hidden="true"><div class="oh-bg on" style="background-image:url('https://i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg=1600')"></div><div class="oh-bg" data-bg="https://i.postimg.cc/Yq9LBJpv/Gemini-Generated-Image-mc9ad5mc9ad5mc9a.jpg"></div><div class="oh-bg" data-bg="https://i.postimg.cc/CLjXY6JW/Gemini-Generated-Image-sqw3ifsqw3ifsqw3.jpg"></div><div class="oh-bg" data-bg="https://i.postimg.cc/fWxQTLRx/Gemini-Generated-Image-zz9przz9przz9prz.jpg"></div><div class="oh-bg" data-bg="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=65&w=1600"></div><div class="oh-bg" data-bg="https://i.postimg.cc/vHq2Fv7H/office.jpg=1600"></div></div>
+            <div class="oh-scene" aria-hidden="true"><div class="oh-bg on" style="background-image:url('https://wsrv.nl/?url=i.postimg.cc/44tX3mL1/cy-Nez118Yy82gwxgf24PQSLoo1vw-VZCcd6T-dg-SEJUXTq4ct-U-a-DWZ4o-HO-A-Wpl4tyda-Q0On8Qega6Qy2yu-DVnxp-GX.jpg%3D1600&w=1600&we&q=80&output=webp')"></div><div class="oh-bg" data-bg="https://wsrv.nl/?url=i.postimg.cc/Yq9LBJpv/Gemini-Generated-Image-mc9ad5mc9ad5mc9a.jpg&w=1600&we&q=80&output=webp"></div><div class="oh-bg" data-bg="https://wsrv.nl/?url=i.postimg.cc/CLjXY6JW/Gemini-Generated-Image-sqw3ifsqw3ifsqw3.jpg&w=1600&we&q=80&output=webp"></div><div class="oh-bg" data-bg="https://wsrv.nl/?url=i.postimg.cc/fWxQTLRx/Gemini-Generated-Image-zz9przz9przz9prz.jpg&w=1600&we&q=80&output=webp"></div><div class="oh-bg" data-bg="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&q=65&w=1600"></div><div class="oh-bg" data-bg="https://wsrv.nl/?url=i.postimg.cc/vHq2Fv7H/office.jpg%3D1600&w=1600&we&q=80&output=webp"></div></div>
             <div class="oh-hello">
                 <span class="oh-small">Local time</span>
                 <time class="oh-time"></time>
@@ -6268,7 +6285,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
         <div class="eh-caps"><div class="eh-cap is-active" data-i="0"><div class="eh-c eh-c1"><em>01</em><span>Signature Armchair</span><b>Sculpted for Stillness</b></div><p class="eh-c eh-c2">Forest-green bouclé wrapped around a hand-finished walnut frame: a quiet statement for any corner.</p><p class="eh-c eh-c3">Walnut frame · Bouclé upholstery</p></div><div class="eh-cap" data-i="1"><div class="eh-c eh-c1"><em>02</em><span>Statement Sofa</span><b>Warmth, Wrapped in Bouclé</b></div><p class="eh-c eh-c2">Deep, sink-in comfort in rust bouclé that turns any lounge into the room everyone gathers in.</p><p class="eh-c eh-c3">Rust bouclé · Made to order</p></div><div class="eh-cap" data-i="2"><div class="eh-c eh-c1"><em>03</em><span>Quiet Luxury</span><b>Where Oak Meets Premium Craft</b></div><p class="eh-c eh-c2">Warm natural texture meets refined detail, designed to feel at home for generations.</p><p class="eh-c eh-c3">Bespoke sizes · Premium upholstery</p></div><div class="eh-cap" data-i="3"><div class="eh-c eh-c1"><em>04</em><span>Premium Selection</span><b>Made to Stand Apart</b></div><p class="eh-c eh-c2">A signature piece from our premium selection, chosen to bring quiet distinction to the room it lives in.</p><p class="eh-c eh-c3">Premium · Oak Designers</p></div><div class="eh-cap" data-i="4"><div class="eh-c eh-c1"><em>05</em><span>Collector’s Choice</span><b>Refined in Every Detail</b></div><p class="eh-c eh-c2">Considered lines and a confident presence, for homes that prefer elegance without noise.</p><p class="eh-c eh-c3">Premium · Oak Designers</p></div><div class="eh-cap" data-i="5"><div class="eh-c eh-c1"><em>06</em><span>Signature Edition</span><b>Presence in Every Line</b></div><p class="eh-c eh-c2">A statement piece from the Oak studio, made to anchor a room with quiet confidence.</p><p class="eh-c eh-c3">Made to order · Oak Designers</p></div><div class="eh-cap" data-i="6"><div class="eh-c eh-c1"><em>07</em><span>Studio Selection</span><b>Comfort, Considered</b></div><p class="eh-c eh-c2">Thoughtful proportions and a refined finish, chosen for homes that value ease as much as elegance.</p><p class="eh-c eh-c3">Made to order · Oak Designers</p></div><div class="eh-cap" data-i="7"><div class="eh-c eh-c1"><em>08</em><span>New Arrival</span><b>Designed to Be Lived With</b></div><p class="eh-c eh-c2">A fresh addition to the showcase, ready to be tailored to your space.</p><p class="eh-c eh-c3">Made to order · Oak Designers</p></div></div>
         <div class="eh-panel" aria-hidden="true"></div>
         <div class="eh-word" aria-hidden="true">Premium</div>
-        <div class="eh-stage"><figure class="eh-fig is-active" data-i="0"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/mkY6B9TS/Forest-Green-Boucle-Walnut-Armchair.png" alt="Sculpted for Stillness" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="1"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/rs1YM4qf/Rust-Boucle-Sofa-Cutout.png" alt="Warmth, Wrapped in Bouclé" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="2"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/RZDJCbpr/remove-photos-removed-background-(34).png" alt="Where Oak Meets Premium Craft" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="3"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/XNGzG10K/remove-photos-removed-background-(34).png" alt="Made to Stand Apart" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="4"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/HWchcvCQ/remove-photos-background-removed-(35).png" alt="Refined in Every Detail" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="5" data-cut="1"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/dts3rQq8/Gemini-Generated-Image-fc9ae7147916795f.png" alt="Presence in Every Line" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="6" data-cut="1"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/qMJqyBks/Gemini-Generated-Image-bd1a7e801cfaf7f7.png" alt="Comfort, Considered" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="7" data-cut="1"><div class="eh-shadow"></div><img loading="lazy" src="https://i.postimg.cc/Yqr0Y2pY/Gemini-Generated-Image-6b0c1625573aed5e.png" alt="Designed to Be Lived With" decoding="async" draggable="false"></figure></div>
+        <div class="eh-stage"><figure class="eh-fig is-active" data-i="0"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/mkY6B9TS/Forest-Green-Boucle-Walnut-Armchair.png&w=1200&we&q=80&output=webp" alt="Sculpted for Stillness" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="1"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/rs1YM4qf/Rust-Boucle-Sofa-Cutout.png&w=1200&we&q=80&output=webp" alt="Warmth, Wrapped in Bouclé" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="2"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/RZDJCbpr/remove-photos-removed-background-%2834%29.png&w=1200&we&q=80&output=webp" alt="Where Oak Meets Premium Craft" decoding="async"  draggable="false"></figure><figure class="eh-fig" data-i="3"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/XNGzG10K/remove-photos-removed-background-%2834%29.png&w=1200&we&q=80&output=webp" alt="Made to Stand Apart" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="4"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/HWchcvCQ/remove-photos-background-removed-%2835%29.png&w=1200&we&q=80&output=webp" alt="Refined in Every Detail" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="5" data-cut="1"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/dts3rQq8/Gemini-Generated-Image-fc9ae7147916795f.png&w=1200&we&q=80&output=webp" alt="Presence in Every Line" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="6" data-cut="1"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/qMJqyBks/Gemini-Generated-Image-bd1a7e801cfaf7f7.png&w=1200&we&q=80&output=webp" alt="Comfort, Considered" decoding="async" draggable="false"></figure><figure class="eh-fig" data-i="7" data-cut="1"><div class="eh-shadow"></div><img crossorigin="anonymous" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/Yqr0Y2pY/Gemini-Generated-Image-6b0c1625573aed5e.png&w=1200&we&q=80&output=webp" alt="Designed to Be Lived With" decoding="async" draggable="false"></figure></div>
         <div class="eh-ui">
             <button class="eh-arrow" type="button" aria-label="Previous" data-d="-1">&#8592;</button>
             <div class="eh-bars" role="tablist"><button type="button" class="eh-bar is-active" aria-label="Slide 1" data-i="0"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 2" data-i="1"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 3" data-i="2"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 4" data-i="3"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 5" data-i="4"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 6" data-i="5"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 7" data-i="6"><i></i></button><button type="button" class="eh-bar" aria-label="Slide 8" data-i="7"><i></i></button></div>
@@ -6329,7 +6346,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
                 </div>
                 <button type="button" class="xa-count" aria-label="Next section"><b>01</b><small>/ 03</small><span>The Welcome</span><em>&gt;</em></button>
             </div>
-            <figure class="xa-photo"><img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Founder and Executive Director of Oak Furniture and Interiors"><figcaption>Founder &amp; Executive Director</figcaption></figure>
+            <figure class="xa-photo"><img decoding="async" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg&w=1200&we&q=80&output=webp" alt="Founder and Executive Director of Oak Furniture and Interiors"><figcaption>Founder &amp; Executive Director</figcaption></figure>
             <div class="xa-right">
                 <div class="xa-abs">
                     <h3>Abstract</h3>
@@ -6340,7 +6357,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
                     </div>
                 </div>
                 <div class="xa-list" role="group" aria-label="About sections">
-                    <button type="button" class="on" aria-pressed="true"><img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt=""><span><b>Welcome</b><small>Message from the CEO</small></span></button>
+                    <button type="button" class="on" aria-pressed="true"><img decoding="async" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg&w=1200&we&q=80&output=webp" alt=""><span><b>Welcome</b><small>Message from the CEO</small></span></button>
                     <button type="button" aria-pressed="false"><img decoding="async" loading="lazy" data-cat="living" alt=""><span><b>Craft</b><small>Handmade in our workshop</small></span></button>
                     <button type="button" aria-pressed="false"><img decoding="async" loading="lazy" data-cat="bedroom" alt=""><span><b>Journey</b><small>2016 to 2026</small></span></button>
                 </div>
@@ -6395,7 +6412,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
                     <p>Behind the scenes in our workshop, fresh installations and daily design inspiration.</p>
                 </div>
                 <div class="insta-profile-card reveal">
-                    <div class="insta-ring"><img decoding="async" loading="lazy" class="insta-avatar" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="Oak Furniture and Interiors on Instagram"></div>
+                    <div class="insta-ring"><img decoding="async" loading="lazy" class="insta-avatar" src="https://wsrv.nl/?url=i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg&w=1200&we&q=80&output=webp" alt="Oak Furniture and Interiors on Instagram"></div>
                     <div class="insta-bio">
                         <h3>@oakfurnitureandinteriors</h3>
                         <p>Hand-finished furniture &amp; interiors &middot; Daily design inspiration</p>
@@ -6770,7 +6787,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
         </header>
         <div class="oc-chat" id="oc-chat">
           <div class="oc-b oc-in oc-photo oc-tail">
-            <img src="https://i.postimg.cc/3wXXNCjX/Modern-Grey-Lounge-at-Night.png" alt="A lounge furnished by Oak Furniture and Interiors" loading="lazy" decoding="async">
+            <img src="https://wsrv.nl/?url=i.postimg.cc/3wXXNCjX/Modern-Grey-Lounge-at-Night.png&w=1200&we&q=80&output=webp" alt="A lounge furnished by Oak Furniture and Interiors" loading="lazy" decoding="async">
             <span>Welcome to Oak Furniture &amp; Interiors &#128075;</span><time></time>
           </div>
           <div class="oc-b oc-in"><span>How can we help?</span><time></time></div>
@@ -6886,44 +6903,44 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
          */
         const PRODUCTS_DB = [
             /* LIVING ROOM — seating and statement pieces for a welcoming lounge */
-            { id: "p18", name: "Modern Grey Lounge", category: "living", theme: "Soft Contemporary Living", desc: "A composed living-room setting built around soft grey seating, layered cushions and warm ambient light. The balanced palette creates a comfortable place to unwind, host guests and enjoy everyday conversation.", image: "https://i.postimg.cc/3wXXNCjX/Modern-Grey-Lounge-at-Night.png", imageAlt: "Modern grey living-room lounge with comfortable seating, layered cushions and warm lighting" },
-            { id: "p9", name: "Gold-Tiered Coffee Table", category: "living", theme: "Lounge Centrepiece", desc: "A tiered coffee table with a warm gold finish and sculptural silhouette. Designed as the centrepiece of a lounge arrangement, it gives the seating area a practical surface while adding a refined metallic accent.", image: "https://i.postimg.cc/CKGG5HCz/Elegant-Gold-Tiered-Coffee-Table-Lounge.png", imageAlt: "Gold-toned tiered coffee table styled within an elegant living-room lounge" },
+            { id: "p18", name: "Modern Grey Lounge", category: "living", theme: "Soft Contemporary Living", desc: "A composed living-room setting built around soft grey seating, layered cushions and warm ambient light. The balanced palette creates a comfortable place to unwind, host guests and enjoy everyday conversation.", image: "https://wsrv.nl/?url=i.postimg.cc/3wXXNCjX/Modern-Grey-Lounge-at-Night.png&w=900&we&q=80&output=webp", imageAlt: "Modern grey living-room lounge with comfortable seating, layered cushions and warm lighting" },
+            { id: "p9", name: "Gold-Tiered Coffee Table", category: "living", theme: "Lounge Centrepiece", desc: "A tiered coffee table with a warm gold finish and sculptural silhouette. Designed as the centrepiece of a lounge arrangement, it gives the seating area a practical surface while adding a refined metallic accent.", image: "https://wsrv.nl/?url=i.postimg.cc/CKGG5HCz/Elegant-Gold-Tiered-Coffee-Table-Lounge.png&w=900&we&q=80&output=webp", imageAlt: "Gold-toned tiered coffee table styled within an elegant living-room lounge" },
             { id: "p6", name: "Upholstered Bouclé Accent Chair", category: "living", theme: "Textured Lounge Seating", desc: "A softly upholstered bouclé accent chair that adds tactile texture and an inviting extra seat to the living room. Its compact, sculptural profile works beside a sofa, reading corner or occasional table.", image: "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&q=65&w=600", imageAlt: "Contemporary upholstered bouclé accent chair for a living room" },
 
             /* DINING & KITCHEN — cabinetry, preparation and serving surfaces */
-            { id: "p11", name: "Bespoke Dining Storage Cabinet", category: "dining", theme: "Dining Room Organisation", desc: "A tailored cabinet for keeping dinnerware, serving pieces and dining essentials organised. Its made-to-measure character helps the dining area feel composed while adding useful concealed storage.", image: "https://i.postimg.cc/Z5yFthCV/cabinet.jpg", imageAlt: "Tailored storage cabinet suited to a dining room and its tableware" },
-            { id: "p12", name: "Hand-Finished Kitchen Cabinet", category: "dining", theme: "Kitchen Storage", desc: "A contemporary storage cabinet designed around the practical needs of a kitchen. Use it to organise everyday essentials and keep the room visually calm, with a considered finish that complements surrounding cabinetry.", image: "https://i.postimg.cc/zGRSZ1Vp/cabinet_1.jpg", imageAlt: "Hand-finished kitchen storage cabinet with a clean contemporary profile" },
-            { id: "p19", name: "Bespoke Dining & Kitchen Feature", category: "dining", theme: "Coordinated Dining Interior", desc: "A custom interior feature for a dining and kitchen setting, bringing a considered focal point into the space. Its role is to complement nearby cabinetry, work surfaces and dining furniture so the room reads as one coordinated interior.", image: "https://i.postimg.cc/X7jSFNBZ/photo-2026-11-08-21-30-28.jpg", imageAlt: "Bespoke interior feature styled for a coordinated dining and kitchen space" },
-            { id: "p20", name: "Contemporary Kitchen Feature", category: "dining", theme: "Modern Kitchen Detail", desc: "A made-to-measure kitchen feature with a clean, contemporary character. It is presented as part of the kitchen environment, complementing the surrounding finishes and helping the cooking and dining areas feel connected.", image: "https://i.postimg.cc/gkzFRcLx/photo-2026-11-08-21-30-53.jpg", imageAlt: "Contemporary made-to-measure feature within a kitchen and dining interior" },
-            { id: "p10", name: "Kitchen Preparation Workspace", category: "dining", theme: "Everyday Kitchen Function", desc: "A practical kitchen workspace combining useful cabinetry with an open preparation area. It is arranged for the everyday rhythm of cooking, setting out ingredients and gathering around the kitchen.", image: "https://i.postimg.cc/LsKkm01w/Kitechen_workspace.jpg", imageAlt: "Kitchen workspace with cabinetry and a practical preparation area" },
-            { id: "p13", name: "Kitchen Prep & Storage Worktop", category: "dining", theme: "Kitchen Work Surface", desc: "A streamlined work surface with storage close at hand, giving the kitchen a useful zone for preparation and daily tasks. Its simple profile supports an organised room without competing with the dining area.", image: "https://i.postimg.cc/SKFLmtMr/another_workspace.jpg", imageAlt: "Kitchen worktop and storage area arranged for food preparation and everyday use" },
-            { id: "p16", name: "Dining & Serving Worktop", category: "dining", theme: "Serving and Preparation", desc: "A clean-lined worktop for the transition between kitchen preparation and dining service. The surface provides a practical place to arrange meals, serve guests and keep frequently used essentials close by.", image: "https://i.postimg.cc/qvCXVdzm/workspace.jpg", imageAlt: "Kitchen and dining worktop arranged for preparation and serving" },
+            { id: "p11", name: "Bespoke Dining Storage Cabinet", category: "dining", theme: "Dining Room Organisation", desc: "A tailored cabinet for keeping dinnerware, serving pieces and dining essentials organised. Its made-to-measure character helps the dining area feel composed while adding useful concealed storage.", image: "https://wsrv.nl/?url=i.postimg.cc/Z5yFthCV/cabinet.jpg&w=900&we&q=80&output=webp", imageAlt: "Tailored storage cabinet suited to a dining room and its tableware" },
+            { id: "p12", name: "Hand-Finished Kitchen Cabinet", category: "dining", theme: "Kitchen Storage", desc: "A contemporary storage cabinet designed around the practical needs of a kitchen. Use it to organise everyday essentials and keep the room visually calm, with a considered finish that complements surrounding cabinetry.", image: "https://wsrv.nl/?url=i.postimg.cc/zGRSZ1Vp/cabinet_1.jpg&w=900&we&q=80&output=webp", imageAlt: "Hand-finished kitchen storage cabinet with a clean contemporary profile" },
+            { id: "p19", name: "Bespoke Dining & Kitchen Feature", category: "dining", theme: "Coordinated Dining Interior", desc: "A custom interior feature for a dining and kitchen setting, bringing a considered focal point into the space. Its role is to complement nearby cabinetry, work surfaces and dining furniture so the room reads as one coordinated interior.", image: "https://wsrv.nl/?url=i.postimg.cc/X7jSFNBZ/photo-2026-11-08-21-30-28.jpg&w=900&we&q=80&output=webp", imageAlt: "Bespoke interior feature styled for a coordinated dining and kitchen space" },
+            { id: "p20", name: "Contemporary Kitchen Feature", category: "dining", theme: "Modern Kitchen Detail", desc: "A made-to-measure kitchen feature with a clean, contemporary character. It is presented as part of the kitchen environment, complementing the surrounding finishes and helping the cooking and dining areas feel connected.", image: "https://wsrv.nl/?url=i.postimg.cc/gkzFRcLx/photo-2026-11-08-21-30-53.jpg&w=900&we&q=80&output=webp", imageAlt: "Contemporary made-to-measure feature within a kitchen and dining interior" },
+            { id: "p10", name: "Kitchen Preparation Workspace", category: "dining", theme: "Everyday Kitchen Function", desc: "A practical kitchen workspace combining useful cabinetry with an open preparation area. It is arranged for the everyday rhythm of cooking, setting out ingredients and gathering around the kitchen.", image: "https://wsrv.nl/?url=i.postimg.cc/LsKkm01w/Kitechen_workspace.jpg&w=900&we&q=80&output=webp", imageAlt: "Kitchen workspace with cabinetry and a practical preparation area" },
+            { id: "p13", name: "Kitchen Prep & Storage Worktop", category: "dining", theme: "Kitchen Work Surface", desc: "A streamlined work surface with storage close at hand, giving the kitchen a useful zone for preparation and daily tasks. Its simple profile supports an organised room without competing with the dining area.", image: "https://wsrv.nl/?url=i.postimg.cc/SKFLmtMr/another_workspace.jpg&w=900&we&q=80&output=webp", imageAlt: "Kitchen worktop and storage area arranged for food preparation and everyday use" },
+            { id: "p16", name: "Dining & Serving Worktop", category: "dining", theme: "Serving and Preparation", desc: "A clean-lined worktop for the transition between kitchen preparation and dining service. The surface provides a practical place to arrange meals, serve guests and keep frequently used essentials close by.", image: "https://wsrv.nl/?url=i.postimg.cc/qvCXVdzm/workspace.jpg&w=900&we&q=80&output=webp", imageAlt: "Kitchen and dining worktop arranged for preparation and serving" },
 
             /* BEDROOM — restful storage, dressing and bedroom focal points */
-            { id: "p4", name: "Contemporary Bedroom Feature", category: "bedroom", theme: "Calm Bedroom Styling", desc: "A bedroom focal-point design shaped by refined joinery, balanced proportions and a warm contemporary palette. It helps establish a composed backdrop for the bed and the rest of the bedroom furnishings.", image: "https://i.postimg.cc/65trWQpP/photo-2026-11-08-16-18-04.jpg", imageAlt: "Warm contemporary bedroom interior feature with refined joinery and balanced proportions" },
-            { id: "p14", name: "Bespoke Bedroom Wardrobe", category: "bedroom", theme: "Tailored Wardrobe Storage", desc: "A made-to-measure wardrobe with planned hanging and shelving sections to keep clothing and personal items organised. Its hand-finished surfaces bring a tailored look to the bedroom while making everyday storage easier.", image: "https://i.postimg.cc/W4Lmsfkw/wardrobe.jpg", imageAlt: "Bespoke bedroom wardrobe with tailored storage and hanging sections" },
-            { id: "p15", name: "Signature Panelled Wardrobe", category: "bedroom", theme: "Refined Bedroom Storage", desc: "A wardrobe defined by smooth panelling and practical internal storage. The clean, timeless appearance gives the bedroom a coordinated finish while helping keep clothing and accessories neatly arranged.", image: "https://i.postimg.cc/zfZwqPgx/wardrobe_1.jpg", imageAlt: "Signature panelled wardrobe designed for organised bedroom storage" },
-            { id: "p2", name: "Dark-Wood Wardrobe System", category: "bedroom", theme: "Contemporary Dressing Storage", desc: "A custom wardrobe system pairing a rich dark-wood finish with open hanging sections, built-in drawers and tinted-glass detailing. The layout makes clothing, accessories and daily essentials easier to organise in one dedicated bedroom storage area.", image: "https://i.postimg.cc/cH7k3hhD/photo-2026-10-18-16-42-17.jpg=600", imageAlt: "Dark-wood bedroom wardrobe with open hanging sections, drawers and tinted-glass accents" },
-            { id: "p3", name: "Walk-In Dressing Suite", category: "bedroom", theme: "Organised Dressing Space", desc: "A walk-in dressing area with warm-wood cabinetry, open shelving and integrated drawers. The arrangement creates an orderly place for clothing and accessories while giving the bedroom suite a polished, considered finish.", image: "https://i.postimg.cc/G2PgDKKg/photo-2026-10-18-16-42-20.jpg=600", imageAlt: "Walk-in dressing space with warm-wood cabinetry, open shelves and integrated drawers" },
-            { id: "p17", name: "Bedroom Display & Storage Cabinet", category: "bedroom", theme: "Bedroom Organisation", desc: "A warm timber display and storage piece for keeping selected personal items within reach and on show. Its practical storage helps reduce clutter while its restrained lines sit comfortably with bedroom furniture.", image: "https://i.postimg.cc/xdDG9Fzw/cabinet_2.jpg", imageAlt: "Warm timber display and storage cabinet for a bedroom interior" },
+            { id: "p4", name: "Contemporary Bedroom Feature", category: "bedroom", theme: "Calm Bedroom Styling", desc: "A bedroom focal-point design shaped by refined joinery, balanced proportions and a warm contemporary palette. It helps establish a composed backdrop for the bed and the rest of the bedroom furnishings.", image: "https://wsrv.nl/?url=i.postimg.cc/65trWQpP/photo-2026-11-08-16-18-04.jpg&w=900&we&q=80&output=webp", imageAlt: "Warm contemporary bedroom interior feature with refined joinery and balanced proportions" },
+            { id: "p14", name: "Bespoke Bedroom Wardrobe", category: "bedroom", theme: "Tailored Wardrobe Storage", desc: "A made-to-measure wardrobe with planned hanging and shelving sections to keep clothing and personal items organised. Its hand-finished surfaces bring a tailored look to the bedroom while making everyday storage easier.", image: "https://wsrv.nl/?url=i.postimg.cc/W4Lmsfkw/wardrobe.jpg&w=900&we&q=80&output=webp", imageAlt: "Bespoke bedroom wardrobe with tailored storage and hanging sections" },
+            { id: "p15", name: "Signature Panelled Wardrobe", category: "bedroom", theme: "Refined Bedroom Storage", desc: "A wardrobe defined by smooth panelling and practical internal storage. The clean, timeless appearance gives the bedroom a coordinated finish while helping keep clothing and accessories neatly arranged.", image: "https://wsrv.nl/?url=i.postimg.cc/zfZwqPgx/wardrobe_1.jpg&w=900&we&q=80&output=webp", imageAlt: "Signature panelled wardrobe designed for organised bedroom storage" },
+            { id: "p2", name: "Dark-Wood Wardrobe System", category: "bedroom", theme: "Contemporary Dressing Storage", desc: "A custom wardrobe system pairing a rich dark-wood finish with open hanging sections, built-in drawers and tinted-glass detailing. The layout makes clothing, accessories and daily essentials easier to organise in one dedicated bedroom storage area.", image: "https://wsrv.nl/?url=i.postimg.cc/cH7k3hhD/photo-2026-10-18-16-42-17.jpg%3D600&w=900&we&q=80&output=webp", imageAlt: "Dark-wood bedroom wardrobe with open hanging sections, drawers and tinted-glass accents" },
+            { id: "p3", name: "Walk-In Dressing Suite", category: "bedroom", theme: "Organised Dressing Space", desc: "A walk-in dressing area with warm-wood cabinetry, open shelving and integrated drawers. The arrangement creates an orderly place for clothing and accessories while giving the bedroom suite a polished, considered finish.", image: "https://wsrv.nl/?url=i.postimg.cc/G2PgDKKg/photo-2026-10-18-16-42-20.jpg%3D600&w=900&we&q=80&output=webp", imageAlt: "Walk-in dressing space with warm-wood cabinetry, open shelves and integrated drawers" },
+            { id: "p17", name: "Bedroom Display & Storage Cabinet", category: "bedroom", theme: "Bedroom Organisation", desc: "A warm timber display and storage piece for keeping selected personal items within reach and on show. Its practical storage helps reduce clutter while its restrained lines sit comfortably with bedroom furniture.", image: "https://wsrv.nl/?url=i.postimg.cc/xdDG9Fzw/cabinet_2.jpg&w=900&we&q=80&output=webp", imageAlt: "Warm timber display and storage cabinet for a bedroom interior" },
 
             /* TV SETS — media walls and entertainment focal points */
-            { id: "p1", name: "Modern TV Feature Wall", category: "tv", theme: "Contemporary Media Wall", desc: "A TV feature wall combining dark panels, warm timber detailing and vertical accent lighting above a streamlined media console. The design frames the television and creates a defined entertainment focal point for the living space.", image: "https://i.postimg.cc/L4ZCYhR4/IMG-20261108-WA0030.jpg", imageAlt: "Modern television feature wall with dark panels, warm timber grids and a media console" },
-            { id: "p21", name: "Warm Timber Media Wall", category: "tv", theme: "Warm Minimal Media Setting", desc: "A media wall built around warm timber panelling, a floating TV console and concealed ambient lighting. The coordinated elements give the entertainment area a clean architectural finish without overwhelming the room.", image: "https://i.postimg.cc/c6ykRsHG/Warm-Modern-TV-Feature-Wall.png", imageAlt: "Warm timber television media wall with floating console and concealed lighting" },
+            { id: "p1", name: "Modern TV Feature Wall", category: "tv", theme: "Contemporary Media Wall", desc: "A TV feature wall combining dark panels, warm timber detailing and vertical accent lighting above a streamlined media console. The design frames the television and creates a defined entertainment focal point for the living space.", image: "https://wsrv.nl/?url=i.postimg.cc/L4ZCYhR4/IMG-20261108-WA0030.jpg&w=900&we&q=80&output=webp", imageAlt: "Modern television feature wall with dark panels, warm timber grids and a media console" },
+            { id: "p21", name: "Warm Timber Media Wall", category: "tv", theme: "Warm Minimal Media Setting", desc: "A media wall built around warm timber panelling, a floating TV console and concealed ambient lighting. The coordinated elements give the entertainment area a clean architectural finish without overwhelming the room.", image: "https://wsrv.nl/?url=i.postimg.cc/c6ykRsHG/Warm-Modern-TV-Feature-Wall.png&w=900&we&q=80&output=webp", imageAlt: "Warm timber television media wall with floating console and concealed lighting" },
 
             /* OFFICE & STUDY — focused work and learning environments */
-            { id: "p5", name: "Warm-Toned Home Office", category: "office", theme: "Focused Home Workspace", desc: "A warm, carefully organised home office with a substantial desk, comfortable chair and illuminated storage. The arrangement creates a focused setting for working, reading and study while keeping the room calm and inviting.", image: "https://i.postimg.cc/C57Mmstv/Luxurious-Warm-Toned-Home-Office.png", imageAlt: "Warm-toned home office with timber desk, cushioned chair and illuminated storage" },
+            { id: "p5", name: "Warm-Toned Home Office", category: "office", theme: "Focused Home Workspace", desc: "A warm, carefully organised home office with a substantial desk, comfortable chair and illuminated storage. The arrangement creates a focused setting for working, reading and study while keeping the room calm and inviting.", image: "https://wsrv.nl/?url=i.postimg.cc/C57Mmstv/Luxurious-Warm-Toned-Home-Office.png&w=900&we&q=80&output=webp", imageAlt: "Warm-toned home office with timber desk, cushioned chair and illuminated storage" },
 
             /* OUTDOOR — weather-facing lounge and terrace settings */
-            { id: "p8", name: "Modern Outdoor Patio Lounge", category: "outdoor", theme: "Relaxed Terrace Living", desc: "A contemporary outdoor lounge with woven timber seating, neutral cushions, a low coffee table and layered greenery. The arrangement turns a patio or terrace into a comfortable place to relax and entertain outdoors.", image: "https://i.postimg.cc/L4cmCLY7/Modern-Woven-Patio-Lounge.png", imageAlt: "Outdoor patio lounge with woven timber seating, neutral cushions, coffee table and greenery" },
-            { id: "p22", name: "Signature Bedroom Retreat", category: "bedroom", theme: "Restful Bedroom Living", desc: "A bedroom piece chosen to make the end of the day feel unhurried. Considered proportions and a refined finish give the room a calm, composed centre, ready to be tailored to your space.", image: "https://i.postimg.cc/bwTmqYVZ/photo-2026-12-23-22-06-28.jpg", imageAlt: "Signature Bedroom Retreat by Oak Furniture and Interiors" },
-            { id: "p27", name: "Serene Bedroom Composition", category: "bedroom", theme: "Restful Bedroom Living", desc: "A bedroom piece that brings calm and order to the place you rest. Its composed character sits comfortably with soft textiles and warm light, and it can be tailored to suit your room.", image: "https://i.postimg.cc/tRt7snHV/IMG-20261106-WA0001.jpg", imageAlt: "Serene Bedroom Composition by Oak Furniture and Interiors" },
-            { id: "p28", name: "Maximo Two-Door Multifunction Cabinet", category: "bedroom", theme: "Flexible Storage", desc: "A two-door multipurpose cabinet in graphite and teak tones. The contrast of deep grey and warm wood gives everyday storage a smart, contemporary look in the bedroom.", image: "https://i.postimg.cc/1Rc48VZ9/Mueble-Multifuncion-Maximo-2-Puertas-(Grafito-Teca)-98-000-01bpi.jpg", imageAlt: "Maximo Two-Door Multifunction Cabinet by Oak Furniture and Interiors" },
-            { id: "p23", name: "Statement Media Setting", category: "tv", theme: "Living Room Focal Point", desc: "A television setting designed to give the living room a clear focal point. It frames the screen with intention, so family evenings, films and match days have a place that looks as good as it works.", image: "https://i.postimg.cc/QdbfjNYd/photo-2026-12-23-22-06-36.jpg", imageAlt: "Statement Media Setting by Oak Furniture and Interiors" },
-            { id: "p24", name: "Contemporary Entertainment Wall", category: "tv", theme: "Modern Media Styling", desc: "A contemporary take on the entertainment wall that brings order to the screen and everything around it. Clean styling keeps the room feeling open, polished and easy to live in.", image: "https://i.postimg.cc/76r0sVRs/photo-2026-12-23-07-52-31.jpg", imageAlt: "Contemporary Entertainment Wall by Oak Furniture and Interiors" },
-            { id: "p25", name: "Bespoke Television Feature", category: "tv", theme: "Tailored Media Design", desc: "A TV feature that can be planned around your wall, your screen and the way you gather. It turns the viewing area into a finished part of the interior rather than an afterthought.", image: "https://i.postimg.cc/LX1xD2HG/photo-2026-12-25-00-27-55.jpg", imageAlt: "Bespoke Television Feature by Oak Furniture and Interiors" },
-            { id: "p29", name: "Modern Living TV Unit", category: "tv", theme: "Media Wall Styling", desc: "A television unit that gives the screen a proper home and keeps the living area looking neat. Clean, modern styling lets it blend easily with the rest of your interior.", image: "https://i.postimg.cc/qBXgN6dV/download-(28).jpg", imageAlt: "Modern Living TV Unit by Oak Furniture and Interiors" },
-            { id: "p26", name: "Executive Study Setting", category: "office", theme: "Focused Workspace", desc: "A workspace arranged for concentration and comfort. Its composed, professional character suits a home study or an office, giving daily work a setting that feels organised and quietly confident.", image: "https://i.postimg.cc/MpD9zZ3H/photo-2026-12-23-22-06-31.jpg", imageAlt: "Executive Study Setting by Oak Furniture and Interiors" }
+            { id: "p8", name: "Modern Outdoor Patio Lounge", category: "outdoor", theme: "Relaxed Terrace Living", desc: "A contemporary outdoor lounge with woven timber seating, neutral cushions, a low coffee table and layered greenery. The arrangement turns a patio or terrace into a comfortable place to relax and entertain outdoors.", image: "https://wsrv.nl/?url=i.postimg.cc/L4cmCLY7/Modern-Woven-Patio-Lounge.png&w=900&we&q=80&output=webp", imageAlt: "Outdoor patio lounge with woven timber seating, neutral cushions, coffee table and greenery" },
+            { id: "p22", name: "Signature Bedroom Retreat", category: "bedroom", theme: "Restful Bedroom Living", desc: "A bedroom piece chosen to make the end of the day feel unhurried. Considered proportions and a refined finish give the room a calm, composed centre, ready to be tailored to your space.", image: "https://wsrv.nl/?url=i.postimg.cc/bwTmqYVZ/photo-2026-12-23-22-06-28.jpg&w=900&we&q=80&output=webp", imageAlt: "Signature Bedroom Retreat by Oak Furniture and Interiors" },
+            { id: "p27", name: "Serene Bedroom Composition", category: "bedroom", theme: "Restful Bedroom Living", desc: "A bedroom piece that brings calm and order to the place you rest. Its composed character sits comfortably with soft textiles and warm light, and it can be tailored to suit your room.", image: "https://wsrv.nl/?url=i.postimg.cc/tRt7snHV/IMG-20261106-WA0001.jpg&w=900&we&q=80&output=webp", imageAlt: "Serene Bedroom Composition by Oak Furniture and Interiors" },
+            { id: "p28", name: "Maximo Two-Door Multifunction Cabinet", category: "bedroom", theme: "Flexible Storage", desc: "A two-door multipurpose cabinet in graphite and teak tones. The contrast of deep grey and warm wood gives everyday storage a smart, contemporary look in the bedroom.", image: "https://wsrv.nl/?url=i.postimg.cc/1Rc48VZ9/Mueble-Multifuncion-Maximo-2-Puertas-%28Grafito-Teca%29-98-000-01bpi.jpg&w=900&we&q=80&output=webp", imageAlt: "Maximo Two-Door Multifunction Cabinet by Oak Furniture and Interiors" },
+            { id: "p23", name: "Statement Media Setting", category: "tv", theme: "Living Room Focal Point", desc: "A television setting designed to give the living room a clear focal point. It frames the screen with intention, so family evenings, films and match days have a place that looks as good as it works.", image: "https://wsrv.nl/?url=i.postimg.cc/QdbfjNYd/photo-2026-12-23-22-06-36.jpg&w=900&we&q=80&output=webp", imageAlt: "Statement Media Setting by Oak Furniture and Interiors" },
+            { id: "p24", name: "Contemporary Entertainment Wall", category: "tv", theme: "Modern Media Styling", desc: "A contemporary take on the entertainment wall that brings order to the screen and everything around it. Clean styling keeps the room feeling open, polished and easy to live in.", image: "https://wsrv.nl/?url=i.postimg.cc/76r0sVRs/photo-2026-12-23-07-52-31.jpg&w=900&we&q=80&output=webp", imageAlt: "Contemporary Entertainment Wall by Oak Furniture and Interiors" },
+            { id: "p25", name: "Bespoke Television Feature", category: "tv", theme: "Tailored Media Design", desc: "A TV feature that can be planned around your wall, your screen and the way you gather. It turns the viewing area into a finished part of the interior rather than an afterthought.", image: "https://wsrv.nl/?url=i.postimg.cc/LX1xD2HG/photo-2026-12-25-00-27-55.jpg&w=900&we&q=80&output=webp", imageAlt: "Bespoke Television Feature by Oak Furniture and Interiors" },
+            { id: "p29", name: "Modern Living TV Unit", category: "tv", theme: "Media Wall Styling", desc: "A television unit that gives the screen a proper home and keeps the living area looking neat. Clean, modern styling lets it blend easily with the rest of your interior.", image: "https://wsrv.nl/?url=i.postimg.cc/qBXgN6dV/download-%2828%29.jpg&w=900&we&q=80&output=webp", imageAlt: "Modern Living TV Unit by Oak Furniture and Interiors" },
+            { id: "p26", name: "Executive Study Setting", category: "office", theme: "Focused Workspace", desc: "A workspace arranged for concentration and comfort. Its composed, professional character suits a home study or an office, giving daily work a setting that feels organised and quietly confident.", image: "https://wsrv.nl/?url=i.postimg.cc/MpD9zZ3H/photo-2026-12-23-22-06-31.jpg&w=900&we&q=80&output=webp", imageAlt: "Executive Study Setting by Oak Furniture and Interiors" }
         ];
 
         const PORTFOLIO_DB = [
@@ -6950,11 +6967,11 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
         /* General room photographs for the home page. Swap any "img" link below for your own picture. */
         const FEATURED_SPACES = [
             { cat: "living", label: "Living Room", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=65&w=700" },
-            { cat: "dining", label: "Dining & Kitchen", img: "https://i.postimg.cc/c1gsBXCN/Modern-Kitchen-Dining-Sanctuary.png" },
-            { cat: "bedroom", label: "Bedroom", img: "https://i.postimg.cc/G38cxqtw/Elegant-Neutral-Bedroom-Retreat.png" },
-            { cat: "tv", label: "TV Sets", img: "https://i.postimg.cc/c6ykRsHG/Warm-Modern-TV-Feature-Wall.png" },
-            { cat: "office", label: "Office & Study", img: "https://i.postimg.cc/C57Mmstv/Luxurious-Warm-Toned-Home-Office.png" },
-            { cat: "outdoor", label: "Outdoor", img: "https://i.postimg.cc/L4cmCLY7/Modern-Woven-Patio-Lounge.png" }
+            { cat: "dining", label: "Dining & Kitchen", img: "https://wsrv.nl/?url=i.postimg.cc/c1gsBXCN/Modern-Kitchen-Dining-Sanctuary.png&w=1200&we&q=80&output=webp" },
+            { cat: "bedroom", label: "Bedroom", img: "https://wsrv.nl/?url=i.postimg.cc/G38cxqtw/Elegant-Neutral-Bedroom-Retreat.png&w=1200&we&q=80&output=webp" },
+            { cat: "tv", label: "TV Sets", img: "https://wsrv.nl/?url=i.postimg.cc/c6ykRsHG/Warm-Modern-TV-Feature-Wall.png&w=1200&we&q=80&output=webp" },
+            { cat: "office", label: "Office & Study", img: "https://wsrv.nl/?url=i.postimg.cc/C57Mmstv/Luxurious-Warm-Toned-Home-Office.png&w=1200&we&q=80&output=webp" },
+            { cat: "outdoor", label: "Outdoor", img: "https://wsrv.nl/?url=i.postimg.cc/L4cmCLY7/Modern-Woven-Patio-Lounge.png&w=1200&we&q=80&output=webp" }
         ];
         function oakQuickBrowse(cat, query) {
             navigateTo("shop", null, { showToast: false });
@@ -7698,7 +7715,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
             card.innerHTML = `
                 <div class="product-image-container">
                     <span class="product-badge">${CATEGORY_LABELS[prod.category] || prod.category}</span>
-                    <img class="product-image" src="${prod.image}" alt="${prod.imageAlt || prod.name}" loading="lazy" decoding="async">
+                    <img class="product-image" src="${prod.image}" alt="${prod.imageAlt || prod.name}" loading="${/^p(18|9|6)$/.test(prod.id) ? 'eager' : 'lazy'}" decoding="async">
                     <div class="product-action-overlay">
                         <button type="button" class="action-overlay-btn" onclick="openQuickView('${prod.id}')" aria-label="View ${prod.name}"><i class="fa-solid fa-eye" aria-hidden="true"></i></button>
                         <button type="button" class="action-overlay-btn" onclick="enquireProduct('${prod.id}')" aria-label="Enquire about ${prod.name}"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
@@ -7798,13 +7815,13 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
 
             const ALL_BA_PAIRS = [
                 {
-                    before: "https://i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg",
-                    after: "https://i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg"
+                    before: "https://wsrv.nl/?url=i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg&w=1200&we&q=80&output=webp",
+                    after: "https://wsrv.nl/?url=i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg&w=1200&we&q=80&output=webp"
                 },
                 {
                     /* PAIR 3: images OR videos. To use videos, replace both links with .mp4 / .webm / .mov links. */
-                    before: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=max&q=92&w=2000",
-                    after: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=max&q=92&w=2000"
+                    before: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=max&q=80&w=1600",
+                    after: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=max&q=80&w=1600"
                 },
                 {
                     /* PAIR 4: the two original video sources are retained. They are fetched only when this pair is selected and the slider is near the viewport. */
@@ -8252,7 +8269,7 @@ html body #homepage-featured-products .oak-space-tile:focus-visible{ outline:2px
                     <div style="display:flex; flex-direction:column; justify-content:space-between; gap:20px;">
                         <div>
                             <div style="display:flex; align-items:center; gap:10px; margin-bottom:15px; padding-bottom:15px; border-bottom:1px solid var(--border-color);">
-                                <img decoding="async" loading="lazy" src="https://i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg" alt="" style="width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid var(--accent-gold);">
+                                <img decoding="async" loading="lazy" src="https://wsrv.nl/?url=i.postimg.cc/Bv18HtGR/photo-2026-07-17-09-34-48.jpg&w=1200&we&q=80&output=webp" alt="" style="width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid var(--accent-gold);">
                                 <div>
                                     <strong style="font-size:0.85rem; color:var(--primary-green);">@oakfurnitureandinteriors</strong>
                                     <span style="display:block; font-size:0.7rem; color:var(--text-muted);">Furniture Atelier</span>
@@ -12727,6 +12744,7 @@ html.oak-night-mode .eh::after{background:linear-gradient(180deg,rgba(197,160,89
   }
   function measure(f,k){
     var u=f.querySelector("img").getAttribute("src"), p=new Image(); p.crossOrigin="anonymous";
+    p.onerror=function(){var o=window.oakOriginal&&window.oakOriginal(u);if(o){var g=f.querySelector("img");g.removeAttribute("crossorigin");g.src=o;measure(f,k)}};
     p.onload=function(){ try{
       if(f.dataset.cut){ f.removeAttribute("data-cut"); var cu=cutout(p); if(cu){ f.querySelector("img").src=cu; measure(f,k); return; } }
       var w=Math.min(420,p.naturalWidth), h=Math.round(p.naturalHeight*w/p.naturalWidth), c=document.createElement("canvas"); c.width=w;c.height=h;
@@ -15393,8 +15411,8 @@ html body #eh-hero#eh-hero#eh-hero .eh-stage::before{content:none!important;disp
 </style>
 <script id="oak-ba2-js">(function(){
 var PAIRS=[
- {before:"https://i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg",after:"https://i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg",title:"Soft Light,<br>Calmer Lines",text:"A tired layout becomes a room with a clear heart. We rebalanced the furniture, warmed the lighting and finished every surface with care.",room:"Living & lounge",tags:["Layout","Lighting","Finishes"]},
- {before:"https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=max&q=92&w=2000",after:"https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=max&q=92&w=2000",title:"Built for How<br>You Cook",text:"Storage moves to where your hands already go. Clean cabinetry, honest materials and quiet detailing make a kitchen you want to linger in.",room:"Kitchen & dining",tags:["Cabinetry","Surfaces","Storage"]},
+ {before:"https://wsrv.nl/?url=i.postimg.cc/FK6wDvkt/IMG-20261106-WA0026.jpg&w=1200&we&q=80&output=webp",after:"https://wsrv.nl/?url=i.postimg.cc/N0nZpt93/IMG-20261106-WA0027.jpg&w=1200&we&q=80&output=webp",title:"Soft Light,<br>Calmer Lines",text:"A tired layout becomes a room with a clear heart. We rebalanced the furniture, warmed the lighting and finished every surface with care.",room:"Living & lounge",tags:["Layout","Lighting","Finishes"]},
+ {before:"https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=max&q=80&w=1600",after:"https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=max&q=80&w=1600",title:"Built for How<br>You Cook",text:"Storage moves to where your hands already go. Clean cabinetry, honest materials and quiet detailing make a kitchen you want to linger in.",room:"Kitchen & dining",tags:["Cabinetry","Surfaces","Storage"]},
  {before:"https://www.image2url.com/r2/default/videos/1793994526796-49e44d07-2f8e-4201-af7b-6b283c78bc3b.mp4",after:"https://www.image2url.com/r2/default/videos/1793994546834-539d382c-525d-4175-92cb-c0166fbbad8f.mp4",title:"From Blank<br>to Belonging",text:"Bespoke pieces, fabrics and lighting settle into place, one considered layer at a time.",room:"Full interior",tags:["Bespoke","Textiles","Styling"]}
 ];
 var root,info,panels,cur=0,busy,last;
@@ -15957,5 +15975,43 @@ html body:not(#_a):not(#_b) #shop-products-container#shop-products-container .pr
   });
 })();
 </script>
+<style id="oak-gallery-pair">
+/* a filter that leaves only two pictures: they share the whole row */
+@media (min-width:600px){
+html body:not(#_a):not(#_b) #portfolio-gallery-target#portfolio-gallery-target>.gallery-item:first-child:nth-last-child(2),html body:not(#_a):not(#_b) #portfolio-gallery-target#portfolio-gallery-target>.gallery-item:first-child:nth-last-child(2)~.gallery-item{grid-column:span 3;aspect-ratio:2/1}
+}
+</style>
+<script id="oak-warm-images">
+/* once the site is open, fetch the pictures for Designers Corner, About Us and Collections before they are visited */
+(function(){
+  function run(){
+    var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+    var list=[],seen={},m;
+    function add(u,cors){if(u&&/^https:/.test(u)&&u.indexOf('${')<0&&!seen[u]){seen[u]=1;list.push([u,cors])}}
+    [].forEach.call(document.querySelectorAll('.eh-fig img'),function(i){add(i.getAttribute('src'),true)});
+    [].forEach.call(document.querySelectorAll('#story-view img,#portfolio-view img'),function(i){add(i.getAttribute('src'))});
+    [].forEach.call(document.querySelectorAll('#story-view [style*="url("],#portfolio-view [style*="url("]'),function(el){var x=/url\(["']?(https:[^"')]+)/.exec(el.style.backgroundImage);if(x)add(x[1])});
+    var data=/\{ id: "(?:gal|p)\d+",[^\n]*?(?:image|img): "([^"]+)"/g,other=/["'](https:\/\/wsrv\.nl\/\?url=[^"'\s<>]+)["']/g,scripts=[].slice.call(document.scripts);
+    scripts.forEach(function(n){while((m=data.exec(n.textContent)))add(m[1])});
+    scripts.forEach(function(n){while((m=other.exec(n.textContent)))add(m[1])});
+    var i=0;
+    function next(){
+      if(i>=list.length)return;var u=list[i][0],cors=list[i][1];i++;
+      var im=new Image();if(cors)im.crossOrigin='anonymous';im.decoding='async';im.onload=next;
+      im.onerror=function(){var o=window.oakOriginal&&window.oakOriginal(u);if(o){var b=new Image();b.onload=b.onerror=next;b.src=o}else next()};
+      im.src=u;
+    }
+    for(var k=0;k<6;k++)next();
+  }
+  function go(){setTimeout(run,400)}
+  if(window.oakPageReady)go();else document.addEventListener('oak:ready',go,{once:true});
+})();
+</script>
+<style id="oak-designers-no-shimmer">
+/* Designers Corner: no shimmer or grey placeholder; pictures simply appear */
+html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-loading,html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-ready{background:transparent!important}
+html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-loading::before,html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-loading::after,html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-ready::after,html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-loading.oak-image-near::after{content:none!important;display:none!important;animation:none!important}
+html body:not(#_a):not(#_b) #portfolio-view#portfolio-view .oak-image-loading>img{opacity:1!important}
+</style>
 </body>
 </html>
